@@ -1,0 +1,24 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NZ-1" pn="GW1NZ-LV1FN32C6/I5">gw1nz1-006</Device>
+    <FileList>
+        <File path="src/gowin_prom/wave1_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave2_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave3_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave4_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave5_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave6_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_prom/wave_prom.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_rpll/gowin_rpll.v" type="file.verilog" enable="1"/>
+        <File path="src/wave.v" type="file.verilog" enable="1"/>
+        <File path="src/wave.cst" type="file.cst" enable="1"/>
+        <File path="src/wave.sdc" type="file.sdc" enable="1"/>
+        <File path="src/single_triangle_2048.mi" type="file.other" enable="1"/>
+        <File path="src/triple_triangle_2048.mi" type="file.other" enable="1"/>
+        <File path="src/waveform_2048.mi" type="file.other" enable="1"/>
+        <File path="src/wide_narrow_triangle_2048.mi" type="file.other" enable="1"/>
+    </FileList>
+</Project>

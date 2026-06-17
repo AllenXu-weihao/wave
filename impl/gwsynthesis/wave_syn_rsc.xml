@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="wave_gen_top" Register="32" Alu="31" Lut="2" T_Register="32(32)" T_Alu="31(31)" T_Lut="2(2)" T_Bsram="2(0)">
+ <SubModule name="u_rPLL"/>
+ <SubModule name="u_wave_prom" Bsram="2" T_Bsram="2(2)"/>
+</Module>

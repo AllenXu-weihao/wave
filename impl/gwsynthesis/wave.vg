@@ -1,0 +1,893 @@
+//
+//Written by GowinSynthesis
+//Tool Version "V1.9.12 (64-bit)"
+//Mon Jun  8 09:44:38 2026
+
+//Source file index table:
+//file0 "\D:/Gowin_proj/wave/src/gowin_prom/wave1_prom.v"
+//file1 "\D:/Gowin_proj/wave/src/gowin_prom/wave2_prom.v"
+//file2 "\D:/Gowin_proj/wave/src/gowin_prom/wave3_prom.v"
+//file3 "\D:/Gowin_proj/wave/src/gowin_prom/wave4_prom.v"
+//file4 "\D:/Gowin_proj/wave/src/gowin_prom/wave5_prom.v"
+//file5 "\D:/Gowin_proj/wave/src/gowin_prom/wave6_prom.v"
+//file6 "\D:/Gowin_proj/wave/src/gowin_prom/wave_prom.v"
+//file7 "\D:/Gowin_proj/wave/src/gowin_rpll/gowin_rpll.v"
+//file8 "\D:/Gowin_proj/wave/src/wave.v"
+`timescale 100 ps/100 ps
+module Gowin_rPLL (
+  sys_clk_d,
+  dac_clk_d
+)
+;
+input sys_clk_d;
+output dac_clk_d;
+wire clkoutp_o;
+wire clkoutd_o;
+wire clkoutd3_o;
+wire lock_o;
+wire VCC;
+wire GND;
+  rPLL rpll_inst (
+    .CLKOUT(dac_clk_d),
+    .CLKOUTP(clkoutp_o),
+    .CLKOUTD(clkoutd_o),
+    .CLKOUTD3(clkoutd3_o),
+    .LOCK(lock_o),
+    .CLKIN(sys_clk_d),
+    .CLKFB(GND),
+    .FBDSEL({GND,GND,GND,GND,GND,GND}),
+    .IDSEL({GND,GND,GND,GND,GND,GND}),
+    .ODSEL({GND,GND,GND,GND,GND,GND}),
+    .DUTYDA({GND,GND,GND,GND}),
+    .PSDA({GND,GND,GND,GND}),
+    .FDLY({GND,GND,GND,GND}),
+    .RESET(GND),
+    .RESET_P(GND) 
+);
+defparam rpll_inst.CLKFB_SEL="internal";
+defparam rpll_inst.CLKOUTD3_SRC="CLKOUT";
+defparam rpll_inst.CLKOUTD_BYPASS="false";
+defparam rpll_inst.CLKOUTD_SRC="CLKOUT";
+defparam rpll_inst.CLKOUTP_BYPASS="false";
+defparam rpll_inst.CLKOUTP_DLY_STEP=0;
+defparam rpll_inst.CLKOUTP_FT_DIR=1'b1;
+defparam rpll_inst.CLKOUT_BYPASS="false";
+defparam rpll_inst.CLKOUT_DLY_STEP=0;
+defparam rpll_inst.CLKOUT_FT_DIR=1'b1;
+defparam rpll_inst.DEVICE="GW1NZ-1";
+defparam rpll_inst.DUTYDA_SEL="1000";
+defparam rpll_inst.DYN_DA_EN="true";
+defparam rpll_inst.DYN_FBDIV_SEL="false";
+defparam rpll_inst.DYN_IDIV_SEL="false";
+defparam rpll_inst.DYN_ODIV_SEL="false";
+defparam rpll_inst.DYN_SDIV_SEL=2;
+defparam rpll_inst.FBDIV_SEL=11;
+defparam rpll_inst.FCLKIN="25";
+defparam rpll_inst.IDIV_SEL=4;
+defparam rpll_inst.ODIV_SEL=8;
+defparam rpll_inst.PSDA_SEL="0000";
+  VCC VCC_cZ (
+    .V(VCC)
+);
+  GND GND_cZ (
+    .G(GND)
+);
+endmodule /* Gowin_rPLL */
+module wave_pROM (
+  dac_clk_d,
+  phase_acc,
+  dac_data_d
+)
+;
+input dac_clk_d;
+input [31:21] phase_acc;
+output [13:0] dac_data_d;
+wire [31:8] DO;
+wire [31:6] DO_0;
+wire VCC;
+wire GND;
+  pROM prom_inst_0 (
+    .DO({DO[31:8],dac_data_d[7:0]}),
+    .AD({phase_acc[31:21],GND,GND,GND}),
+    .CLK(dac_clk_d),
+    .CE(VCC),
+    .OCE(VCC),
+    .RESET(GND) 
+);
+defparam prom_inst_0.BIT_WIDTH=8;
+defparam prom_inst_0.INIT_RAM_00=256'h915416D99B5D1FE1A36527E9AA6C2DEFB07133F4B57637F8B97A3BFCBD7E3F00;
+defparam prom_inst_0.INIT_RAM_01=256'hECB47C430BD2996027EDB3793F05CA8F5419DEA3672BEFB3773BFEC285480BCE;
+defparam prom_inst_0.INIT_RAM_02=256'h603102D2A2714110DEAD7B4916E4B07D4916E1AD78430ED9A36D3700C9925B24;
+defparam prom_inst_0.INIT_RAM_03=256'h8A66431EFAD5AF89633D16EEC69E764D24FAD0A67B5025F9CDA1744719EBBD8F;
+defparam prom_inst_0.INIT_RAM_04=256'h1903EDD7C0A890785F462C12F8DDC1A5896C4F3113F5D6B69777563514F2D0AD;
+defparam prom_inst_0.INIT_RAM_05=256'hD7D0C9C2BAB1A89F958B8075695C504235261809F9E9D8C7B6A4917F6B57432E;
+defparam prom_inst_0.INIT_RAM_06=256'hA8B1BAC2C9D0D7DDE3E8ECF0F4F7FAFCFEFF000000FFFEFCFAF7F4F0ECE8E3DD;
+defparam prom_inst_0.INIT_RAM_07=256'h90A8C0D7ED03192E43576B7F91A4B6C7D8E9F90918263542505C6975808B959F;
+defparam prom_inst_0.INIT_RAM_08=256'hAFD5FA1E43668AADD0F21435567797B6D6F513314F6C89A5C1DDF8122C465F78;
+defparam prom_inst_0.INIT_RAM_09=256'h4171A2D20231608FBDEB194774A1CDF925507BA6D0FA244D769EC6EE163D6389;
+defparam prom_inst_0.INIT_RAM_0A=256'h99D20B437CB4EC245B92C900376DA3D90E4378ADE116497DB0E416497BADDE10;
+defparam prom_inst_0.INIT_RAM_0B=256'h1F5D9BD9165491CE0B4885C2FE3B77B3EF2B67A3DE19548FCA053F79B3ED2760;
+defparam prom_inst_0.INIT_RAM_0C=256'hB76E25DB924900003F7EBDFC3B7AB9F83776B5F43371B0EF2D6CAAE92765A3E1;
+defparam prom_inst_0.INIT_RAM_0D=256'h1BFCDCBD9D7E5E3F1F0000B76E25DB924900B76E25DB924900B76E25DB924900;
+defparam prom_inst_0.INIT_RAM_0E=256'h09EACAAB8B6C4C2D0DEECFAF9070513112F3D3B49475553616F7D8B899795A3A;
+defparam prom_inst_0.INIT_RAM_0F=256'h094D90D4185B9FE3266AAEF13579BC0000E1C1A28263432404E5C6A687674828;
+defparam prom_inst_0.INIT_RAM_10=256'h93D71A5EA2E6296DB1F4387CBF03478ACE125599DD2064A8EB2F73B6FA3E81C5;
+defparam prom_inst_0.INIT_RAM_11=256'h1D61A5E82C70B3F73B7FC2064A8DD115589CE02367ABEE3276B9FD4184C80C4F;
+defparam prom_inst_0.INIT_RAM_12=256'hB12396097CEE61D447B92C9F1284F76ADD4FC235A81A8D00004487CB0F5296DA;
+defparam prom_inst_0.INIT_RAM_13=256'h58CB3EB12396097CEE61D447B92C9F1284F76ADD4FC235A81A8D0073E658CB3E;
+defparam prom_inst_0.INIT_RAM_14=256'h0073E658CB3EB12396097CEE61D447B92C9F1284F76ADD4FC235A81A8D0073E6;
+defparam prom_inst_0.INIT_RAM_15=256'hE271000073E658CB3EB12396097CEE61D447B92C9F1284F76ADD4FC235A81A8D;
+defparam prom_inst_0.INIT_RAM_16=256'h029120AF3ECD5CEB7A099827B645D463F281109F2EBD4CDB6AF98817A635C453;
+defparam prom_inst_0.INIT_RAM_17=256'h22B140CF5EED7C0B9A29B847D665F48312A130BF4EDD6CFB8A19A837C655E473;
+defparam prom_inst_0.INIT_RAM_18=256'h41D05FEE7D0C9B2AB948D766F58413A231C04FDE6DFC8B1AA938C857E6750493;
+defparam prom_inst_0.INIT_RAM_19=256'h61F07F0E9D2CBB4AD968F78615A433C251E06FFE8D1CAB3AC958E776059423B2;
+defparam prom_inst_0.INIT_RAM_1A=256'hE38426C86A0CAE4FF19335D7791ABC5E00008F1EAD3CCB5AE978079625B443D2;
+defparam prom_inst_0.INIT_RAM_1B=256'hA84AEB8D2FD17315B658FA9C3EE08123C56709AB4DEE9032D47618B95BFD9F41;
+defparam prom_inst_0.INIT_RAM_1C=256'h6D0FB152F49638DA7C1DBF6103A547E88A2CCE7012B355F7993BDD7F20C26406;
+defparam prom_inst_0.INIT_RAM_1D=256'h32D47618B95BFD9F41E38426C86A0CAE4FF19335D7791ABC5E00A244E68729CB;
+defparam prom_inst_0.INIT_RAM_1E=256'hF7993BDD7F20C26406A84AEB8D2FD17315B658FA9C3EE08123C56709AB4DEE90;
+defparam prom_inst_0.INIT_RAM_1F=256'h000000A244E68729CB6D0FB152F49638DA7C1DBF6103A547E88A2CCE7012B355;
+defparam prom_inst_0.INIT_RAM_20=256'hCE915416D99B5D1FE1A36527E9AA6C2DEFB07133F4B57637F8B97A3BFCBD7E3F;
+defparam prom_inst_0.INIT_RAM_21=256'h24ECB47C430BD2996027EDB3793F05CA8F5419DEA3672BEFB3773BFEC285480B;
+defparam prom_inst_0.INIT_RAM_22=256'h8F603102D2A2714110DEAD7B4916E4B07D4916E1AD78430ED9A36D3700C9925B;
+defparam prom_inst_0.INIT_RAM_23=256'hAD8A66431EFAD5AF89633D16EEC69E764D24FAD0A67B5025F9CDA1744719EBBD;
+defparam prom_inst_0.INIT_RAM_24=256'h2E1903EDD7C0A890785F462C12F8DDC1A5896C4F3113F5D6B69777563514F2D0;
+defparam prom_inst_0.INIT_RAM_25=256'hDDD7D0C9C2BAB1A89F958B8075695C504235261809F9E9D8C7B6A4917F6B5743;
+defparam prom_inst_0.INIT_RAM_26=256'h9FA8B1BAC2C9D0D7DDE3E8ECF0F4F7FAFCFEFF000000FFFEFCFAF7F4F0ECE8E3;
+defparam prom_inst_0.INIT_RAM_27=256'h7890A8C0D7ED03192E43576B7F91A4B6C7D8E9F90918263542505C6975808B95;
+defparam prom_inst_0.INIT_RAM_28=256'h89AFD5FA1E43668AADD0F21435567797B6D6F513314F6C89A5C1DDF8122C465F;
+defparam prom_inst_0.INIT_RAM_29=256'h104171A2D20231608FBDEB194774A1CDF925507BA6D0FA244D769EC6EE163D63;
+defparam prom_inst_0.INIT_RAM_2A=256'h6099D20B437CB4EC245B92C900376DA3D90E4378ADE116497DB0E416497BADDE;
+defparam prom_inst_0.INIT_RAM_2B=256'hE11F5D9BD9165491CE0B4885C2FE3B77B3EF2B67A3DE19548FCA053F79B3ED27;
+defparam prom_inst_0.INIT_RAM_2C=256'h127DE954BF2A9500003F7EBDFC3B7AB9F83776B5F43371B0EF2D6CAAE92765A3;
+defparam prom_inst_0.INIT_RAM_2D=256'hB01B86F15CC7329D0873DF4AB5208BF661CC37A20D78E44FBA2590FB66D13CA7;
+defparam prom_inst_0.INIT_RAM_2E=256'h4DB8238EF964CF3BA6117CE752BD2893FE69D440AB1681EC57C22D98036EDA45;
+defparam prom_inst_0.INIT_RAM_2F=256'hEA55C02C97026DD843AE1984EF5AC5319C0772DD48B31E89F45FCA36A10C77E2;
+defparam prom_inst_0.INIT_RAM_30=256'h88F35EC9349F0A75E04BB6218DF863CE39A40F7AE550BB2692FD68D33EA9147F;
+defparam prom_inst_0.INIT_RAM_31=256'hA623A01D9A1795128F0C89068300006BD641AC1783EE59C42F9A0570DB46B11C;
+defparam prom_inst_0.INIT_RAM_32=256'h0481FE7BF875F26FEC6AE764E15EDB58D552CF4CC946C340BE3BB835B22FAC29;
+defparam prom_inst_0.INIT_RAM_33=256'h62DF5CD956D350CD4AC744C13FBC39B633B02DAA27A4219E1B981593108D0A87;
+defparam prom_inst_0.INIT_RAM_34=256'hC03DBA37B431AE2BA825A21F9C199614910E8B0885027FFC79F673F06DEB68E5;
+defparam prom_inst_0.INIT_RAM_35=256'hB74EE47A10A73DD36A00007DFA77F471EE6BE966E360DD5AD754D14ECB48C542;
+defparam prom_inst_0.INIT_RAM_36=256'hED841AB046DD7309A036CC63F98F26BC52E97F15AB42D86E059B31C85EF48B21;
+defparam prom_inst_0.INIT_RAM_37=256'h23BA50E67C13A93FD66C02992FC55CF2881FB54BE1780EA43BD167FE942AC157;
+defparam prom_inst_0.INIT_RAM_38=256'h59F0861CB249DF750CA238CF65FB9228BE55EB8117AE44DA71079D34CA60F78D;
+defparam prom_inst_0.INIT_RAM_39=256'h23E09C5815D18D4A06C27F3BF7B3702CE8A5611DDA96520FCB87440000962DC3;
+defparam prom_inst_0.INIT_RAM_3A=256'h995512CE8A4703BF7C38F4B16D29E6A25E1AD7934F0CC88441FDB97632EEAB67;
+defparam prom_inst_0.INIT_RAM_3B=256'h0C08040000BC7935F1AE6A26E39F5B18D4904D09C5813EFAB6732FEBA86420DD;
+defparam prom_inst_0.INIT_RAM_3C=256'h8A86827E7A76726E6A66625F5B57534F4B47433F3B37332F2B2723201C181410;
+defparam prom_inst_0.INIT_RAM_3D=256'h830000FCF8F4F0ECE8E4E0DDD9D5D1CDC9C5C1BDB9B5B1ADA9A5A19E9A96928E;
+defparam prom_inst_0.INIT_RAM_3E=256'hE25FDC59D653D04DCA47C441BF3CB936B330AD2AA724A11E9B1895128F0C8906;
+defparam prom_inst_0.INIT_RAM_3F=256'h000C1825313D4955626E7A86929EABB7C3CFDBE8F400007DFA77F471EE6BE865;
+defparam prom_inst_0.READ_MODE=1'b0;
+defparam prom_inst_0.RESET_MODE="SYNC";
+  pROM prom_inst_1 (
+    .DO({DO_0[31:6],dac_data_d[13:8]}),
+    .AD({phase_acc[31:21],GND,GND,GND}),
+    .CLK(dac_clk_d),
+    .CE(VCC),
+    .OCE(VCC),
+    .RESET(GND) 
+);
+defparam prom_inst_1.BIT_WIDTH=8;
+defparam prom_inst_1.INIT_RAM_00=256'h0707070606060605050505040404040303030302020202010101010000000000;
+defparam prom_inst_1.INIT_RAM_01=256'h0E0E0E0E0E0D0D0D0D0C0C0C0C0C0B0B0B0B0A0A0A0A09090909080808080807;
+defparam prom_inst_1.INIT_RAM_02=256'h151515141414141413131313131212121212111111111110101010100F0F0F0F;
+defparam prom_inst_1.INIT_RAM_03=256'h1A1A1A1A19191919191919181818181818171717171717161616161616151515;
+defparam prom_inst_1.INIT_RAM_04=256'h1E1E1D1D1D1D1D1D1D1D1D1D1C1C1C1C1C1C1C1C1C1B1B1B1B1B1B1B1B1A1A1A;
+defparam prom_inst_1.INIT_RAM_05=256'h1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1E1E1E1E1E1E1E1E1E1E1E1E;
+defparam prom_inst_1.INIT_RAM_06=256'h1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F2020201F1F1F1F1F1F1F1F1F1F1F;
+defparam prom_inst_1.INIT_RAM_07=256'h1D1D1D1D1D1E1E1E1E1E1E1E1E1E1E1E1E1E1E1F1F1F1F1F1F1F1F1F1F1F1F1F;
+defparam prom_inst_1.INIT_RAM_08=256'h1919191A1A1A1A1A1A1A1B1B1B1B1B1B1B1B1C1C1C1C1C1C1C1C1C1D1D1D1D1D;
+defparam prom_inst_1.INIT_RAM_09=256'h1414141415151515151516161616161617171717171718181818181819191919;
+defparam prom_inst_1.INIT_RAM_0A=256'h0D0D0E0E0E0E0E0F0F0F0F101010101011111111111212121212131313131314;
+defparam prom_inst_1.INIT_RAM_0B=256'h06060606070707070808080808090909090A0A0A0A0B0B0B0B0C0C0C0C0C0D0D;
+defparam prom_inst_1.INIT_RAM_0C=256'h0D0B090604020000000000000101010102020202030303030404040405050505;
+defparam prom_inst_1.INIT_RAM_0D=256'h0A080706050403020100003D3B39363432302D2B29262422201D1B1916141210;
+defparam prom_inst_1.INIT_RAM_0E=256'h2E2C2B2A2928272625232221201F1E1D1C1A1918171615141311100F0E0D0C0B;
+defparam prom_inst_1.INIT_RAM_0F=256'h0B0A0908080706050504030202010000003E3D3C3B3A3938373534333231302F;
+defparam prom_inst_1.INIT_RAM_10=256'h222121201F1E1E1D1C1B1B1A19191817161615141313121110100F0E0D0D0C0B;
+defparam prom_inst_1.INIT_RAM_11=256'h3A393837373635343433323231302F2F2E2D2C2C2B2A29292827262625242423;
+defparam prom_inst_1.INIT_RAM_12=256'h0C0C0B0B0A09090808070706060504040303020201010000003F3E3D3D3C3B3A;
+defparam prom_inst_1.INIT_RAM_13=256'h1E1D1D1C1C1B1B1A191918181717161615141413131212111110100F0E0E0D0D;
+defparam prom_inst_1.INIT_RAM_14=256'h302F2E2E2D2D2C2C2B2B2A292928282727262625242423232222212120201F1E;
+defparam prom_inst_1.INIT_RAM_15=256'h000000003F3E3E3D3D3C3C3B3B3A393938383737363635343433333232313130;
+defparam prom_inst_1.INIT_RAM_16=256'h0F0E0E0D0D0C0C0B0B0B0A0A0909080807070706060505040403030302020101;
+defparam prom_inst_1.INIT_RAM_17=256'h1D1C1C1B1B1A1A1A191918181717161616151514141313121212111110100F0F;
+defparam prom_inst_1.INIT_RAM_18=256'h2B2A2A29292928282727262625252524242323222221212120201F1F1E1E1E1D;
+defparam prom_inst_1.INIT_RAM_19=256'h393838383737363635353434343333323231313030302F2F2E2E2D2D2D2C2C2B;
+defparam prom_inst_1.INIT_RAM_1A=256'h0505050404040303020202010101000000003F3F3E3E3D3D3C3C3C3B3B3A3A39;
+defparam prom_inst_1.INIT_RAM_1B=256'h11111010100F0F0F0E0E0D0D0D0C0C0C0B0B0B0A0A0909090808080707060606;
+defparam prom_inst_1.INIT_RAM_1C=256'h1D1D1C1C1B1B1B1A1A1A19191918181717171616161515141414131313121212;
+defparam prom_inst_1.INIT_RAM_1D=256'h29282828272726262625252524242423232222222121212020201F1F1E1E1E1D;
+defparam prom_inst_1.INIT_RAM_1E=256'h34343433333332323231313030302F2F2F2E2E2D2D2D2C2C2C2B2B2B2A2A2929;
+defparam prom_inst_1.INIT_RAM_1F=256'h0000003F3F3E3E3E3D3D3D3C3C3B3B3B3A3A3A39393938383737373636363535;
+defparam prom_inst_1.INIT_RAM_20=256'h0707070706060606050505050404040403030303020202020101010100000000;
+defparam prom_inst_1.INIT_RAM_21=256'h0F0E0E0E0E0E0D0D0D0D0C0C0C0C0C0B0B0B0B0A0A0A0A090909090808080808;
+defparam prom_inst_1.INIT_RAM_22=256'h15151515141414141413131313131212121212111111111110101010100F0F0F;
+defparam prom_inst_1.INIT_RAM_23=256'h1A1A1A1A1A191919191919191818181818181717171717171616161616161515;
+defparam prom_inst_1.INIT_RAM_24=256'h1E1E1E1D1D1D1D1D1D1D1D1D1D1C1C1C1C1C1C1C1C1C1B1B1B1B1B1B1B1B1A1A;
+defparam prom_inst_1.INIT_RAM_25=256'h1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1E1E1E1E1E1E1E1E1E1E1E;
+defparam prom_inst_1.INIT_RAM_26=256'h1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F1F2020201F1F1F1F1F1F1F1F1F1F;
+defparam prom_inst_1.INIT_RAM_27=256'h1D1D1D1D1D1D1E1E1E1E1E1E1E1E1E1E1E1E1E1E1F1F1F1F1F1F1F1F1F1F1F1F;
+defparam prom_inst_1.INIT_RAM_28=256'h191919191A1A1A1A1A1A1A1B1B1B1B1B1B1B1B1C1C1C1C1C1C1C1C1C1D1D1D1D;
+defparam prom_inst_1.INIT_RAM_29=256'h1414141414151515151515161616161616171717171717181818181818191919;
+defparam prom_inst_1.INIT_RAM_2A=256'h0D0D0D0E0E0E0E0E0F0F0F0F1010101010111111111112121212121313131313;
+defparam prom_inst_1.INIT_RAM_2B=256'h0506060606070707070808080808090909090A0A0A0A0B0B0B0B0C0C0C0C0C0D;
+defparam prom_inst_1.INIT_RAM_2C=256'h3D3D3D3E3E3F3F00000000000001010101020202020303030304040404050505;
+defparam prom_inst_1.INIT_RAM_2D=256'h2F3030303131323233333334343535353636373738383839393A3A3A3B3B3C3C;
+defparam prom_inst_1.INIT_RAM_2E=256'h222223232324242525262626272728282829292A2A2B2B2B2C2C2D2D2E2E2E2F;
+defparam prom_inst_1.INIT_RAM_2F=256'h141515161617171718181919191A1A1B1B1C1C1C1D1D1E1E1E1F1F2020212121;
+defparam prom_inst_1.INIT_RAM_30=256'h0707080809090A0A0A0B0B0C0C0C0D0D0E0E0F0F0F1010111111121213131414;
+defparam prom_inst_1.INIT_RAM_31=256'h393A3A3B3B3C3C3D3D3E3E3F3F00000000010102020203030404050505060607;
+defparam prom_inst_1.INIT_RAM_32=256'h2A2A2A2B2B2C2C2D2D2E2E2F2F30303131323233333434353536363737383839;
+defparam prom_inst_1.INIT_RAM_33=256'h1A1A1B1B1C1C1D1D1E1E1F1F2020212122222323242425252626272728282929;
+defparam prom_inst_1.INIT_RAM_34=256'h0A0B0B0C0C0D0D0E0E0F0F101011111212131314141515151616171718181919;
+defparam prom_inst_1.INIT_RAM_35=256'h3A3B3B3C3D3D3E3E3F000000000101020203030404050506060707080809090A;
+defparam prom_inst_1.INIT_RAM_36=256'h272829292A2A2B2C2C2D2D2E2E2F30303131323333343435363637373838393A;
+defparam prom_inst_1.INIT_RAM_37=256'h1515161617181819191A1B1B1C1C1D1D1E1F1F20202122222323242425262627;
+defparam prom_inst_1.INIT_RAM_38=256'h02020304040505060707080809090A0B0B0C0C0D0E0E0F0F1011111212131314;
+defparam prom_inst_1.INIT_RAM_39=256'h2C2C2D2E2F2F303132323334343536373738393A3A3B3C3D3D3E3F0000000101;
+defparam prom_inst_1.INIT_RAM_3A=256'h14151616171819191A1B1B1C1D1E1E1F20212122232424252626272829292A2B;
+defparam prom_inst_1.INIT_RAM_3B=256'h3D3E3F0000000102020304050506070808090A0B0B0C0D0D0E0F101011121313;
+defparam prom_inst_1.INIT_RAM_3C=256'h1D1E1F202122232425262728292A2B2C2D2E2F303132333435363738393A3B3C;
+defparam prom_inst_1.INIT_RAM_3D=256'h3E0000000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C;
+defparam prom_inst_1.INIT_RAM_3E=256'h0E101113141617191A1C1D1F202223252628292B2C2E2F3132343537383A3B3D;
+defparam prom_inst_1.INIT_RAM_3F=256'h000306090C0F1215181B1E2124272A2D303336393C00000102040507080A0B0D;
+defparam prom_inst_1.READ_MODE=1'b0;
+defparam prom_inst_1.RESET_MODE="SYNC";
+  VCC VCC_cZ (
+    .V(VCC)
+);
+  GND GND_cZ (
+    .G(GND)
+);
+endmodule /* wave_pROM */
+module wave_gen_top (
+  sys_clk,
+  sys_rst_n,
+  dac_clk,
+  dac_data
+)
+;
+input sys_clk;
+input sys_rst_n;
+output dac_clk;
+output [13:0] dac_data;
+wire sys_clk_d;
+wire sys_rst_n_d;
+wire n71_1;
+wire n71_2;
+wire n70_1;
+wire n70_2;
+wire n69_1;
+wire n69_2;
+wire n68_1;
+wire n68_2;
+wire n67_1;
+wire n67_2;
+wire n66_1;
+wire n66_2;
+wire n65_1;
+wire n65_2;
+wire n64_1;
+wire n64_2;
+wire n63_1;
+wire n63_2;
+wire n62_1;
+wire n62_2;
+wire n61_1;
+wire n61_2;
+wire n60_1;
+wire n60_2;
+wire n59_1;
+wire n59_2;
+wire n58_1;
+wire n58_2;
+wire n57_1;
+wire n57_2;
+wire n56_1;
+wire n56_2;
+wire n55_1;
+wire n55_2;
+wire n54_1;
+wire n54_2;
+wire n53_1;
+wire n53_2;
+wire n52_1;
+wire n52_2;
+wire n51_1;
+wire n51_2;
+wire n50_1;
+wire n50_2;
+wire n49_1;
+wire n49_2;
+wire n48_1;
+wire n48_2;
+wire n47_1;
+wire n47_2;
+wire n46_1;
+wire n46_2;
+wire n45_1;
+wire n45_2;
+wire n44_1;
+wire n44_2;
+wire n43_1;
+wire n43_2;
+wire n42_1;
+wire n42_2;
+wire n41_1;
+wire n41_0_COUT;
+wire n39_7;
+wire n72_6;
+wire dac_clk_d;
+wire [31:0] phase_acc;
+wire [13:0] dac_data_d;
+wire VCC;
+wire GND;
+  IBUF sys_clk_ibuf (
+    .O(sys_clk_d),
+    .I(sys_clk) 
+);
+  IBUF sys_rst_n_ibuf (
+    .O(sys_rst_n_d),
+    .I(sys_rst_n) 
+);
+  OBUF dac_clk_obuf (
+    .O(dac_clk),
+    .I(dac_clk_d) 
+);
+  OBUF dac_data_0_obuf (
+    .O(dac_data[0]),
+    .I(dac_data_d[0]) 
+);
+  OBUF dac_data_1_obuf (
+    .O(dac_data[1]),
+    .I(dac_data_d[1]) 
+);
+  OBUF dac_data_2_obuf (
+    .O(dac_data[2]),
+    .I(dac_data_d[2]) 
+);
+  OBUF dac_data_3_obuf (
+    .O(dac_data[3]),
+    .I(dac_data_d[3]) 
+);
+  OBUF dac_data_4_obuf (
+    .O(dac_data[4]),
+    .I(dac_data_d[4]) 
+);
+  OBUF dac_data_5_obuf (
+    .O(dac_data[5]),
+    .I(dac_data_d[5]) 
+);
+  OBUF dac_data_6_obuf (
+    .O(dac_data[6]),
+    .I(dac_data_d[6]) 
+);
+  OBUF dac_data_7_obuf (
+    .O(dac_data[7]),
+    .I(dac_data_d[7]) 
+);
+  OBUF dac_data_8_obuf (
+    .O(dac_data[8]),
+    .I(dac_data_d[8]) 
+);
+  OBUF dac_data_9_obuf (
+    .O(dac_data[9]),
+    .I(dac_data_d[9]) 
+);
+  OBUF dac_data_10_obuf (
+    .O(dac_data[10]),
+    .I(dac_data_d[10]) 
+);
+  OBUF dac_data_11_obuf (
+    .O(dac_data[11]),
+    .I(dac_data_d[11]) 
+);
+  OBUF dac_data_12_obuf (
+    .O(dac_data[12]),
+    .I(dac_data_d[12]) 
+);
+  OBUF dac_data_13_obuf (
+    .O(dac_data[13]),
+    .I(dac_data_d[13]) 
+);
+  DFFC phase_acc_30_s0 (
+    .Q(phase_acc[30]),
+    .D(n42_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_29_s0 (
+    .Q(phase_acc[29]),
+    .D(n43_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_28_s0 (
+    .Q(phase_acc[28]),
+    .D(n44_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_27_s0 (
+    .Q(phase_acc[27]),
+    .D(n45_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_26_s0 (
+    .Q(phase_acc[26]),
+    .D(n46_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_25_s0 (
+    .Q(phase_acc[25]),
+    .D(n47_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_24_s0 (
+    .Q(phase_acc[24]),
+    .D(n48_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_23_s0 (
+    .Q(phase_acc[23]),
+    .D(n49_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_22_s0 (
+    .Q(phase_acc[22]),
+    .D(n50_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_21_s0 (
+    .Q(phase_acc[21]),
+    .D(n51_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_20_s0 (
+    .Q(phase_acc[20]),
+    .D(n52_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_19_s0 (
+    .Q(phase_acc[19]),
+    .D(n53_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_18_s0 (
+    .Q(phase_acc[18]),
+    .D(n54_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_17_s0 (
+    .Q(phase_acc[17]),
+    .D(n55_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_16_s0 (
+    .Q(phase_acc[16]),
+    .D(n56_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_15_s0 (
+    .Q(phase_acc[15]),
+    .D(n57_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_14_s0 (
+    .Q(phase_acc[14]),
+    .D(n58_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_13_s0 (
+    .Q(phase_acc[13]),
+    .D(n59_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_12_s0 (
+    .Q(phase_acc[12]),
+    .D(n60_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_11_s0 (
+    .Q(phase_acc[11]),
+    .D(n61_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_10_s0 (
+    .Q(phase_acc[10]),
+    .D(n62_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_9_s0 (
+    .Q(phase_acc[9]),
+    .D(n63_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_8_s0 (
+    .Q(phase_acc[8]),
+    .D(n64_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_7_s0 (
+    .Q(phase_acc[7]),
+    .D(n65_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_6_s0 (
+    .Q(phase_acc[6]),
+    .D(n66_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_5_s0 (
+    .Q(phase_acc[5]),
+    .D(n67_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_4_s0 (
+    .Q(phase_acc[4]),
+    .D(n68_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_3_s0 (
+    .Q(phase_acc[3]),
+    .D(n69_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_2_s0 (
+    .Q(phase_acc[2]),
+    .D(n70_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_1_s0 (
+    .Q(phase_acc[1]),
+    .D(n71_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_0_s0 (
+    .Q(phase_acc[0]),
+    .D(n72_6),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  DFFC phase_acc_31_s0 (
+    .Q(phase_acc[31]),
+    .D(n41_1),
+    .CLK(dac_clk_d),
+    .CLEAR(n39_7) 
+);
+  ALU n71_s (
+    .SUM(n71_1),
+    .COUT(n71_2),
+    .I0(phase_acc[1]),
+    .I1(phase_acc[0]),
+    .I3(GND),
+    .CIN(GND) 
+);
+defparam n71_s.ALU_MODE=0;
+  ALU n70_s (
+    .SUM(n70_1),
+    .COUT(n70_2),
+    .I0(phase_acc[2]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n71_2) 
+);
+defparam n70_s.ALU_MODE=0;
+  ALU n69_s (
+    .SUM(n69_1),
+    .COUT(n69_2),
+    .I0(phase_acc[3]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n70_2) 
+);
+defparam n69_s.ALU_MODE=0;
+  ALU n68_s (
+    .SUM(n68_1),
+    .COUT(n68_2),
+    .I0(phase_acc[4]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n69_2) 
+);
+defparam n68_s.ALU_MODE=0;
+  ALU n67_s (
+    .SUM(n67_1),
+    .COUT(n67_2),
+    .I0(phase_acc[5]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n68_2) 
+);
+defparam n67_s.ALU_MODE=0;
+  ALU n66_s (
+    .SUM(n66_1),
+    .COUT(n66_2),
+    .I0(phase_acc[6]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n67_2) 
+);
+defparam n66_s.ALU_MODE=0;
+  ALU n65_s (
+    .SUM(n65_1),
+    .COUT(n65_2),
+    .I0(phase_acc[7]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n66_2) 
+);
+defparam n65_s.ALU_MODE=0;
+  ALU n64_s (
+    .SUM(n64_1),
+    .COUT(n64_2),
+    .I0(phase_acc[8]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n65_2) 
+);
+defparam n64_s.ALU_MODE=0;
+  ALU n63_s (
+    .SUM(n63_1),
+    .COUT(n63_2),
+    .I0(phase_acc[9]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n64_2) 
+);
+defparam n63_s.ALU_MODE=0;
+  ALU n62_s (
+    .SUM(n62_1),
+    .COUT(n62_2),
+    .I0(phase_acc[10]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n63_2) 
+);
+defparam n62_s.ALU_MODE=0;
+  ALU n61_s (
+    .SUM(n61_1),
+    .COUT(n61_2),
+    .I0(phase_acc[11]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n62_2) 
+);
+defparam n61_s.ALU_MODE=0;
+  ALU n60_s (
+    .SUM(n60_1),
+    .COUT(n60_2),
+    .I0(phase_acc[12]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n61_2) 
+);
+defparam n60_s.ALU_MODE=0;
+  ALU n59_s (
+    .SUM(n59_1),
+    .COUT(n59_2),
+    .I0(phase_acc[13]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n60_2) 
+);
+defparam n59_s.ALU_MODE=0;
+  ALU n58_s (
+    .SUM(n58_1),
+    .COUT(n58_2),
+    .I0(phase_acc[14]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n59_2) 
+);
+defparam n58_s.ALU_MODE=0;
+  ALU n57_s (
+    .SUM(n57_1),
+    .COUT(n57_2),
+    .I0(phase_acc[15]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n58_2) 
+);
+defparam n57_s.ALU_MODE=0;
+  ALU n56_s (
+    .SUM(n56_1),
+    .COUT(n56_2),
+    .I0(phase_acc[16]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n57_2) 
+);
+defparam n56_s.ALU_MODE=0;
+  ALU n55_s (
+    .SUM(n55_1),
+    .COUT(n55_2),
+    .I0(phase_acc[17]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n56_2) 
+);
+defparam n55_s.ALU_MODE=0;
+  ALU n54_s (
+    .SUM(n54_1),
+    .COUT(n54_2),
+    .I0(phase_acc[18]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n55_2) 
+);
+defparam n54_s.ALU_MODE=0;
+  ALU n53_s (
+    .SUM(n53_1),
+    .COUT(n53_2),
+    .I0(phase_acc[19]),
+    .I1(VCC),
+    .I3(GND),
+    .CIN(n54_2) 
+);
+defparam n53_s.ALU_MODE=0;
+  ALU n52_s (
+    .SUM(n52_1),
+    .COUT(n52_2),
+    .I0(phase_acc[20]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n53_2) 
+);
+defparam n52_s.ALU_MODE=0;
+  ALU n51_s (
+    .SUM(n51_1),
+    .COUT(n51_2),
+    .I0(phase_acc[21]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n52_2) 
+);
+defparam n51_s.ALU_MODE=0;
+  ALU n50_s (
+    .SUM(n50_1),
+    .COUT(n50_2),
+    .I0(phase_acc[22]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n51_2) 
+);
+defparam n50_s.ALU_MODE=0;
+  ALU n49_s (
+    .SUM(n49_1),
+    .COUT(n49_2),
+    .I0(phase_acc[23]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n50_2) 
+);
+defparam n49_s.ALU_MODE=0;
+  ALU n48_s (
+    .SUM(n48_1),
+    .COUT(n48_2),
+    .I0(phase_acc[24]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n49_2) 
+);
+defparam n48_s.ALU_MODE=0;
+  ALU n47_s (
+    .SUM(n47_1),
+    .COUT(n47_2),
+    .I0(phase_acc[25]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n48_2) 
+);
+defparam n47_s.ALU_MODE=0;
+  ALU n46_s (
+    .SUM(n46_1),
+    .COUT(n46_2),
+    .I0(phase_acc[26]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n47_2) 
+);
+defparam n46_s.ALU_MODE=0;
+  ALU n45_s (
+    .SUM(n45_1),
+    .COUT(n45_2),
+    .I0(phase_acc[27]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n46_2) 
+);
+defparam n45_s.ALU_MODE=0;
+  ALU n44_s (
+    .SUM(n44_1),
+    .COUT(n44_2),
+    .I0(phase_acc[28]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n45_2) 
+);
+defparam n44_s.ALU_MODE=0;
+  ALU n43_s (
+    .SUM(n43_1),
+    .COUT(n43_2),
+    .I0(phase_acc[29]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n44_2) 
+);
+defparam n43_s.ALU_MODE=0;
+  ALU n42_s (
+    .SUM(n42_1),
+    .COUT(n42_2),
+    .I0(phase_acc[30]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n43_2) 
+);
+defparam n42_s.ALU_MODE=0;
+  ALU n41_s (
+    .SUM(n41_1),
+    .COUT(n41_0_COUT),
+    .I0(phase_acc[31]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n42_2) 
+);
+defparam n41_s.ALU_MODE=0;
+  INV n39_s2 (
+    .O(n39_7),
+    .I(sys_rst_n_d) 
+);
+  INV n72_s2 (
+    .O(n72_6),
+    .I(phase_acc[0]) 
+);
+  Gowin_rPLL u_rPLL (
+    .sys_clk_d(sys_clk_d),
+    .dac_clk_d(dac_clk_d)
+);
+  wave_pROM u_wave_prom (
+    .dac_clk_d(dac_clk_d),
+    .phase_acc(phase_acc[31:21]),
+    .dac_data_d(dac_data_d[13:0])
+);
+  VCC VCC_cZ (
+    .V(VCC)
+);
+  GND GND_cZ (
+    .G(GND)
+);
+  GSR GSR (
+    .GSRI(VCC) 
+);
+endmodule /* wave_gen_top */

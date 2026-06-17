@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW1NZ-1" package="QFN32" speed="6" partNumber="GW1NZ-LV1FN32C6/I5"/>
+    <FileList>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave1_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave2_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave3_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave4_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave5_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave6_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_prom\wave_prom.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\gowin_rpll\gowin_rpll.v" type="verilog"/>
+        <File path="D:\Gowin_proj\wave\src\wave.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="50.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="D:\Gowin_proj\wave\impl\gwsynthesis\wave.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="vcc" value="1.2"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

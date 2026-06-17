@@ -1,0 +1,15 @@
+[General]
+ipc_version=4
+file=mywave
+module=mywave
+target_device=gw1nz1-006
+type=ram_prom
+version=1.0
+
+[Config]
+DEPTH=1290
+LANG=0
+MEM_FILE=../mywave.mi
+READ=0
+RESET_MODE=true
+WIDTH=14

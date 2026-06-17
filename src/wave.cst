@@ -1,0 +1,65 @@
+// Copyright (C)2014-2025 Gowin Semiconductor Corporation.
+// All rights reserved.
+// File Title: Physical Constraints file
+// Part Number: GW1NZ-LV1FN32C6/I5
+// Device: GW1NZ-1
+// 改进: 2026-05-31
+// 改动原因:
+//   1. dac_clk 添加 SLEW_RATE=FAST (时钟边沿陡峭, 满足MS9714建立时间)
+//   2. dac_data 添加 SLEW_RATE=SLOW (降低EMI, 数据线无需快速翻转)
+// 注意: 保持原格式, 每行一个IO_PORT, 不换行
+
+// --- System Signals ---
+IO_LOC "sys_clk"   32;
+IO_PORT "sys_clk" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+
+IO_LOC "sys_rst_n" 27;
+IO_PORT "sys_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+
+// --- DAC Clock ---
+IO_LOC "dac_clk"   30;
+IO_PORT "dac_clk" IO_TYPE=LVCMOS33 DRIVE=16 SLEW_RATE=FAST BANK_VCCIO=3.3;
+
+// --- DAC Data (Pin 11~25) ---
+IO_LOC "dac_data[0]"  11;
+IO_PORT "dac_data[0]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[1]"  12;
+IO_PORT "dac_data[1]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[2]"  14;
+IO_PORT "dac_data[2]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[3]"  15;
+IO_PORT "dac_data[3]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[4]"  16;
+IO_PORT "dac_data[4]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[5]"  17;
+IO_PORT "dac_data[5]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[6]"  18;
+IO_PORT "dac_data[6]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[7]"  19;
+IO_PORT "dac_data[7]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[8]"  20;
+IO_PORT "dac_data[8]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[9]"  21;
+IO_PORT "dac_data[9]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+// ⚠️ Pin 22 = DONE，需在 Device Configuration 中设为 Regular IO
+IO_LOC "dac_data[10]" 22;
+IO_PORT "dac_data[10]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[11]" 23;
+IO_PORT "dac_data[11]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[12]" 24;
+IO_PORT "dac_data[12]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;
+
+IO_LOC "dac_data[13]" 25;
+IO_PORT "dac_data[13]" IO_TYPE=LVCMOS33 DRIVE=8 SLEW_RATE=SLOW BANK_VCCIO=3.3;

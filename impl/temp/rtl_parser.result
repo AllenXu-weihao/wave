@@ -1,0 +1,76 @@
+[
+ {
+  "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+  "InstLine" : 6,
+  "InstName" : "wave_gen_top",
+  "ModuleFile" : "D:/Gowin_proj/wave/src/wave.v",
+  "ModuleLine" : 6,
+  "ModuleName" : "wave_gen_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 41,
+    "InstName" : "u_rPLL",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_rPLL"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 68,
+    "InstName" : "u_wave_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 69,
+    "InstName" : "u_wave1_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave1_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave1_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 70,
+    "InstName" : "u_wave2_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave2_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave2_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 71,
+    "InstName" : "u_wave3_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave3_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave3_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 72,
+    "InstName" : "u_wave4_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave4_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave4_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 73,
+    "InstName" : "u_wave5_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave5_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave5_pROM"
+   },
+   {
+    "InstFile" : "D:/Gowin_proj/wave/src/wave.v",
+    "InstLine" : 74,
+    "InstName" : "u_wave6_prom",
+    "ModuleFile" : "D:/Gowin_proj/wave/src/gowin_prom/wave6_prom.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "wave6_pROM"
+   }
+  ]
+ }
+]

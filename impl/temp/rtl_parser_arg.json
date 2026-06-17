@@ -1,0 +1,49 @@
+{
+ "Device" : "GW1NZ-1",
+ "Files" : [
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave1_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave2_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave3_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave4_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave5_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave6_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_prom/wave_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Gowin_proj/wave/src/wave.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "D:/Gowin_proj/wave/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

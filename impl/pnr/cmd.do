@@ -1,0 +1,18 @@
+-d D:\Gowin_proj\wave\impl\gwsynthesis\wave.vg
+-p GW1NZ-1-QFN32-6
+-pn GW1NZ-LV1FN32C6/I5
+-cst D:\Gowin_proj\wave\src\wave.cst
+-cfg D:\Gowin_proj\wave\impl\pnr\device.cfg
+-sdc D:\Gowin_proj\wave\src\wave.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 10
+-global_freq 50.000
