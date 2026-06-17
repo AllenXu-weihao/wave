@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=T2 Pin=U5-14
+Removed Pin From Net: NetName=SPI1_CS1 Pin=U5-18
+Change Component Comment : Designator=U3 Old Comment=W25Q256FV New Comment=W25Q64FVSS
+Added Component: Designator=R51(0603)
+Added Component: Designator=R52(0603)
+Added Component: Designator=R53(0603)
+Added Pin To Net: NetName=VCC3V3 Pin=R51-1
+Added Pin To Net: NetName=SPI1_MISO Pin=R51-2
+Added Pin To Net: NetName=SPI1_SCK Pin=R52-1
+Added Pin To Net: NetName=VCC3V3 Pin=R52-2
+Added Pin To Net: NetName=SPI1_MOSI Pin=R53-1
+Added Pin To Net: NetName=VCC3V3 Pin=R53-2
+Added Pin To Net: NetName=SPI1_CS1 Pin=U5-14
+Added Pin To Net: NetName=T2 Pin=U5-18
+Added Member To Class: ClassName=DISPLAY Member=Component R51 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R52 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R53 10K

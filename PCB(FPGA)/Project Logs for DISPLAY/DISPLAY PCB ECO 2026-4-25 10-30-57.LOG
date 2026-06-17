@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=NET_STATUS Pin=U2-54
+Added Component: Designator=J3(HDR1X3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R21(R0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J3-3
+Added Pin To Net: NetName=GND Pin=R21-1
+Added Pin To Net: NetName=AGND Pin=R21-2
+Added Pin To Net: NetName=NET_STATUS Pin=U2-92
+Added Pin To Net: NetName=UART1_RX Pin=J3-1
+Added Pin To Net: NetName=UART1_RX Pin=U2-69
+Added Net: Name=UART1_RX
+Added Pin To Net: NetName=UART1_TX Pin=J3-2
+Added Pin To Net: NetName=UART1_TX Pin=U2-68
+Added Net: Name=UART1_TX
+Added Member To Class: ClassName=DISPLAY Member=Component C5 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component J3 uart
+Added Member To Class: ClassName=DISPLAY Member=Component R21 0R
+Added Member To Class: ClassName=DISPLAY Member=Component U2 GD32F303VCT6

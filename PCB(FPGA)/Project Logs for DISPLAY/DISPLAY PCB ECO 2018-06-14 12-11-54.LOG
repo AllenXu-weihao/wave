@@ -1,0 +1,88 @@
+Added Component: Designator=C1(0603)
+Added Component: Designator=C3(C6*7)
+Added Component: Designator=C4(C6*7)
+Added Component: Designator=C9(C6*7)
+Added Component: Designator=C10(1210)
+Added Component: Designator=C34(0603)
+Added Component: Designator=C35(0603)
+Added Component: Designator=C36(0603)
+Added Component: Designator=C37(0603)
+Added Component: Designator=D5(B140)
+Added Component: Designator=D9(D1206)
+Added Component: Designator=L1(L10*10)
+Added Component: Designator=R32(0603)
+Added Component: Designator=R33(0603)
+Added Component: Designator=R34(0603)
+Added Component: Designator=R35(0603)
+Added Component: Designator=R36(0603)
+Added Component: Designator=R37(0603)
+Added Component: Designator=U1(MP24943DN)
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=VCC12V Pin=C1-2
+Added Pin To Net: NetName=VCC12V Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=VCC12V Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=VCC5V Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=VCC5V Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C34-1
+Added Pin To Net: NetName=VCC12V Pin=C34-2
+Added Pin To Net: NetName=GND Pin=C35-1
+Added Pin To Net: NetName=VCC5V Pin=C37-1
+Added Pin To Net: NetName=GND Pin=D5-A
+Added Pin To Net: NetName=VCC5V Pin=D9-1
+Added Pin To Net: NetName=VCC5V Pin=L1-2
+Added Pin To Net: NetName=VCC12V Pin=R32-2
+Added Pin To Net: NetName=GND Pin=R33-2
+Added Pin To Net: NetName=VCC5V Pin=R34-2
+Added Pin To Net: NetName=GND Pin=R36-2
+Added Pin To Net: NetName=VCC5V Pin=R37-1
+Added Pin To Net: NetName=VCC12V Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=NetC36_1 Pin=C36-1
+Added Pin To Net: NetName=NetC36_1 Pin=D5-K
+Added Pin To Net: NetName=NetC36_1 Pin=L1-1
+Added Pin To Net: NetName=NetC36_1 Pin=U1-8
+Added Net: Name=NetC36_1
+Added Pin To Net: NetName=NetC36_2 Pin=C36-2
+Added Pin To Net: NetName=NetC36_2 Pin=D9-2
+Added Pin To Net: NetName=NetC36_2 Pin=U1-7
+Added Net: Name=NetC36_2
+Added Pin To Net: NetName=NetC37_2 Pin=C37-2
+Added Pin To Net: NetName=NetC37_2 Pin=R35-2
+Added Net: Name=NetC37_2
+Added Pin To Net: NetName=NetR32_1 Pin=R32-1
+Added Pin To Net: NetName=NetR32_1 Pin=U1-3
+Added Net: Name=NetR32_1
+Added Pin To Net: NetName=NetR33_1 Pin=R33-1
+Added Pin To Net: NetName=NetR33_1 Pin=R34-1
+Added Pin To Net: NetName=NetR33_1 Pin=R35-1
+Added Pin To Net: NetName=NetR33_1 Pin=U1-4
+Added Net: Name=NetR33_1
+Added Pin To Net: NetName=NetR36_1 Pin=R36-1
+Added Pin To Net: NetName=NetR36_1 Pin=R37-2
+Added Pin To Net: NetName=NetR36_1 Pin=U1-6
+Added Net: Name=NetR36_1
+Added Member To Class: ClassName=DISPLAY Member=Component C1 2.2uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C3 47uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C4 47uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C9 100uf/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C10 22uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C34 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C35 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C36 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C37 150pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component D5 B560C
+Added Member To Class: ClassName=DISPLAY Member=Component D9 MA2YD26(NC)
+Added Member To Class: ClassName=DISPLAY Member=Component L1 33uH/3A
+Added Member To Class: ClassName=DISPLAY Member=Component R32 100K
+Added Member To Class: ClassName=DISPLAY Member=Component R33 57.6K
+Added Member To Class: ClassName=DISPLAY Member=Component R34 301K
+Added Member To Class: ClassName=DISPLAY Member=Component R35 680K
+Added Member To Class: ClassName=DISPLAY Member=Component R36 42.2K
+Added Member To Class: ClassName=DISPLAY Member=Component R37 237K
+Added Member To Class: ClassName=DISPLAY Member=Component U1 MP24943DN
+Added Room: Name=DISPLAY

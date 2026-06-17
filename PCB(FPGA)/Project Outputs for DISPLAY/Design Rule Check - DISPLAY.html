@@ -1,0 +1,545 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 9em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://D:\Users\Public\Documents\Altium\AD22\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">2026/5/12</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">20:00:15</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:02</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc" class="file"><acronym title="D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc">D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">5</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">66</td></tr>
+</table>
+</td>
+</table><a name="ID3VVQ2ELCFWDSFMUQ0VOBHBXALDH2ALK13T13ZBPOYSTSSJU5KVRK"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDGQUKWBRJZ3LXOWU2Y0JGTASXGIDLKYMKQTUORFEYARVYEKCNVVQI">Design contains shelved or modified (but not repoured) polygons. The result of DRC is not correct. Recommended to restore/repour all polygons and proceed with DRC again</a></td>
+<td class="column2">5</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">5</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDZVQQWHJWTA3ANBY5N4WY03CVJXPU43MN1WOZXFZIOYOOYLKAG5F">Clearance Constraint (Gap=8mil) (All),(All)</a></td>
+<td class="column2">66</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDLOKFTRSRG2K1HAIH4JKNGLSUMLC3F53H4CV5MZLNMWE4XNKL44EI">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDVNYU3J1HAKDGMI3YL342BGE1ZOR4U10O1L0XWRKMLOVS24E5JBOC">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDMXZW33XZQGWYEX1BIYBHFJW4GE3YIN0WNHYGTDJ0E2QJYB14UXAN">Width Constraint (Min=5mil) (Max=100mil) (Preferred=8mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDQRFZSY33I42TL0LE1NPDW5SYHNU5X1GB2DJO2OOAXCJ3F3HHZZTK">Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDJMS10EVOZGV4H0VOF4T5VIS5EHWRKHKR1IAHVUHCM0KMH12HYZTO">Hole Size Constraint (Min=1mil) (Max=200mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID5XELXPRVQEK0J4WDHPRSLQWMQCX3S1Y50GS5XTBRPXISBNWDLDRJ">Hole To Hole Clearance (Gap=0mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDH5ADKQSYI5QMFVMTBFEJ54KFVHJPGNKXSB2ETRLNTHJO3EHDRDE">Minimum Solder Mask Sliver (Gap=0mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID5SQ0AJUYXJZGGE3P4S2AGINB2I4TJGOU4SZOCFCX14NNTWJTG00E">Silk To Solder Mask (Clearance=0mil) (IsPad),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDBVW3BHUFI5WHPS5AVIKFH3YB5NJJ3C0IAJK3KOGZJAR5QSIBDZ3G">Silk to Silk (Clearance=0mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDNLBYIXBQHOKDI4CDU22VZULHSDXCI040MUQX51EJHHQVI3LRGKJO">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDORLBML2FMD2XFRBKCMNBXKXHHGNIRDJA3FDB43U1S4RGPSI5QJI">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">66</td>
+</tr>
+</table><br><a name="IDLFOJ2JF1SC2QBDXAJNEUYS1F4MNOSMOYJMCWFIC4SOG5R3YLBSTM"><h2>Warnings</h2></a><a name="IDGQUKWBRJZ3LXOWU2Y0JGTASXGIDLKYMKQTUORFEYARVYEKCNVVQI"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="warning">Design contains shelved or modified (but not repoured) polygons. The result of DRC is not correct. Recommended to restore/repour all polygons and proceed with DRC again</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1">Polygon named: NONET_L-01_P-001</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1">Polygon named: NONET_L-01_P-001</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1">Polygon named: NONET_L-01_P-001</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1">Polygon named: NONET_L-01_P-001</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1">Polygon named: NONET_L-01_P-001</td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDZVQQWHJWTA3ANBY5N4WY03CVJXPU43MN1WOZXFZIOYOOYLKAG5F"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Clearance Constraint (Gap=8mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3372.381mil|Location2.X=3381.631mil|Location1.Y=5875.273mil|Location2.Y=5884.523mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3372.381mil|Location2.X=3381.631mil|Location1.Y=5875.273mil|Location2.Y=5884.523mil|Absolute=True">Clearance Constraint: (6.577mil &lt; 8mil) Between Arc (-940.508mil,220.969mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3956.076mil|Location2.X=3965.326mil|Location1.Y=7421.973mil|Location2.Y=7431.223mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3956.076mil|Location2.X=3965.326mil|Location1.Y=7421.973mil|Location2.Y=7431.223mil|Absolute=True">Clearance Constraint: (0.094mil &lt; 8mil) Between Area Fill (-1156.35mil,883.272mil) (553.295mil,942.327mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1799.779mil|Location2.X=1806.112mil|Location1.Y=5656.514mil|Location2.Y=5662.847mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1799.779mil|Location2.X=1806.112mil|Location1.Y=5656.514mil|Location2.Y=5662.847mil|Absolute=True">Clearance Constraint: (Collision &lt; 8mil) Between Area Fill (-2488.81mil,3.98mil) (-272.469mil,63.035mil) on Top Layer And Track (-2867.094mil,0.751mil)(-81.552mil,0.751mil) on Keep-Out Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1780.219mil|Location2.X=1789.469mil|Location1.Y=7421.958mil|Location2.Y=7431.208mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1780.219mil|Location2.X=1789.469mil|Location1.Y=7421.958mil|Location2.Y=7431.208mil|Absolute=True">Clearance Constraint: (0.125mil &lt; 8mil) Between Area Fill (-2506.912mil,1708.536mil) (-295.928mil,1767.591mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1804.79mil|Location2.X=1811.124mil|Location1.Y=5656.514mil|Location2.Y=5662.847mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1804.79mil|Location2.X=1811.124mil|Location1.Y=5656.514mil|Location2.Y=5662.847mil|Absolute=True">Clearance Constraint: (Collision &lt; 8mil) Between Area Fill (-3395.132mil,856.347mil) (-1631.521mil,915.402mil) on Top Layer And Track (-2867.094mil,0.751mil)(-81.552mil,0.751mil) on Keep-Out Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1744.277mil|Location2.X=1753.527mil|Location1.Y=7422.002mil|Location2.Y=7431.252mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1744.277mil|Location2.X=1753.527mil|Location1.Y=7422.002mil|Location2.Y=7431.252mil|Absolute=True">Clearance Constraint: (0.036mil &lt; 8mil) Between Area Fill (-3395.132mil,856.347mil) (-1631.521mil,915.402mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1655.045mil|Location2.X=1664.295mil|Location1.Y=6559.654mil|Location2.Y=6568.904mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1655.045mil|Location2.X=1664.295mil|Location1.Y=6559.654mil|Location2.Y=6568.904mil|Absolute=True">Clearance Constraint: (7.872mil &lt; 8mil) Between Pad C49-1(-2617mil,916mil) on Top Layer And Polygon Region (2 hole(s)) Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3433.343mil|Location2.X=3442.593mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3433.343mil|Location2.X=3442.593mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Pad U2-11(-863.63mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3453.028mil|Location2.X=3462.278mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3453.028mil|Location2.X=3462.278mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Pad U2-9(-824.26mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6993.682mil|Location2.Y=7002.932mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6993.682mil|Location2.Y=7002.932mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-100(-603.787mil,1349.22mil) on Top Layer And Pad U2-99(-603.787mil,1329.535mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3413.659mil|Location2.X=3422.909mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3413.659mil|Location2.X=3422.909mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-11(-863.63mil,1412.213mil) on Top Layer And Pad U2-12(-883.315mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3393.973mil|Location2.X=3403.223mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3393.973mil|Location2.X=3403.223mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-12(-883.315mil,1412.213mil) on Top Layer And Pad U2-13(-903mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3374.288mil|Location2.X=3383.538mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3374.288mil|Location2.X=3383.538mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-13(-903mil,1412.213mil) on Top Layer And Pad U2-14(-922.685mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3354.603mil|Location2.X=3363.853mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3354.603mil|Location2.X=3363.853mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-14(-922.685mil,1412.213mil) on Top Layer And Pad U2-15(-942.37mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3352.941mil|Location2.X=3362.191mil|Location1.Y=7100.287mil|Location2.Y=7109.537mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3352.941mil|Location2.X=3362.191mil|Location1.Y=7100.287mil|Location2.Y=7109.537mil|Absolute=True">Clearance Constraint: (6.434mil &lt; 8mil) Between Pad U2-15(-942.37mil,1412.213mil) on Top Layer And Track (-936mil,1458mil)(-922.685mil,1444.685mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3275.863mil|Location2.X=3285.113mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3275.863mil|Location2.X=3285.113mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-18(-1001.425mil,1412.213mil) on Top Layer And Pad U2-19(-1021.11mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3236.493mil|Location2.X=3245.743mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3236.493mil|Location2.X=3245.743mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-20(-1040.795mil,1412.213mil) on Top Layer And Pad U2-21(-1060.48mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3197.123mil|Location2.X=3206.373mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3197.123mil|Location2.X=3206.373mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-22(-1080.165mil,1412.213mil) on Top Layer And Pad U2-23(-1099.85mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3157.753mil|Location2.X=3167.003mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3157.753mil|Location2.X=3167.003mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-24(-1119.535mil,1412.213mil) on Top Layer And Pad U2-25(-1139.22mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6993.682mil|Location2.Y=7002.932mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6993.682mil|Location2.Y=7002.932mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-26(-1202.213mil,1349.22mil) on Top Layer And Pad U2-27(-1202.213mil,1329.535mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6973.997mil|Location2.Y=6983.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6973.997mil|Location2.Y=6983.247mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-27(-1202.213mil,1329.535mil) on Top Layer And Pad U2-28(-1202.213mil,1309.85mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6954.312mil|Location2.Y=6963.562mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6954.312mil|Location2.Y=6963.562mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-28(-1202.213mil,1309.85mil) on Top Layer And Pad U2-29(-1202.213mil,1290.165mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6914.942mil|Location2.Y=6924.192mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6914.942mil|Location2.Y=6924.192mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-30(-1202.213mil,1270.48mil) on Top Layer And Pad U2-31(-1202.213mil,1250.795mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6895.257mil|Location2.Y=6904.507mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6895.257mil|Location2.Y=6904.507mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-31(-1202.213mil,1250.795mil) on Top Layer And Pad U2-32(-1202.213mil,1231.11mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6875.572mil|Location2.Y=6884.822mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6875.572mil|Location2.Y=6884.822mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-32(-1202.213mil,1231.11mil) on Top Layer And Pad U2-33(-1202.213mil,1211.425mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6796.832mil|Location2.Y=6806.082mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6796.832mil|Location2.Y=6806.082mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-36(-1202.213mil,1152.37mil) on Top Layer And Pad U2-37(-1202.213mil,1132.685mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6777.147mil|Location2.Y=6786.397mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6777.147mil|Location2.Y=6786.397mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-37(-1202.213mil,1132.685mil) on Top Layer And Pad U2-38(-1202.213mil,1113mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6757.462mil|Location2.Y=6766.712mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6757.462mil|Location2.Y=6766.712mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-38(-1202.213mil,1113mil) on Top Layer And Pad U2-39(-1202.213mil,1093.315mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6737.776mil|Location2.Y=6747.026mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6737.776mil|Location2.Y=6747.026mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-39(-1202.213mil,1093.315mil) on Top Layer And Pad U2-40(-1202.213mil,1073.63mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6718.092mil|Location2.Y=6727.342mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6718.092mil|Location2.Y=6727.342mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-40(-1202.213mil,1073.63mil) on Top Layer And Pad U2-41(-1202.213mil,1053.945mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6698.406mil|Location2.Y=6707.656mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6698.406mil|Location2.Y=6707.656mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-41(-1202.213mil,1053.945mil) on Top Layer And Pad U2-42(-1202.213mil,1034.26mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6678.721mil|Location2.Y=6687.971mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6678.721mil|Location2.Y=6687.971mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-42(-1202.213mil,1034.26mil) on Top Layer And Pad U2-43(-1202.213mil,1014.575mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6659.036mil|Location2.Y=6668.286mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6659.036mil|Location2.Y=6668.286mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-43(-1202.213mil,1014.575mil) on Top Layer And Pad U2-44(-1202.213mil,994.89mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6639.351mil|Location2.Y=6648.601mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6639.351mil|Location2.Y=6648.601mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-44(-1202.213mil,994.89mil) on Top Layer And Pad U2-45(-1202.213mil,975.205mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6619.666mil|Location2.Y=6628.916mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6619.666mil|Location2.Y=6628.916mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-45(-1202.213mil,975.205mil) on Top Layer And Pad U2-46(-1202.213mil,955.52mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6599.981mil|Location2.Y=6609.231mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6599.981mil|Location2.Y=6609.231mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-46(-1202.213mil,955.52mil) on Top Layer And Pad U2-47(-1202.213mil,935.835mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6560.611mil|Location2.Y=6569.861mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6560.611mil|Location2.Y=6569.861mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-48(-1202.213mil,916.15mil) on Top Layer And Pad U2-49(-1202.213mil,896.465mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6540.926mil|Location2.Y=6550.176mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3053.422mil|Location2.X=3062.672mil|Location1.Y=6540.926mil|Location2.Y=6550.176mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-49(-1202.213mil,896.465mil) on Top Layer And Pad U2-50(-1202.213mil,876.779mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3531.769mil|Location2.X=3541.019mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3531.769mil|Location2.X=3541.019mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-5(-745.52mil,1412.213mil) on Top Layer And Pad U2-6(-765.205mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3216.808mil|Location2.X=3226.058mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3216.808mil|Location2.X=3226.058mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-54(-1080.165mil,813.787mil) on Top Layer And Pad U2-55(-1060.48mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3236.493mil|Location2.X=3245.743mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3236.493mil|Location2.X=3245.743mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-55(-1060.48mil,813.787mil) on Top Layer And Pad U2-56(-1040.795mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3256.178mil|Location2.X=3265.428mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3256.178mil|Location2.X=3265.428mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-56(-1040.795mil,813.787mil) on Top Layer And Pad U2-57(-1021.11mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3275.863mil|Location2.X=3285.113mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3275.863mil|Location2.X=3285.113mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-57(-1021.11mil,813.787mil) on Top Layer And Pad U2-58(-1001.425mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3512.084mil|Location2.X=3521.334mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3512.084mil|Location2.X=3521.334mil|Location1.Y=7098.013mil|Location2.Y=7107.263mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-6(-765.205mil,1412.213mil) on Top Layer And Pad U2-7(-784.89mil,1412.213mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3334.918mil|Location2.X=3344.168mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3334.918mil|Location2.X=3344.168mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-60(-962.055mil,813.787mil) on Top Layer And Pad U2-61(-942.37mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3354.603mil|Location2.X=3363.853mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3354.603mil|Location2.X=3363.853mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-61(-942.37mil,813.787mil) on Top Layer And Pad U2-62(-922.685mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3374.288mil|Location2.X=3383.538mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3374.288mil|Location2.X=3383.538mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-62(-922.685mil,813.787mil) on Top Layer And Pad U2-63(-903mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3472.714mil|Location2.X=3481.964mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3472.714mil|Location2.X=3481.964mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-67(-824.26mil,813.787mil) on Top Layer And Pad U2-68(-804.575mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3492.399mil|Location2.X=3501.649mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3492.399mil|Location2.X=3501.649mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-68(-804.575mil,813.787mil) on Top Layer And Pad U2-69(-784.89mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3512.084mil|Location2.X=3521.334mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3512.084mil|Location2.X=3521.334mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-69(-784.89mil,813.787mil) on Top Layer And Pad U2-70(-765.205mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3551.454mil|Location2.X=3560.704mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3551.454mil|Location2.X=3560.704mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-71(-745.52mil,813.787mil) on Top Layer And Pad U2-72(-725.835mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3571.139mil|Location2.X=3580.389mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3571.139mil|Location2.X=3580.389mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-72(-725.835mil,813.787mil) on Top Layer And Pad U2-73(-706.149mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3590.824mil|Location2.X=3600.074mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3590.824mil|Location2.X=3600.074mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-73(-706.149mil,813.787mil) on Top Layer And Pad U2-74(-686.464mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3610.509mil|Location2.X=3619.759mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3610.509mil|Location2.X=3619.759mil|Location1.Y=6499.587mil|Location2.Y=6508.837mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-74(-686.464mil,813.787mil) on Top Layer And Pad U2-75(-666.779mil,813.787mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6540.926mil|Location2.Y=6550.176mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6540.926mil|Location2.Y=6550.176mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-76(-603.787mil,876.779mil) on Top Layer And Pad U2-77(-603.787mil,896.465mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6619.666mil|Location2.Y=6628.916mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6619.666mil|Location2.Y=6628.916mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-80(-603.787mil,955.52mil) on Top Layer And Pad U2-81(-603.787mil,975.205mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6639.351mil|Location2.Y=6648.601mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6639.351mil|Location2.Y=6648.601mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-81(-603.787mil,975.205mil) on Top Layer And Pad U2-82(-603.787mil,994.89mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6659.036mil|Location2.Y=6668.286mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6659.036mil|Location2.Y=6668.286mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-82(-603.787mil,994.89mil) on Top Layer And Pad U2-83(-603.787mil,1014.575mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6718.092mil|Location2.Y=6727.342mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6718.092mil|Location2.Y=6727.342mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-85(-603.787mil,1053.945mil) on Top Layer And Pad U2-86(-603.787mil,1073.63mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6737.776mil|Location2.Y=6747.026mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6737.776mil|Location2.Y=6747.026mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-86(-603.787mil,1073.63mil) on Top Layer And Pad U2-87(-603.787mil,1093.315mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6836.202mil|Location2.Y=6845.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6836.202mil|Location2.Y=6845.452mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-91(-603.787mil,1172.055mil) on Top Layer And Pad U2-92(-603.787mil,1191.74mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6855.887mil|Location2.Y=6865.137mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6855.887mil|Location2.Y=6865.137mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-92(-603.787mil,1191.74mil) on Top Layer And Pad U2-93(-603.787mil,1211.425mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6875.572mil|Location2.Y=6884.822mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6875.572mil|Location2.Y=6884.822mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-93(-603.787mil,1211.425mil) on Top Layer And Pad U2-94(-603.787mil,1231.11mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6895.257mil|Location2.Y=6904.507mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6895.257mil|Location2.Y=6904.507mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-94(-603.787mil,1231.11mil) on Top Layer And Pad U2-95(-603.787mil,1250.795mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6973.997mil|Location2.Y=6983.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.847mil|Location2.X=3661.097mil|Location1.Y=6973.997mil|Location2.Y=6983.247mil|Absolute=True">Clearance Constraint: (7.874mil &lt; 8mil) Between Pad U2-98(-603.787mil,1309.85mil) on Top Layer And Pad U2-99(-603.787mil,1329.535mil) on Top Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\%E6%9C%A8%E6%9E%97%E7%94%B5%E5%AD%90\%E5%AD%94%E5%B7%A5\%E9%94%AF%E9%BD%BF%E6%B3%A2\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3372.381mil|Location2.X=3381.631mil|Location1.Y=5875.273mil|Location2.Y=5884.523mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\木林电子\孔工\锯齿波\PCB(303) -2\DISPLAY.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3372.381mil|Location2.X=3381.631mil|Location1.Y=5875.273mil|Location2.Y=5884.523mil|Absolute=True">Clearance Constraint: (6.577mil &lt; 8mil) Between Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer And Track (-927.539mil,220.969mil)(-927.539mil,263.047mil) on Top Layer </acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

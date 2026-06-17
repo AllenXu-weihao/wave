@@ -1,0 +1,7 @@
+Change Component DesignItemId : Designator=C3 Old DesignItemId=CAP New DesignItemId=Cap Pol1
+Change Component Footprint: Designator=C3 Old Footprint=C0603 New Footprint=C1210
+Change Component Footprint: Designator=C2 Old Footprint=CAP6.6X6.6 New Footprint=C1210
+Change Component Comment : Designator=R1 Old Comment=20K/1% New Comment=31K/1%
+Change Component Comment : Designator=C3 Old Comment=22pf/50v New Comment=22uf/16v
+Change Component Comment : Designator=C2 Old Comment=47uf/50v New Comment=22uf/16v
+Change Component Comment : Designator=F4 Old Comment=200ma/9V£¨PPTC£© New Comment=500ma/30V£¨PPTC£©

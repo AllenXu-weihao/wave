@@ -1,0 +1,21 @@
+Added Component: Designator=U8(SOP-20W)
+Added Pin To Net: NetName=NetR27_2 Pin=U8-1
+Added Pin To Net: NetName=NetR29_2 Pin=U8-2
+Added Pin To Net: NetName=NetR30_2 Pin=U8-3
+Added Pin To Net: NetName=NetR32_2 Pin=U8-4
+Added Pin To Net: NetName=NetR33_2 Pin=U8-5
+Added Pin To Net: NetName=NetR34_2 Pin=U8-6
+Added Pin To Net: NetName=NetR35_2 Pin=U8-7
+Added Pin To Net: NetName=L1 Pin=U8-9
+Added Pin To Net: NetName=L2 Pin=U8-10
+Added Pin To Net: NetName=L3 Pin=U8-11
+Added Pin To Net: NetName=L4 Pin=U8-12
+Added Pin To Net: NetName=L5 Pin=U8-13
+Added Pin To Net: NetName=L6 Pin=U8-14
+Added Pin To Net: NetName=L7 Pin=U8-15
+Added Pin To Net: NetName=VCC5V Pin=U8-16
+Added Pin To Net: NetName=EN Pin=U8-17
+Added Pin To Net: NetName=CLK Pin=U8-18
+Added Pin To Net: NetName=DATA Pin=U8-19
+Added Pin To Net: NetName=GND Pin=U8-20
+Added Member To Class: ClassName=DISPLAY Member=Component U8 LM81628A

@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=NetANT1_1 Pin=C16-2
+Change Component Comment : Designator=C16 Old Comment=47pF/50V New Comment=10PF/50V
+Added Component: Designator=C52(C0402)
+Added Component: Designator=C53(C0402)
+Added Component: Designator=L6(L0402)
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Basic Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sunlord"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SDCL1608C47NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Inductance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "SDCL1608C47NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C29683"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetANT1_1 Pin=C52-1
+Added Pin To Net: NetName=GND Pin=C52-2
+Added Pin To Net: NetName=GND Pin=C53-2
+Added Pin To Net: NetName=NetANT1_1 Pin=L6-1
+Added Pin To Net: NetName=NetC16_2 Pin=C16-2
+Added Pin To Net: NetName=NetC16_2 Pin=C53-1
+Added Pin To Net: NetName=NetC16_2 Pin=L6-2
+Added Net: Name=NetC16_2
+Added Member To Class: ClassName=DISPLAY Member=Component C45 10UF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C52 NC
+Added Member To Class: ClassName=DISPLAY Member=Component C53 NC
+Added Member To Class: ClassName=DISPLAY Member=Component L6 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R15 499R

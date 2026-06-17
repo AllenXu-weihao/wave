@@ -1,0 +1,10 @@
+Added Component: Designator=U3(SOIC8_W)
+Added Pin To Net: NetName=SPI1_CS1 Pin=U3-1
+Added Pin To Net: NetName=SPI1_MISO Pin=U3-2
+Added Pin To Net: NetName=NetR7_2 Pin=U3-3
+Added Pin To Net: NetName=GND Pin=U3-4
+Added Pin To Net: NetName=SPI1_MOSI Pin=U3-5
+Added Pin To Net: NetName=SPI1_SCK Pin=U3-6
+Added Pin To Net: NetName=VCC3V3 Pin=U3-7
+Added Pin To Net: NetName=VCC3V3 Pin=U3-8
+Added Member To Class: ClassName=DISPLAY Member=Component U3 W25Q64FVSS

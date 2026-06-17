@@ -1,0 +1,13 @@
+Change Component Footprint: Designator=C20 Old Footprint=C0402 New Footprint=C0603
+Change Component Footprint: Designator=C41 Old Footprint=C0402 New Footprint=C0603
+Change Component Footprint: Designator=C42 Old Footprint=C0402 New Footprint=C0603
+Change Component Footprint: Designator=C38 Old Footprint=C0603 New Footprint=C0402
+Change Component Footprint: Designator=C40 Old Footprint=C0805 New Footprint=C0402
+Change Component Footprint: Designator=C39 Old Footprint=C0805 New Footprint=C0603
+Change Component Footprint: Designator=L5 Old Footprint=L7X7 New Footprint=CDRH74
+Change Component Comment : Designator=C35 Old Comment=10uF/35V New Comment=10uF/25V
+Change Component Comment : Designator=C36 Old Comment=10uF/35V New Comment=10uF/25V
+Change Component Comment : Designator=C38 Old Comment=10uF/35V New Comment=10uF/25V
+Change Component Comment : Designator=C41 Old Comment=10uF/35V New Comment=10uF/25V
+Change Component Comment : Designator=C42 Old Comment=10uF/35V New Comment=10uF/25V
+Change Component Comment : Designator=C45 Old Comment=10UF/35V New Comment=10UF/25V

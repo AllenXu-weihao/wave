@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>HEX 波形数据验证工具</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0e17; color: #e0e0e0; font-family: 'Consolas', 'Courier New', monospace; }
+  #top-bar { background: #111827; border-bottom: 1px solid #1e293b; padding: 10px 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  #top-bar h1 { font-size: 15px; color: #38bdf8; }
+  .tag { background: #1e293b; border: 1px solid #334155; border-radius: 4px; padding: 3px 10px; font-size: 12px; color: #94a3b8; }
+  .tag.green { border-color: #22c55e; color: #22c55e; }
+  .tag.yellow { border-color: #eab308; color: #eab308; }
+  #layout { display: flex; height: calc(100vh - 48px); }
+  #left-panel { width: 380px; background: #111827; border-right: 1px solid #1e293b; display: flex; flex-direction: column; overflow: hidden; }
+  #right-panel { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  #canvas-wrap { flex: 1; position: relative; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #input-section { padding: 14px; border-bottom: 1px solid #1e293b; }
+  #input-section h3 { font-size: 12px; color: #38bdf8; margin-bottom: 8px; }
+  #hex-input { width: 100%; height: 180px; background: #0f172a; border: 1px solid #334155; border-radius: 6px; color: #e2e8f0; font-family: 'Consolas', monospace; font-size: 12px; padding: 10px; resize: vertical; outline: none; }
+  #hex-input:focus { border-color: #38bdf8; }
+  #btn-row { display: flex; gap: 8px; margin-top: 8px; }
+  .btn { background: #1e293b; border: 1px solid #334155; color: #e2e8f0; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 11px; font-family: inherit; flex: 1; transition: all 0.15s; }
+  .btn:hover { background: #334155; border-color: #38bdf8; color: #38bdf8; }
+  .btn.green { border-color: #22c55e; color: #22c55e; }
+  .btn.green:hover { background: rgba(34,197,94,0.1); }
+  .btn.yellow { border-color: #eab308; color: #eab308; }
+  .btn.yellow:hover { background: rgba(234,179,8,0.1); }
+  .btn.red { border-color: #ef4444; color: #ef4444; }
+  .btn.red:hover { background: rgba(239,68,68,0.1); }
+  #info-section { padding: 14px; border-bottom: 1px solid #1e293b; }
+  #info-section h3 { font-size: 12px; color: #38bdf8; margin-bottom: 8px; }
+  .info-row { display: flex; justify-content: space-between; padding: 4px 0; font-size: 11px; border-bottom: 1px solid #0f172a; }
+  .info-row .lbl { color: #64748b; }
+  .info-row .val { color: #e2e8f0; font-weight: bold; }
+  #cursor-info { padding: 14px; border-bottom: 1px solid #1e293b; }
+  #cursor-info h3 { font-size: 12px; color: #38bdf8; margin-bottom: 8px; }
+  .ci-row { font-size: 11px; padding: 3px 0; }
+  .ci-label { color: #64748b; display: inline-block; width: 90px; }
+  .ci-val { color: #f1f5f9; }
+  #stats-section { padding: 14px; flex: 1; overflow-y: auto; }
+  #stats-section h3 { font-size: 12px; color: #38bdf8; margin-bottom: 8px; }
+  .stat-box { background: #0f172a; border: 1px solid #1e293b; border-radius: 4px; padding: 8px; margin-bottom: 6px; }
+  .stat-box .sl { font-size: 10px; color: #64748b; }
+  .stat-box .sv { font-size: 13px; color: #38bdf8; font-weight: bold; }
+  #export-section { padding: 14px; border-bottom: 1px solid #1e293b; }
+  #export-section h3 { font-size: 12px; color: #38bdf8; margin-bottom: 8px; }
+  #array-name-input { width: 100%; background: #0f172a; border: 1px solid #334155; border-radius: 4px; color: #e2e8f0; font-family: 'Consolas',monospace; font-size: 12px; padding: 6px 8px; outline: none; margin-bottom: 8px; }
+  #array-name-input:focus { border-color: #38bdf8; }
+  .export-btn-row { display: flex; gap: 6px; margin-bottom: 6px; }
+  .export-btn-row .btn { flex: 1; padding: 6px 0; font-size: 11px; }
+  #format-hint { font-size: 10px; color: #475569; line-height: 1.6; margin-top: 8px; }
+  #error-msg { background: rgba(239,68,68,0.1); border: 1px solid #ef4444; border-radius: 4px; padding: 8px; font-size: 11px; color: #fca5a5; margin-top: 8px; display: none; }
+  #success-msg { background: rgba(34,197,94,0.1); border: 1px solid #22c55e; border-radius: 4px; padding: 8px; font-size: 11px; color: #86efac; margin-top: 8px; display: none; }
+  #wave-title { padding: 10px 16px; background: #111827; border-bottom: 1px solid #1e293b; font-size: 12px; color: #94a3b8; display: flex; gap: 16px; align-items: center; }
+  #wave-title span { color: #38bdf8; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div id="top-bar">
+  <h1>🔍 HEX 波形数据验证工具</h1>
+  <span class="tag green">支持 14-bit DAC</span>
+  <span class="tag">0x0000 ~ 0x3FFF</span>
+  <span class="tag yellow">粘贴即可视化</span>
+</div>
+
+<div id="layout">
+  <!-- 左侧输入面板 -->
+  <div id="left-panel">
+    <div id="input-section">
+      <h3>📋 粘贴 HEX 数据</h3>
+      <textarea id="hex-input" placeholder="支持以下格式（自动识别）：&#10;&#10;1. 带0x前缀：0x0000, 0x0020, 0x0040, ...&#10;2. 纯十六进制：0000, 0020, 0040, ...&#10;3. 十进制数字：0, 32, 64, ...&#10;4. 每行一个数&#10;&#10;示例：&#10;0x0000, 0x0020, 0x0040, 0x3FFF, 0x0000"></textarea>
+      <div id="btn-row">
+        <button class="btn green" onclick="parseAndPlot()">▶ 解析并绘图</button>
+        <button class="btn" onclick="loadExample('single')">单三角</button>
+        <button class="btn" onclick="loadExample('triple')">三等腰</button>
+        <button class="btn" onclick="loadExample('wide')">宽窄</button>
+        <button class="btn red" onclick="clearAll()">清空</button>
+      </div>
+      <div id="format-hint">
+        支持的分割符：逗号 <code>,</code> 、空格 <code>&nbsp;</code> 、换行 <code>\n</code><br>
+        自动忽略非数字字符，自动识别进制（0x开头=HEX，纯数字=DEC）
+      </div>
+      <div id="error-msg"></div>
+      <div id="success-msg"></div>
+    </div>
+
+    <div id="info-section">
+      <h3>📊 数据概览</h3>
+      <div class="info-row"><span class="lbl">数据点数</span><span class="val" id="info-pts">—</span></div>
+      <div class="info-row"><span class="lbl">最小值</span><span class="val" id="info-min">—</span></div>
+      <div class="info-row"><span class="lbl">最大值</span><span class="val" id="info-max">—</span></div>
+      <div class="info-row"><span class="lbl">量程匹配</span><span class="val" id="info-range">—</span></div>
+      <div class="info-row"><span class="lbl">顶点数</span><span class="val" id="info-peaks">—</span></div>
+      <div class="info-row"><span class="lbl">底点数</span><span class="val" id="info-valleys">—</span></div>
+    </div>
+
+    <div id="export-section">
+      <h3>💾 导出 int16_t 数组</h3>
+      <input id="array-name-input" type="text" placeholder="数组名，默认 sawtooth_buf" value="sawtooth_buf">
+      <div class="export-btn-row">
+        <button class="btn green" onclick="exportInt16('multiline')">📄 多行格式 .c</button>
+        <button class="btn yellow" onclick="exportInt16('singleline')">📄 单行格式 .c</button>
+      </div>
+      <div class="export-btn-row">
+        <button class="btn" onclick="exportInt16('multiline_txt')">📃 多行 .txt</button>
+        <button class="btn red" onclick="copyInt16ToClipboard()">📋 复制到剪贴板</button>
+      </div>
+      <div id="export-hint" style="font-size:10px;color:#475569;line-height:1.6;margin-top:6px;">
+        多行格式：每行8个，方便阅读<br>
+        单行格式：紧凑一行，直接贴代码<br>
+        导出文件名自动使用数组名
+      </div>
+    </div>
+
+    <div id="cursor-info">
+      <h3>📌 光标读数</h3>
+      <div class="ci-row"><span class="ci-label">索引 (点)</span><span class="ci-val" id="ci-x">—</span></div>
+      <div class="ci-row"><span class="ci-label">DAC 值 (DEC)</span><span class="ci-val" id="ci-y">—</span></div>
+      <div class="ci-row"><span class="ci-label">HEX</span><span class="ci-val" id="ci-hex">—</span></div>
+      <div class="ci-row"><span class="ci-label">百分比</span><span class="ci-val" id="ci-pct">—</span></div>
+    </div>
+
+    <div id="stats-section">
+      <h3>📐 波形统计</h3>
+      <div id="stats-content">
+        <div style="color:#64748b;font-size:11px;">解析数据后显示...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 右侧绘图区 -->
+  <div id="right-panel">
+    <div id="wave-title">
+      <span id="title-name">等待输入数据...</span>
+      <span id="title-pts"></span>
+      <span id="title-dac"></span>
+    </div>
+    <div id="canvas-wrap">
+      <canvas id="cv"></canvas>
+    </div>
+  </div>
+</div>
+
+<script>
+// ========== 全局状态 ==========
+let waveData = [];
+let hoverX = -1;
+const DAC_MAX = 16383;
+const DAC_HEX = '0x3FFF';
+
+// ========== 解析 HEX/DEC 数据 ==========
+function parseInput(text) {
+  // 去掉注释行（以 // 或 ; 或 -- 开头）
+  text = text.replace(/(\/\/|;|--).*$/gm, '');
+  // 去掉 int16_t ... = { 和结尾的 };
+  text = text.replace(/int16_t\s+\w+\s*\[\]\s*=\s*\{/g, '');
+  text = text.replace(/\}\s*;/g, '');
+  // 去掉大括号
+  text = text.replace(/[{}]/g, '');
+  // 按逗号、空格、换行、制表符分割
+  const tokens = text.split(/[, \t\n\r]+/).filter(t => t.trim() !== '');
+  const result = [];
+  for (const tok of tokens) {
+    const t = tok.trim();
+    if (!t) continue;
+    let val;
+    if (t.startsWith('0x') || t.startsWith('0X')) {
+      val = parseInt(t, 16);
+    } else if (/^[0-9a-fA-F]+$/.test(t) && t.length > 2) {
+      // 纯HEX字符串（无0x前缀），长度>2认为是HEX
+      val = parseInt(t, 16);
+    } else {
+      val = parseInt(t, 10);
+    }
+    if (isNaN(val) || val < 0 || val > 65535) {
+      console.warn('跳过无效数据:', t);
+      continue;
+    }
+    result.push(val);
+  }
+  return result;
+}
+
+// ========== 示例数据 ==========
+function getExample(type) {
+  const DAC_MAX = 16383;
+  if (type === 'single') {
+    // 单等腰三角波 2048点
+    const d = [];
+    for (let i = 0; i <= 1023; i++) d.push(Math.round(DAC_MAX * i / 1023));
+    for (let i = 1024; i < 2048; i++) d.push(Math.round(DAC_MAX * (2047 - i) / 1023));
+    return d;
+  } else if (type === 'triple') {
+    const d = [];
+    for (let i = 0; i < 1024; i++) d.push(i <= 511 ? Math.round(DAC_MAX*i/511) : Math.round(DAC_MAX*(1023-i)/511));
+    for (let i = 0; i < 512; i++) d.push(i <= 255 ? Math.round(DAC_MAX*i/255) : Math.round(DAC_MAX*(511-i)/255));
+    for (let i = 0; i < 512; i++) d.push(i <= 255 ? Math.round(DAC_MAX*i/255) : Math.round(DAC_MAX*(511-i)/255));
+    return d;
+  } else if (type === 'wide') {
+    const d = [];
+    for (let i = 0; i <= 1023; i++) d.push(Math.round(DAC_MAX * i / 1023));
+    for (let i = 0; i < 512; i++) d.push(Math.round(DAC_MAX * (511 - i) / 511));
+    for (let i = 0; i < 512; i++) d.push(Math.round(DAC_MAX * i / 511));
+    return d;
+  }
+  return [];
+}
+
+function loadExample(type) {
+  const d = getExample(type);
+  const names = { single: '单等腰三角波', triple: '三等腰三角波', wide: '宽窄三角波' };
+  // 写入输入框（HEX格式，每行8个）
+  let text = '';
+  for (let i = 0; i < d.length; i++) {
+    text += '0x' + d[i].toString(16).toUpperCase().padStart(4, '0');
+    if (i < d.length - 1) text += ', ';
+    if ((i + 1) % 8 === 0) text += '\n';
+  }
+  document.getElementById('hex-input').value = text;
+  waveData = d;
+  updateAll();
+  draw();
+}
+
+// ========== 解析并绘图 ==========
+function parseAndPlot() {
+  const text = document.getElementById('hex-input').value;
+  if (!text.trim()) {
+    showError('请输入数据！');
+    return;
+  }
+  const data = parseInput(text);
+  if (data.length === 0) {
+    showError('未解析到有效数据，请检查格式！');
+    return;
+  }
+  waveData = data;
+  showSuccess(`成功解析 ${data.length} 个数据点`);
+  updateAll();
+  draw();
+}
+
+// ========== 更新所有信息面板 ==========
+function updateAll() {
+  if (waveData.length === 0) return;
+  const d = waveData;
+  const min = Math.min(...d);
+  const max = Math.max(...d);
+  const pts = d.length;
+
+  // 数据概览
+  document.getElementById('info-pts').textContent = pts;
+  document.getElementById('info-min').textContent = `${min} (0x${min.toString(16).toUpperCase().padStart(4,'0')})`;
+  document.getElementById('info-max').textContent = `${max} (0x${max.toString(16).toUpperCase().padStart(4,'0')})`;
+
+  // 量程匹配
+  let rangeStr = '';
+  if (max === DAC_MAX && min === 0) rangeStr = '✓ 满量程';
+  else if (max > DAC_MAX) rangeStr = '⚠ 超出14位';
+  else rangeStr = `上限 ${(max/DAC_MAX*100).toFixed(1)}%`;
+  document.getElementById('info-range').textContent = rangeStr;
+
+  // 找顶点和底点
+  const peaks = [], valleys = [];
+  for (let i = 1; i < pts - 1; i++) {
+    if (d[i] > d[i-1] && d[i] > d[i+1]) peaks.push(i);
+    if (d[i] < d[i-1] && d[i] < d[i+1]) valleys.push(i);
+  }
+  // 检查端点
+  if (pts >= 2 && d[0] > d[1]) peaks.push(0);
+  if (pts >= 2 && d[0] < d[1]) valleys.push(0);
+  if (pts >= 2 && d[pts-1] > d[pts-2]) peaks.push(pts-1);
+  if (pts >= 2 && d[pts-1] < d[pts-2]) valleys.push(pts-1);
+
+  document.getElementById('info-peaks').textContent = peaks.length > 0 ? peaks.join(', ') : '无';
+  document.getElementById('info-valleys').textContent = valleys.length > 0 ? valleys.join(', ') : '无';
+
+  // 标题
+  document.getElementById('title-name').textContent = `自定义波形 (${pts}点)`;
+  document.getElementById('title-pts').textContent = `点数: ${pts}`;
+  document.getElementById('title-dac').textContent = `DAC: ${min}~${max}`;
+
+  // 统计面板
+  let statsHTML = '';
+  statsHTML += `<div class="stat-box"><div class="sl">数据点数</div><div class="sv">${pts}</div></div>`;
+  statsHTML += `<div class="stat-box"><div class="sl">最小值</div><div class="sv">${min} / 0x${min.toString(16).toUpperCase().padStart(4,'0')}</div></div>`;
+  statsHTML += `<div class="stat-box"><div class="sl">最大值</div><div class="sv">${max} / 0x${max.toString(16).toUpperCase().padStart(4,'0')}</div></div>`;
+  statsHTML += `<div class="stat-box"><div class="sl">平均值</div><div class="sv">${(d.reduce((a,b)=>a+b,0)/pts).toFixed(1)}</div></div>`;
+
+  // 检查是否为14位DAC
+  if (max <= DAC_MAX) {
+    statsHTML += `<div class="stat-box" style="border-color:#22c55e"><div class="sl">DAC位宽</div><div class="sv" style="color:#22c55e">≤14位 (合法)</div></div>`;
+  } else {
+    statsHTML += `<div class="stat-box" style="border-color:#ef4444"><div class="sl">DAC位宽</div><div class="sv" style="color:#ef4444">超出14位！最大 ${max}</div></div>`;
+  }
+
+  // 顶点详情
+  if (peaks.length > 0 && peaks.length <= 20) {
+    let peakStr = peaks.map(p => `点${p}=${d[p]}(0x${d[p].toString(16).toUpperCase().padStart(4,'0')})`).join('<br>');
+    statsHTML += `<div class="stat-box"><div class="sl">顶点列表</div><div style="font-size:11px;color:#f1f5f9;line-height:1.6">${peakStr}</div></div>`;
+  }
+  // 底点详情
+  if (valleys.length > 0 && valleys.length <= 20) {
+    let valStr = valleys.map(p => `点${p}=${d[p]}(0x${d[p].toString(16).toUpperCase().padStart(4,'0')})`).join('<br>');
+    statsHTML += `<div class="stat-box"><div class="sl">底点列表</div><div style="font-size:11px;color:#f1f5f9;line-height:1.6">${valStr}</div></div>`;
+  }
+
+  document.getElementById('stats-content').innerHTML = statsHTML;
+}
+
+// ========== 绘图 ==========
+const canvas = document.getElementById('cv');
+const ctx = canvas.getContext('2d');
+
+function resize() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  canvas.width = rect.width * devicePixelRatio;
+  canvas.height = rect.height * devicePixelRatio;
+  canvas.style.width = rect.width + 'px';
+  canvas.style.height = rect.height + 'px';
+  draw();
+}
+
+function toHex4(v) { return v.toString(16).toUpperCase().padStart(4, '0'); }
+
+function draw() {
+  const W = canvas.width, H = canvas.height;
+  const dpr = devicePixelRatio;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const plotW = W / dpr, plotH = H / dpr;
+  const padL = 72, padR = 20, padT = 40, padB = 48;
+  const gw = plotW - padL - padR, gh = plotH - padT - padB;
+
+  const n = waveData.length;
+  if (n === 0) {
+    ctx.fillStyle = '#0a0e17'; ctx.fillRect(0, 0, plotW, plotH);
+    ctx.fillStyle = '#64748b'; ctx.font = '16px Consolas';
+    ctx.textAlign = 'center'; ctx.fillText('请在左侧粘贴 HEX 数据后点击「解析并绘图」', plotW/2, plotH/2);
+    return;
+  }
+
+  const xOf = (i) => padL + (n <= 1 ? 0.5 : i / (n - 1)) * gw;
+  const yOf = (v) => padT + gh - (v / DAC_MAX) * gh;
+
+  // 背景
+  ctx.fillStyle = '#0a0e17'; ctx.fillRect(0, 0, plotW, plotH);
+
+  // 网格
+  ctx.strokeStyle = '#1a2236'; ctx.lineWidth = 1;
+  for (let i = 0; i <= 8; i++) {
+    const y = padT + (i / 8) * gh;
+    ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + gw, y); ctx.stroke();
+    const v = Math.round(DAC_MAX * (1 - i / 8));
+    ctx.fillStyle = '#64748b'; ctx.font = '11px Consolas'; ctx.textAlign = 'right'; ctx.fillText(v, padL - 8, y + 4);
+  }
+  const xTicks = n <= 16 ? n : (n <= 64 ? 16 : 8);
+  for (let i = 0; i <= xTicks; i++) {
+    const x = padL + (i / xTicks) * gw;
+    ctx.strokeStyle = '#1a2236'; ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + gh); ctx.stroke();
+    const p = Math.round((i / xTicks) * (n - 1));
+    ctx.fillStyle = '#64748b'; ctx.font = '11px Consolas'; ctx.textAlign = 'center'; ctx.fillText(p, x, padT + gh + 16);
+  }
+
+  // 接地 & 满量程参考线
+  ctx.setLineDash([6,4]);
+  ctx.strokeStyle = 'rgba(34,197,94,0.4)'; ctx.beginPath(); ctx.moveTo(padL, yOf(0)); ctx.lineTo(padL+gw, yOf(0)); ctx.stroke();
+  ctx.strokeStyle = 'rgba(239,68,68,0.3)'; ctx.beginPath(); ctx.moveTo(padL, yOf(DAC_MAX)); ctx.lineTo(padL+gw, yOf(DAC_MAX)); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#22c55e'; ctx.font = 'bold 10px Consolas'; ctx.textAlign = 'left'; ctx.fillText('GND', padL+4, yOf(0)-5);
+  ctx.fillStyle = '#ef4444'; ctx.font = 'bold 10px Consolas'; ctx.textAlign = 'right'; ctx.fillText('FS (0x3FFF)', padL+gw-4, yOf(DAC_MAX)-5);
+
+  // 波形
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
+  ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = xOf(i), y = yOf(waveData[i]);
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+
+  // 数据点（点数少时标出）
+  if (n <= 128) {
+    for (let i = 0; i < n; i++) {
+      ctx.fillStyle = '#38bdf8';
+      ctx.beginPath(); ctx.arc(xOf(i), yOf(waveData[i]), 3, 0, Math.PI*2); ctx.fill();
+    }
+  }
+
+  // 顶点/底点标记
+  for (let i = 0; i < n; i++) {
+    const isPeak = (i > 0 && i < n-1 && waveData[i] > waveData[i-1] && waveData[i] > waveData[i+1]) ||
+                    (i === 0 && n > 1 && waveData[0] > waveData[1]) ||
+                    (i === n-1 && n > 1 && waveData[n-1] > waveData[n-2]);
+    const isValley = (i > 0 && i < n-1 && waveData[i] < waveData[i-1] && waveData[i] < waveData[i+1]) ||
+                     (i === 0 && n > 1 && waveData[0] < waveData[1]) ||
+                     (i === n-1 && n > 1 && waveData[n-1] < waveData[n-2]);
+    if (isPeak || isValley) {
+      ctx.fillStyle = isPeak ? '#ef4444' : '#22c55e';
+      ctx.beginPath(); ctx.arc(xOf(i), yOf(waveData[i]), 4, 0, Math.PI*2); ctx.fill();
+    }
+  }
+
+  // 坐标轴标签
+  ctx.fillStyle = '#94a3b8'; ctx.font = '12px Consolas'; ctx.textAlign = 'center';
+  ctx.fillText('采样点 (0 ~ ' + (n-1) + ')', padL + gw/2, plotH - 8);
+  ctx.save(); ctx.translate(16, padT + gh/2); ctx.rotate(-Math.PI/2);
+  ctx.fillText('DAC 值 (0 ~ 16383)', 0, 0); ctx.restore();
+
+  // 标题
+  ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 13px Consolas'; ctx.textAlign = 'left';
+  ctx.fillText(`自定义波形 (${n}点, 14-bit DAC)`, padL, 24);
+
+  // 悬停光标
+  if (hoverX >= 0 && hoverX < n) {
+    const hIdx = Math.round(hoverX);
+    const hx = xOf(hIdx), hy = yOf(waveData[hIdx]);
+    ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.lineWidth = 1; ctx.setLineDash([3,3]);
+    ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT+gh); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(padL, hy); ctx.lineTo(padL+gw, hy); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#fff'; ctx.font = 'bold 11px Consolas'; ctx.textAlign = 'left';
+    ctx.fillText(`@${hIdx}: ${waveData[hIdx]} (0x${toHex4(waveData[hIdx])})`, hx+10, hy-10);
+    // 更新侧边栏
+    document.getElementById('ci-x').textContent = hIdx;
+    document.getElementById('ci-y').textContent = waveData[hIdx];
+    document.getElementById('ci-hex').textContent = '0x' + toHex4(waveData[hIdx]);
+    document.getElementById('ci-pct').textContent = (waveData[hIdx]/DAC_MAX*100).toFixed(1) + '%';
+  } else {
+    document.getElementById('ci-x').textContent = '—';
+    document.getElementById('ci-y').textContent = '—';
+    document.getElementById('ci-hex').textContent = '—';
+    document.getElementById('ci-pct').textContent = '—';
+  }
+}
+
+// ========== 交互 ==========
+canvas.addEventListener('mousemove', (e) => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left;
+  const my = e.clientY - rect.top;
+  const padL = 72, padR = 20, padT = 40, padB = 48;
+  const gw = rect.width - padL - padR;
+  const gh = rect.height - padT - padB;
+  if (mx >= padL && mx <= padL + gw && my >= padT && my <= padT + gh && waveData.length > 0) {
+    hoverX = (mx - padL) / gw * (waveData.length - 1);
+  } else {
+    hoverX = -1;
+  }
+  draw();
+});
+canvas.addEventListener('mouseleave', () => { hoverX = -1; draw(); });
+
+// ========== 导出 int16_t 数组 ==========
+function getArrayName() {
+  const raw = document.getElementById('array-name-input').value.trim();
+  return raw ? raw : 'sawtooth_buf';
+}
+
+// 生成多行格式（每行8个）
+function genInt16Multiline(name, data) {
+  let lines = [];
+  for (let i = 0; i < data.length; i += 8) {
+    let row = [];
+    for (let j = i; j < Math.min(i + 8, data.length); j++) {
+      row.push('0x' + data[j].toString(16).toUpperCase().padStart(4, '0'));
+    }
+    lines.push('    ' + row.join(', '));
+  }
+  return `int16_t ${name}[] = {\n${lines.join(',\n')}\n};`;
+}
+
+// 生成单行紧凑格式
+function genInt16Singleline(name, data) {
+  const body = data.map(v => '0x' + v.toString(16).toUpperCase().padStart(4, '0')).join(', ');
+  return `int16_t ${name}[] = { ${body} };`;
+}
+
+// 下载文件
+function downloadText(content, filename, mime) {
+  const blob = new Blob([content], { type: mime || 'text/plain' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function exportInt16(format) {
+  if (waveData.length === 0) {
+    showError('没有数据可导出，请先解析数据！');
+    return;
+  }
+  const name = getArrayName();
+  let content, filename, mime;
+
+  if (format === 'multiline') {
+    content  = `/* Waveform data: ${waveData.length} points, 14-bit DAC */\n` +
+                `#include <stdint.h>\n\n` + genInt16Multiline(name, waveData);
+    filename = name + '.c';
+    mime   = 'text/plain';
+  } else if (format === 'singleline') {
+    content  = `/* Waveform data: ${waveData.length} points */\n` +
+                `#include <stdint.h>\n\n` + genInt16Singleline(name, waveData);
+    filename = name + '_singleline.c';
+    mime   = 'text/plain';
+  } else if (format === 'multiline_txt') {
+    content  = genInt16Multiline(name, waveData);
+    filename = name + '.txt';
+    mime   = 'text/plain';
+  }
+  downloadText(content, filename, mime);
+  showSuccess(`已导出 ${filename}（${waveData.length} 点）`);
+}
+
+function copyInt16ToClipboard() {
+  if (waveData.length === 0) {
+    showError('没有数据可复制！');
+    return;
+  }
+  const name   = getArrayName();
+  const content = genInt16Multiline(name, waveData);
+  navigator.clipboard.writeText(content).then(() => {
+    showSuccess('已复制 int16_t 数组到剪贴板！');
+  }).catch(() => {
+    // fallback: 用 textarea 复制
+    const ta = document.createElement('textarea');
+    ta.value = content;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showSuccess('已复制 int16_t 数组到剪贴板！');
+  });
+}
+
+// ========== 工具函数 ==========
+function showError(msg) {
+  const el = document.getElementById('error-msg');
+  el.textContent = '❌ ' + msg; el.style.display = 'block';
+  document.getElementById('success-msg').style.display = 'none';
+}
+function showSuccess(msg) {
+  const el = document.getElementById('success-msg');
+  el.textContent = '✅ ' + msg; el.style.display = 'block';
+  document.getElementById('error-msg').style.display = 'none';
+}
+function clearAll() {
+  document.getElementById('hex-input').value = '';
+  waveData = [];
+  document.getElementById('error-msg').style.display = 'none';
+  document.getElementById('success-msg').style.display = 'none';
+  document.getElementById('info-pts').textContent = '—';
+  document.getElementById('info-min').textContent = '—';
+  document.getElementById('info-max').textContent = '—';
+  document.getElementById('info-range').textContent = '—';
+  document.getElementById('info-peaks').textContent = '—';
+  document.getElementById('info-valleys').textContent = '—';
+  document.getElementById('stats-content').innerHTML = '<div style="color:#64748b;font-size:11px;">解析数据后显示...</div>';
+  document.getElementById('title-name').textContent = '等待输入数据...';
+  document.getElementById('title-pts').textContent = '';
+  document.getElementById('title-dac').textContent = '';
+  draw();
+}
+
+// ========== 初始化 ==========
+window.addEventListener('resize', resize);
+resize();
+console.log('HEX 波形验证工具已加载');
+console.log('支持格式：0xXXXX, 十进制, 自动识别进制');
+</script>
+</body>
+</html>

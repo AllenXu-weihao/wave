@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>波形发生器 - 二进制版</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Microsoft YaHei',Arial,sans-serif; background:#1a1a1a; color:#e0e0e0; padding:20px; line-height:1.6; }
+        .container { max-width:1800px; margin:0 auto; }
+        h1 { text-align:center; color:#00ff88; margin-bottom:20px; font-size:28px; }
+        .info-box { background:#2a2a2a; border-left:4px solid #00ff88; padding:15px; margin-bottom:20px; border-radius:5px; font-size:14px; line-height:2; }
+        .info-box strong { color:#00ff88; }
+        .control-panel { background:#2a2a2a; border-radius:10px; padding:20px; margin-bottom:20px; }
+        .control-row { display:flex; flex-wrap:wrap; gap:15px; margin-bottom:15px; align-items:center; }
+        .control-group { display:flex; flex-direction:column; gap:5px; }
+        label { font-size:14px; color:#00ff88; font-weight:bold; }
+        input[type="number"] { padding:8px 12px; border:1px solid #444; border-radius:5px; background:#333; color:#e0e0e0; font-size:14px; width:100px; }
+        button { padding:10px 20px; border:none; border-radius:5px; background:linear-gradient(135deg,#00ff88,#00cc66); color:#1a1a1a; font-size:14px; font-weight:bold; cursor:pointer; transition:all 0.3s; margin-right:10px; margin-bottom:10px; }
+        button:hover { transform:translateY(-2px); box-shadow:0 4px 8px rgba(0,255,136,0.4); }
+        .canvas-container { background:#0a0a0a; border-radius:10px; padding:20px; margin-bottom:20px; }
+        #canvas { display:block; background:#000; border:2px solid #333; border-radius:5px; width:100%; height:auto; }
+        .data-panel { background:#2a2a2a; border-radius:10px; padding:20px; margin-bottom:20px; }
+        .data-panel h3 { color:#00ff88; margin-bottom:10px; }
+        #hexOutput { background:#1a1a1a; border:1px solid #444; border-radius:5px; padding:15px; font-family:'Consolas',monospace; font-size:11px; max-height:300px; overflow-y:auto; white-space:pre-wrap; word-break:break-all; }
+        .format-selector { margin-bottom:10px; }
+        .format-selector label { margin-right:20px; cursor:pointer; font-size:13px; }
+        .format-selector input[type="radio"] { margin-right:5px; }
+        .verify-box { background:#1a2a1a; border:1px solid #00ff88; border-radius:5px; padding:15px; margin-top:10px; font-family:'Consolas',monospace; font-size:13px; }
+        .verify-box .pass { color:#00ff88; }
+        .verify-box .fail { color:#ff4444; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>波形发生器 - 14位二进制版</h1>
+
+        <div class="info-box">
+            <strong>DAC 14位量程：</strong><br>
+            &nbsp;&nbsp;十进制：0 ~ 16383<br>
+            &nbsp;&nbsp;16进制：0x0000 ~ 0x3FFF<br>
+            &nbsp;&nbsp;二进制：00000000000000 ~ 11111111111111<br><br>
+            <strong>波形结构（2048点）：</strong><br>
+            &nbsp;&nbsp;Part1(409点)：正弦波上半包络，顶点=8192(0x2000)，起终点=0<br>
+            &nbsp;&nbsp;Part2(614点)：6个直角三角，直角边在右斜边在左，底宽递增(1:2:3:4:5:6)，顶点=16383(0x3FFF)<br>
+            &nbsp;&nbsp;Part3(409点)：正弦波上半包络，同Part1<br>
+            &nbsp;&nbsp;Part4(616点)：7个直角三角，直角边在左斜边在右，底宽递减(7:6:5:4:3:2:1)，顶点=16383(0x3FFF)
+        </div>
+
+        <div class="control-panel">
+            <div class="control-row">
+                <div class="control-group">
+                    <label>正弦幅度(%)</label>
+                    <input type="number" id="sineAmp" value="100" min="0" max="100">
+                </div>
+                <div class="control-group">
+                    <label>三角形宽度(%)</label>
+                    <input type="number" id="triWidth" value="100" min="10" max="200">
+                </div>
+                <div class="control-group">
+                    <label>波形颜色</label>
+                    <input type="color" id="waveColor" value="#00ff88">
+                </div>
+            </div>
+            <div>
+                <button id="generateBtn">生成波形</button>
+                <button id="exportHexBtn">导出16进制</button>
+                <button id="exportBinBtn">导出二进制文本</button>
+                <button id="exportBinFileBtn">导出.bin文件</button>
+                <button id="exportCsvBtn">导出CSV</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas" width="1600" height="600"></canvas>
+        </div>
+
+        <div id="verifyPanel" class="verify-box" style="display:none;"></div>
+
+        <div class="data-panel">
+            <h3>波形数据输出</h3>
+            <div class="format-selector">
+                <label><input type="radio" name="format" value="c-array" checked> C语言数组 (int16_t)</label>
+                <label><input type="radio" name="format" value="hex"> 16进制文本</label>
+                <label><input type="radio" name="format" value="binary"> 14位二进制文本</label>
+            </div>
+            <div id="hexOutput">请先生成波形...</div>
+        </div>
+    </div>
+
+    <script>
+        // ==================== 核心常量 ====================
+        var POINTS = 2048;           // 总采样点数
+        var MAX_VAL = 16383;         // 14位最大值 0x3FFF
+        var HALF_VAL = 8192;         // 量程一半 0x2000
+
+        var canvas = document.getElementById('canvas');
+        var ctx = canvas.getContext('2d');
+        var waveformData = [];
+
+        // ==================== 辅助函数 ====================
+
+        function toHex4(val) {
+            var h = val.toString(16).toUpperCase();
+            while (h.length < 4) h = '0' + h;
+            return h;
+        }
+
+        function toBin14(val) {
+            var b = val.toString(2);
+            while (b.length < 14) b = '0' + b;
+            return b;
+        }
+
+        function clamp14(val) {
+            if (val < 0) return 0;
+            if (val > MAX_VAL) return MAX_VAL;
+            return val;
+        }
+
+        // ==================== 波形生成 ====================
+
+        function generateSineHalf(size, amplitudePercent) {
+            var data = [];
+            var peakVal = Math.round(HALF_VAL * amplitudePercent / 100);
+            for (var i = 0; i < size; i++) {
+                var phase = Math.PI * i / (size - 1);
+                var y = Math.round(peakVal * Math.sin(phase));
+                data.push(clamp14(y));
+            }
+            return data;
+        }
+
+        function generatePart2(size, widthPercent) {
+            var data = [];
+            var ratios = [1, 2, 3, 4, 5, 6];
+            var totalRatio = 21;
+            var generated = 0;
+            for (var t = 0; t < 6; t++) {
+                if (generated >= size) break;
+                var triWidth = Math.max(2, Math.round(size * ratios[t] / totalRatio * widthPercent / 100));
+                var actualWidth = Math.min(triWidth, size - generated);
+                for (var x = 0; x < actualWidth; x++) {
+                    var y = Math.round(MAX_VAL * x / (actualWidth - 1));
+                    data.push(clamp14(y));
+                    generated++;
+                    if (generated >= size) break;
+                }
+            }
+            while (data.length < size) data.push(0);
+            return data.slice(0, size);
+        }
+
+        function generatePart4(size, widthPercent) {
+            var data = [];
+            var ratios = [7, 6, 5, 4, 3, 2, 1];
+            var totalRatio = 28;
+            var generated = 0;
+            for (var t = 0; t < 7; t++) {
+                if (generated >= size) break;
+                var triWidth = Math.max(2, Math.round(size * ratios[t] / totalRatio * widthPercent / 100));
+                var actualWidth = Math.min(triWidth, size - generated);
+                for (var x = 0; x < actualWidth; x++) {
+                    var y = Math.round(MAX_VAL * (1 - x / (actualWidth - 1)));
+                    data.push(clamp14(y));
+                    generated++;
+                    if (generated >= size) break;
+                }
+            }
+            while (data.length < size) data.push(0);
+            return data.slice(0, size);
+        }
+
+        // ==================== 主生成函数 ====================
+
+        function generateWaveform() {
+            var ampPct = parseFloat(document.getElementById('sineAmp').value);
+            var widthPct = parseFloat(document.getElementById('triWidth').value);
+
+            var part1Size = Math.floor(POINTS * 1.0 / 5);
+            var part2Size = Math.floor(POINTS * 1.5 / 5);
+            var part3Size = Math.floor(POINTS * 1.0 / 5);
+            var part4Size = POINTS - part1Size - part2Size - part3Size;
+
+            var part1 = generateSineHalf(part1Size, ampPct);
+            var part2 = generatePart2(part2Size, widthPct);
+            var part3 = generateSineHalf(part3Size, ampPct);
+            var part4 = generatePart4(part4Size, widthPct);
+
+            waveformData = part1.concat(part2).concat(part3).concat(part4);
+
+            while (waveformData.length < POINTS) waveformData.push(0);
+            if (waveformData.length > POINTS) waveformData = waveformData.slice(0, POINTS);
+
+            drawCanvas();
+            updateOutput();
+            verifyData();
+        }
+
+        // ==================== 验证函数 ====================
+
+        function verifyData() {
+            var panel = document.getElementById('verifyPanel');
+            panel.style.display = 'block';
+
+            var minVal = Math.min.apply(null, waveformData);
+            var maxVal = Math.max.apply(null, waveformData);
+            var rangeOk = minVal >= 0 && maxVal <= MAX_VAL;
+
+            var part1Size = Math.floor(POINTS * 1.0 / 5);
+            var sinePeak1 = waveformData[Math.floor(part1Size / 2)];
+            var sinePeak1Ok = sinePeak1 === HALF_VAL;
+
+            var part2Size = Math.floor(POINTS * 1.5 / 5);
+            var part3Size = Math.floor(POINTS * 1.0 / 5);
+            var part3Start = part1Size + part2Size;
+            var sinePeak3 = waveformData[part3Start + Math.floor(part3Size / 2)];
+            var sinePeak3Ok = sinePeak3 === HALF_VAL;
+
+            var triPeakOk = maxVal === MAX_VAL;
+            var countOk = waveformData.length === POINTS;
+
+            var html = '<strong style="color:#00ff88">数据验证：</strong><br><br>';
+            html += (countOk ? '<span class="pass">[PASS]</span>' : '<span class="fail">[FAIL]</span>') + ' 总点数：' + waveformData.length + ' (期望2048)<br>';
+            html += (rangeOk ? '<span class="pass">[PASS]</span>' : '<span class="fail">[FAIL]</span>') + ' 值范围：' + minVal + '(0x' + toHex4(minVal) + '=' + toBin14(minVal) + ') ~ ' + maxVal + '(0x' + toHex4(maxVal) + '=' + toBin14(maxVal) + ') (期望0~0x3FFF)<br>';
+            html += (sinePeak1Ok ? '<span class="pass">[PASS]</span>' : '<span class="fail">[FAIL]</span>') + ' Part1正弦顶点：' + sinePeak1 + '(0x' + toHex4(sinePeak1) + '=' + toBin14(sinePeak1) + ') (期望8192=0x2000)<br>';
+            html += (sinePeak3Ok ? '<span class="pass">[PASS]</span>' : '<span class="fail">[FAIL]</span>') + ' Part3正弦顶点：' + sinePeak3 + '(0x' + toHex4(sinePeak3) + '=' + toBin14(sinePeak3) + ') (期望8192=0x2000)<br>';
+            html += (triPeakOk ? '<span class="pass">[PASS]</span>' : '<span class="fail">[FAIL]</span>') + ' 三角形顶点：' + maxVal + '(0x' + toHex4(maxVal) + '=' + toBin14(maxVal) + ') (期望16383=0x3FFF)<br>';
+
+            panel.innerHTML = html;
+        }
+
+        // ==================== 输出格式化 ====================
+
+        function getSelectedFormat() {
+            var radios = document.getElementsByName('format');
+            for (var i = 0; i < radios.length; i++) {
+                if (radios[i].checked) return radios[i].value;
+            }
+            return 'c-array';
+        }
+
+        function formatValue(val, format) {
+            if (format === 'binary') {
+                return toBin14(val);
+            } else if (format === 'hex') {
+                return '0x' + toHex4(val);
+            } else {
+                return '0x' + toHex4(val);
+            }
+        }
+
+        function updateOutput() {
+            var format = getSelectedFormat();
+            var lines = [];
+            var lineData = [];
+
+            for (var i = 0; i < waveformData.length; i++) {
+                lineData.push(formatValue(waveformData[i], format));
+                if (lineData.length === 8) {
+                    lines.push('    ' + lineData.join(', '));
+                    lineData = [];
+                }
+            }
+            if (lineData.length > 0) {
+                lines.push('    ' + lineData.join(', '));
+            }
+
+            if (format === 'c-array') {
+                document.getElementById('hexOutput').textContent = 'int16_t sawtooth_buf[] = {\n' + lines.join(',\n') + '\n};';
+            } else {
+                document.getElementById('hexOutput').textContent = lines.join(',\n');
+            }
+        }
+
+        // ==================== 导出函数 ====================
+
+        function exportHexFile() {
+            if (waveformData.length === 0) { alert('请先生成波形！'); return; }
+            var lines = [];
+            var lineData = [];
+            for (var i = 0; i < waveformData.length; i++) {
+                lineData.push('0x' + toHex4(waveformData[i]));
+                if (lineData.length === 16) { lines.push('    ' + lineData.join(', ')); lineData = []; }
+            }
+            if (lineData.length > 0) lines.push('    ' + lineData.join(', '));
+            var content = '/* 波形数据 - 2048点 14位(0x0000-0x3FFF) */\n';
+            content += '/* 生成时间: ' + new Date().toLocaleString() + ' */\n\n';
+            content += 'int16_t sawtooth_buf[] = {\n' + lines.join(',\n') + '\n};\n';
+            downloadFile(content, 'sawtooth_buf_hex.txt');
+        }
+
+        function exportBinaryText() {
+            if (waveformData.length === 0) { alert('请先生成波形！'); return; }
+            var lines = [];
+            for (var i = 0; i < waveformData.length; i++) {
+                lines.push(toBin14(waveformData[i]));
+                if ((i + 1) % 8 === 0) lines.push('');
+            }
+            var content = '/* 波形数据 - 2048点 14位二进制 */\n';
+            content += '/* 生成时间: ' + new Date().toLocaleString() + ' */\n';
+            content += '/* 每行8个，共2048个 */\n\n';
+            content += lines.join('\n');
+            downloadFile(content, 'sawtooth_buf_binary.txt');
+        }
+
+        function exportBinFile() {
+            if (waveformData.length === 0) { alert('请先生成波形！'); return; }
+            // 每个采样点用2字节（uint16 little-endian）存储
+            var buffer = new ArrayBuffer(waveformData.length * 2);
+            var view = new DataView(buffer);
+            for (var i = 0; i < waveformData.length; i++) {
+                view.setUint16(i * 2, waveformData[i], true);  // little-endian
+            }
+            var blob = new Blob([buffer], { type: 'application/octet-stream' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'sawtooth_buf.bin';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function exportCsv() {
+            if (waveformData.length === 0) { alert('请先生成波形！'); return; }
+            var csv = '\uFEFF采样点,十进制,十六进制,二进制,分区\n';
+            var part1End = Math.floor(POINTS * 1.0 / 5);
+            var part2End = part1End + Math.floor(POINTS * 1.5 / 5);
+            var part3End = part2End + Math.floor(POINTS * 1.0 / 5);
+            for (var i = 0; i < waveformData.length; i++) {
+                var section = '';
+                if (i < part1End) section = 'Part1-正弦波';
+                else if (i < part2End) section = 'Part2-6三角';
+                else if (i < part3End) section = 'Part3-正弦波';
+                else section = 'Part4-7三角';
+                csv += i + ',' + waveformData[i] + ',0x' + toHex4(waveformData[i]) + ',' + toBin14(waveformData[i]) + ',' + section + '\n';
+            }
+            var blob = new Blob([csv], { type: 'text/csv' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'waveform_data.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function downloadFile(content, filename) {
+            var blob = new Blob([content], { type: 'text/plain' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // ==================== 绘图 ====================
+
+        function drawCanvas() {
+            var w = canvas.width;
+            var h = canvas.height;
+            var margin = 70;
+            var drawW = w - margin - 20;
+            var drawH = h - 40;
+            var ox = margin;
+            var oy = 10;
+
+            ctx.fillStyle = '#000000';
+            ctx.fillRect(0, 0, w, h);
+
+            ctx.fillStyle = '#050510';
+            ctx.fillRect(ox, oy, drawW, drawH);
+
+            ctx.strokeStyle = '#1a1a2e';
+            ctx.lineWidth = 0.5;
+            for (var i = 0; i <= 10; i++) {
+                var x = ox + i * drawW / 10;
+                ctx.beginPath(); ctx.moveTo(x, oy); ctx.lineTo(x, oy + drawH); ctx.stroke();
+            }
+            for (var i = 0; i <= 8; i++) {
+                var y = oy + i * drawH / 8;
+                ctx.beginPath(); ctx.moveTo(ox, y); ctx.lineTo(ox + drawW, y); ctx.stroke();
+            }
+
+            var part1End = Math.floor(POINTS * 1.0 / 5);
+            var part2End = part1End + Math.floor(POINTS * 1.5 / 5);
+            var part3End = part2End + Math.floor(POINTS * 1.0 / 5);
+
+            ctx.strokeStyle = '#ff8800';
+            ctx.lineWidth = 1;
+            ctx.setLineDash([5, 5]);
+            var divX = [part1End, part2End, part3End];
+            for (var d = 0; d < 3; d++) {
+                var dx = ox + divX[d] * drawW / (POINTS - 1);
+                ctx.beginPath(); ctx.moveTo(dx, oy); ctx.lineTo(dx, oy + drawH); ctx.stroke();
+            }
+            ctx.setLineDash([]);
+
+            var halfY = oy + drawH - (HALF_VAL / MAX_VAL) * drawH;
+            ctx.strokeStyle = '#ffff0044'; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
+            ctx.beginPath(); ctx.moveTo(ox, halfY); ctx.lineTo(ox + drawW, halfY); ctx.stroke();
+            ctx.setLineDash([]);
+
+            var maxYLine = oy + drawH - (MAX_VAL / MAX_VAL) * drawH;
+            ctx.strokeStyle = '#ff000044'; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
+            ctx.beginPath(); ctx.moveTo(ox, maxYLine); ctx.lineTo(ox + drawW, maxYLine); ctx.stroke();
+            ctx.setLineDash([]);
+
+            var color = document.getElementById('waveColor').value;
+            ctx.fillStyle = color + '30';
+            ctx.beginPath(); ctx.moveTo(ox, oy + drawH);
+            for (var i = 0; i < waveformData.length; i++) {
+                var x = ox + i * drawW / (POINTS - 1);
+                var y = oy + drawH - (waveformData[i] / MAX_VAL) * drawH;
+                ctx.lineTo(x, y);
+            }
+            ctx.lineTo(ox + drawW, oy + drawH); ctx.closePath(); ctx.fill();
+
+            ctx.strokeStyle = color; ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            for (var i = 0; i < waveformData.length; i++) {
+                var x = ox + i * drawW / (POINTS - 1);
+                var y = oy + drawH - (waveformData[i] / MAX_VAL) * drawH;
+                if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+            }
+            ctx.stroke();
+
+            ctx.fillStyle = '#aaaaaa'; ctx.font = '11px Consolas'; ctx.text1Align = 'center';
+            for (var i = 0; i <= 10; i++) {
+                var x = ox + i * drawW / 10;
+                ctx.fillText(Math.round(i * (POINTS - 1) / 10), x, oy + drawH + 18);
+            }
+            ctx.fillText('采样点 (0-2047)', ox + drawW / 2, oy + drawH + 35);
+
+            ctx.text1Align = 'right';
+            for (var i = 0; i <= 8; i++) {
+                var y = oy + i * drawH / 8;
+                var val = Math.round((1 - i / 8) * MAX_VAL);
+                ctx.fillText('0x' + toHex4(val), ox - 5, y + 4);
+            }
+
+            ctx.fillStyle = '#ffff00'; ctx.text1Align = 'left';
+            ctx.fillText('0x2000=量程一半', ox + drawW + 3, halfY + 4);
+            ctx.fillStyle = '#ff4444';
+            ctx.fillText('0x3FFF=满量程', ox + drawW + 3, maxYLine + 4);
+        }
+
+        // ==================== 事件绑定 ====================
+
+        document.getElementById('generateBtn').addEventListener('click', function() {
+            generateWaveform();
+        });
+
+        document.getElementById('exportHexBtn').addEventListener('click', exportHexFile);
+        document.getElementById('exportBinBtn').addEventListener('click', exportBinaryText);
+        document.getElementById('exportBinFileBtn').addEventListener('click', exportBinFile);
+        document.getElementById('exportCsvBtn').addEventListener('click', exportCsv);
+
+        // 格式切换时更新显示
+        var formatRadios = document.getElementsByName('format');
+        for (var i = 0; i < formatRadios.length; i++) {
+            formatRadios[i].addEventListener('change', function() {
+                if (waveformData.length > 0) updateOutput();
+            });
+        }
+
+        // ==================== 初始化 ====================
+        drawCanvas();
+        setTimeout(function() { generateWaveform(); }, 100);
+    </script>
+</body>
+</html>

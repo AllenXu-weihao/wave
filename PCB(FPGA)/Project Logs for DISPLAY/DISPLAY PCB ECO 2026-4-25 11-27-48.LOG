@@ -1,0 +1,11 @@
+Added Component: Designator=C52£¨NC£©(C0402)
+Added Component: Designator=C53(NC)(C0402)
+Added Pin To Net: NetName=NetC15_2 Pin=C52£¨NC£©-1
+Added Pin To Net: NetName=NetC1_1 Pin=C52£¨NC£©-2
+Added Pin To Net: NetName=NetR14_2 Pin=C53(NC)-1
+Added Pin To Net: NetName=NetR11_1 Pin=C53(NC)-2
+Change Net Name : Old Net Name=NetR11_1 New Net Name=NetC53(NC)_2
+Change Net Name : Old Net Name=NetR14_2 New Net Name=NetC53(NC)_1
+Added Member To Class: ClassName=DISPLAY Member=Component C52£¨NC£© 22pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C53(NC) 47pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component Y1 8MHz

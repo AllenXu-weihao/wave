@@ -1,0 +1,6 @@
+Added Component: Designator=J1(HDR1X4)
+Added Pin To Net: NetName=VCC3V3 Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=JTCK_SWCLK Pin=J1-3
+Added Pin To Net: NetName=JTMS_SWDIO Pin=J1-4
+Added Member To Class: ClassName=DISPLAY Member=Component J1 CON4

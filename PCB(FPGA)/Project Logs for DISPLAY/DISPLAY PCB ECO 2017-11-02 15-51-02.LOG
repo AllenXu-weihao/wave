@@ -1,0 +1,122 @@
+Removed Pin From Net: NetName=GND Pin=C15-1
+Removed Pin From Net: NetName=NetD4_A Pin=P1-1
+Removed Member From Class: ClassName=DISPLAY Member=Y1
+Removed Member From Class: ClassName=DISPLAY Member=Y1
+Removed Member From Class: ClassName=DISPLAY Member=Y1
+Change Component DesignItemId : Designator=C15 Old DesignItemId=CAP New DesignItemId=Cap Pol1
+Change Component DesignItemId : Designator=C16 Old DesignItemId=CAP New DesignItemId=Cap Pol1
+Change Component DesignItemId : Designator=LD1 Old DesignItemId=LED0 New DesignItemId=R&DLED
+Change Component Footprint: Designator=C15 Old Footprint=0603 New Footprint=C6*7
+Change Component Footprint: Designator=C16 Old Footprint=0603 New Footprint=C6*7
+Change Component Footprint: Designator=LD1 Old Footprint=LED_D3 New Footprint=LED-RG-2.54-A
+Change Component Footprint: Designator=P3 Old Footprint=SIP5 New Footprint=TJC8-5-DIP
+Change Component Footprint: Designator=P1 Old Footprint=SIP-3J New Footprint=TJC8-3-DIP
+Change Component Comment : Designator=R22 Old Comment=1K New Comment=10K
+Change Component Comment : Designator=C15 Old Comment=20pf/50v New Comment=100uf/35v
+Change Component Comment : Designator=C16 Old Comment=20pf/50v New Comment=100uf/35v
+Change Component Comment : Designator=LD1 Old Comment=LED0 New Comment=R&GLED
+Change Component Comment : Designator=U5 Old Comment=stm32f0c8t6 New Comment=stm32f103c8t6
+Change Component Designator: OldDesignator=C41 NewDesignator=C41(NC)
+Change Component Designator: OldDesignator=C42 NewDesignator=C42(NC)
+Added Component: Designator=P4(TJC8-2-DIP)
+Added Component: Designator=Q4(SOT-23)
+Added Component: Designator=Q5(SOT-23)
+Added Component: Designator=R54(0603)
+Added Component: Designator=R55(0603)
+Added Component: Designator=R56(0603)
+Added Component: Designator=R57(0603)
+Added Component: Designator=R58(0603)
+Added Component: Designator=R59(0603)
+Added Component: Designator=R60(0603)
+Added Component: Designator=R61(0603)
+Added Component: Designator=R62(0603)
+Added Component: Designator=R63(0603)
+Added Component: Designator=R64(0603)
+Added Component: Designator=S1(6*6KEY)
+Added Component: Designator=S2(6*6KEY)
+Added Component: Designator=S3(6*6KEY)
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Pin To Net: NetName=GND Pin=P4-1
+Added Pin To Net: NetName=NetD4_A Pin=P4-2
+Added Pin To Net: NetName=GND Pin=Q4-2
+Added Pin To Net: NetName=VCC12V Pin=R56-2
+Added Pin To Net: NetName=VCC5V Pin=R57-2
+Added Pin To Net: NetName=VCC3V3 Pin=R62-2
+Added Pin To Net: NetName=VCC3V3 Pin=R63-2
+Added Pin To Net: NetName=VCC3V3 Pin=R64-2
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=GND Pin=S2-2
+Added Pin To Net: NetName=GND Pin=S2-2
+Added Pin To Net: NetName=GND Pin=S3-2
+Added Pin To Net: NetName=GND Pin=S3-2
+Change Net Name : Old Net Name=LED1 New Net Name=LEDG
+Added Pin To Net: NetName=ALARM Pin=Q4-1
+Added Pin To Net: NetName=ALARM Pin=U5-31
+Added Net: Name=ALARM
+Added Pin To Net: NetName=KEY1 Pin=R59-1
+Added Pin To Net: NetName=KEY1 Pin=U5-46
+Added Net: Name=KEY1
+Added Pin To Net: NetName=KEY2 Pin=R60-1
+Added Pin To Net: NetName=KEY2 Pin=U5-45
+Added Net: Name=KEY2
+Added Pin To Net: NetName=KEY3 Pin=R61-1
+Added Pin To Net: NetName=KEY3 Pin=U5-41
+Added Net: Name=KEY3
+Added Pin To Net: NetName=LEDR Pin=R58-1
+Added Pin To Net: NetName=LEDR Pin=U5-33
+Added Net: Name=LEDR
+Added Pin To Net: NetName=NetC15_1 Pin=C15-1
+Added Pin To Net: NetName=NetC15_1 Pin=C16-1
+Added Pin To Net: NetName=NetC15_1 Pin=Q5-2
+Added Pin To Net: NetName=NetC15_1 Pin=R55-1
+Added Pin To Net: NetName=NetC15_1 Pin=R56-1
+Added Pin To Net: NetName=NetC15_1 Pin=R57-1
+Added Net: Name=NetC15_1
+Added Pin To Net: NetName=NetLD1_3 Pin=LD1-3
+Added Pin To Net: NetName=NetLD1_3 Pin=R58-2
+Added Net: Name=NetLD1_3
+Added Pin To Net: NetName=NetP1_1 Pin=P1-1
+Added Pin To Net: NetName=NetP1_1 Pin=P1-2
+Added Pin To Net: NetName=NetP1_1 Pin=Q5-3
+Added Net: Name=NetP1_1
+Added Pin To Net: NetName=NetQ4_3 Pin=Q4-3
+Added Pin To Net: NetName=NetQ4_3 Pin=R54-2
+Added Net: Name=NetQ4_3
+Added Pin To Net: NetName=NetQ5_1 Pin=Q5-1
+Added Pin To Net: NetName=NetQ5_1 Pin=R54-1
+Added Pin To Net: NetName=NetQ5_1 Pin=R55-2
+Added Net: Name=NetQ5_1
+Added Pin To Net: NetName=NetR59_2 Pin=R59-2
+Added Pin To Net: NetName=NetR59_2 Pin=R62-1
+Added Pin To Net: NetName=NetR59_2 Pin=S1-1
+Added Pin To Net: NetName=NetR59_2 Pin=S1-1
+Added Net: Name=NetR59_2
+Added Pin To Net: NetName=NetR60_2 Pin=R60-2
+Added Pin To Net: NetName=NetR60_2 Pin=R63-1
+Added Pin To Net: NetName=NetR60_2 Pin=S2-1
+Added Pin To Net: NetName=NetR60_2 Pin=S2-1
+Added Net: Name=NetR60_2
+Added Pin To Net: NetName=NetR61_2 Pin=R61-2
+Added Pin To Net: NetName=NetR61_2 Pin=R64-1
+Added Pin To Net: NetName=NetR61_2 Pin=S3-1
+Added Pin To Net: NetName=NetR61_2 Pin=S3-1
+Added Net: Name=NetR61_2
+Added Member To Class: ClassName=DISPLAY Member=Component P4 KF128-2P
+Added Member To Class: ClassName=DISPLAY Member=Component Q4 RN1401[XA]
+Added Member To Class: ClassName=DISPLAY Member=Component Q5 CPH3350
+Added Member To Class: ClassName=DISPLAY Member=Component R54 10k
+Added Member To Class: ClassName=DISPLAY Member=Component R55 10k
+Added Member To Class: ClassName=DISPLAY Member=Component R56 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R57 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R58 1K
+Added Member To Class: ClassName=DISPLAY Member=Component R59 27R
+Added Member To Class: ClassName=DISPLAY Member=Component R60 27R
+Added Member To Class: ClassName=DISPLAY Member=Component R61 27R
+Added Member To Class: ClassName=DISPLAY Member=Component R62 4.7K
+Added Member To Class: ClassName=DISPLAY Member=Component R63 4.7K
+Added Member To Class: ClassName=DISPLAY Member=Component R64 4.7K
+Added Member To Class: ClassName=DISPLAY Member=Component S1 SW-PB
+Added Member To Class: ClassName=DISPLAY Member=Component S2 SW-PB
+Added Member To Class: ClassName=DISPLAY Member=Component S3 SW-PB
+Added Room: Name=DISPLAY

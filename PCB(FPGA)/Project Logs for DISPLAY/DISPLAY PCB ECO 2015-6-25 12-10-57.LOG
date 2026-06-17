@@ -1,0 +1,651 @@
+Added Component: Designator=B1(BELL-9)
+Added Component: Designator=BT1(BT)
+Added Component: Designator=C1(0805)
+Added Component: Designator=C2(1210)
+Added Component: Designator=C3(0805)
+Added Component: Designator=C4(1210)
+Added Component: Designator=C5(C6*7)
+Added Component: Designator=C6(C6*7)
+Added Component: Designator=C7(C6*7)
+Added Component: Designator=C8(0805)
+Added Component: Designator=C9(C6*7)
+Added Component: Designator=C10(1210)
+Added Component: Designator=C11(1210)
+Added Component: Designator=C12(0805)
+Added Component: Designator=C13(0805)
+Added Component: Designator=C14(0805)
+Added Component: Designator=C15(0805)
+Added Component: Designator=C16(0805)
+Added Component: Designator=C17(0805)
+Added Component: Designator=C18(0805)
+Added Component: Designator=C19(0805)
+Added Component: Designator=C20(0805)
+Added Component: Designator=C21(0805)
+Added Component: Designator=C22(0805)
+Added Component: Designator=C23(0805)
+Added Component: Designator=C24(0805)
+Added Component: Designator=C25(0805)
+Added Component: Designator=C26(0805)
+Added Component: Designator=C27(0805)
+Added Component: Designator=C28(0805)
+Added Component: Designator=C29(0805)
+Added Component: Designator=C30(0805)
+Added Component: Designator=C31(C0805)
+Added Component: Designator=C32(C1206)
+Added Component: Designator=C33(0805)
+Added Component: Designator=C34(0805)
+Added Component: Designator=C35(0805)
+Added Component: Designator=C36(0805)
+Added Component: Designator=C37(0805)
+Added Component: Designator=D1(D1206)
+Added Component: Designator=D2(D1206)
+Added Component: Designator=D3(B140)
+Added Component: Designator=D4(0805)
+Added Component: Designator=D5(D1206)
+Added Component: Designator=D6(D1206)
+Added Component: Designator=D7(D1206)
+Added Component: Designator=D8(D1206)
+Added Component: Designator=J1(SIP5)
+Added Component: Designator=JK1(SDCARD_SPRING)
+Added Component: Designator=L1(L10*10)
+Added Component: Designator=L2(0805)
+Added Component: Designator=LD1(LED_D3)
+Added Component: Designator=P1(SIP-4J)
+Added Component: Designator=P2(MINIUSB)
+Added Component: Designator=PK1(PK16)
+Added Component: Designator=PK2(PK16)
+Added Component: Designator=Q1(SOT-3)
+Added Component: Designator=Q2(SOT-23)
+Added Component: Designator=R1(0805)
+Added Component: Designator=R2(0805)
+Added Component: Designator=R3(0805)
+Added Component: Designator=R4(0805)
+Added Component: Designator=R5(0805)
+Added Component: Designator=R6(0805)
+Added Component: Designator=R7(0805)
+Added Component: Designator=R8(0805)
+Added Component: Designator=R9(0805)
+Added Component: Designator=R10(0805)
+Added Component: Designator=R11(R0805)
+Added Component: Designator=R12(0805)
+Added Component: Designator=R13(0805)
+Added Component: Designator=R14(0805)
+Added Component: Designator=R15(0805)
+Added Component: Designator=R16(0805)
+Added Component: Designator=R17(0805)
+Added Component: Designator=R18(0805)
+Added Component: Designator=R19(0805)
+Added Component: Designator=R20(0805)
+Added Component: Designator=R21(0805)
+Added Component: Designator=R22(R0805)
+Added Component: Designator=R23(0805)
+Added Component: Designator=R24(R0805)
+Added Component: Designator=R25(R0805)
+Added Component: Designator=R26(0805)
+Added Component: Designator=R27(0805)
+Added Component: Designator=R28(R0805)
+Added Component: Designator=R29(0805)
+Added Component: Designator=R30(0805)
+Added Component: Designator=R31(0805)
+Added Component: Designator=R32(R0805)
+Added Component: Designator=R33(0805)
+Added Component: Designator=R34(0805)
+Added Component: Designator=R35(0805)
+Added Component: Designator=R36(0805)
+Added Component: Designator=R37(0805)
+Added Component: Designator=R38(0805)
+Added Component: Designator=R39(0805)
+Added Component: Designator=R40(0805)
+Added Component: Designator=R41(0805)
+Added Component: Designator=R42(0805)
+Added Component: Designator=R43(0805)
+Added Component: Designator=R44(0805)
+Added Component: Designator=U1(TS5B)
+Added Component: Designator=U2(SOT223127P600-8N)
+Added Component: Designator=U3(WSON-8*6)
+Added Component: Designator=U4(TSOP65P780X120-28N)
+Added Component: Designator=U5(qfp5-48)
+Added Component: Designator=U6(WSON-8*6)
+Added Component: Designator=U7(SO-8)
+Added Component: Designator=U8(sop-16)
+Added Component: Designator=U9(sop-16)
+Added Component: Designator=U10(SOIC_14_1.27)
+Added Component: Designator=UB1(SOT143)
+Added Component: Designator=Y2(CRYSTAL)
+Added Pin To Net: NetName=VCC3V3 Pin=B1-1
+Added Pin To Net: NetName=NetB1_2 Pin=B1-2
+Added Pin To Net: NetName=NetBT1_1 Pin=BT1-1
+Added Pin To Net: NetName=GND Pin=BT1-2
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=VCC3V3 Pin=C3-2
+Added Pin To Net: NetName=VCC3V3 Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=VCC5V Pin=C8-2
+Added Pin To Net: NetName=VCC5V Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=VCC5V Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=5V Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=5V Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=VCC3V3 Pin=C13-1
+Added Pin To Net: NetName=GND Pin=C13-2
+Added Pin To Net: NetName=NetC14_1 Pin=C14-1
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=NetC16_1 Pin=C16-1
+Added Pin To Net: NetName=GND Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=VCC3V3 Pin=C17-2
+Added Pin To Net: NetName=NetC18_1 Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=VCC3V3 Pin=C19-2
+Added Pin To Net: NetName=NetC20_1 Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=VCC3V3 Pin=C24-2
+Added Pin To Net: NetName=VCC3V3 Pin=C25-1
+Added Pin To Net: NetName=GND Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=VCC3V3 Pin=C26-2
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=VCC3V3 Pin=C27-2
+Added Pin To Net: NetName=GND Pin=C28-1
+Added Pin To Net: NetName=VCC3V3 Pin=C28-2
+Added Pin To Net: NetName=VCC3V3 Pin=C29-1
+Added Pin To Net: NetName=GND Pin=C29-2
+Added Pin To Net: NetName=VCC3V3 Pin=C30-1
+Added Pin To Net: NetName=GND Pin=C30-2
+Added Pin To Net: NetName=GND Pin=C31-2
+Added Pin To Net: NetName=VCC3V3 Pin=C32-1
+Added Pin To Net: NetName=GND Pin=C32-2
+Added Pin To Net: NetName=VCC3V3 Pin=C33-1
+Added Pin To Net: NetName=GND Pin=C33-2
+Added Pin To Net: NetName=GND Pin=C34-2
+Added Pin To Net: NetName=GND Pin=C35-1
+Added Pin To Net: NetName=VCC3V3 Pin=C35-2
+Added Pin To Net: NetName=GND Pin=C36-2
+Added Pin To Net: NetName=GND Pin=C37-1
+Added Pin To Net: NetName=VCC5V Pin=D1-1
+Added Pin To Net: NetName=5V Pin=D2-1
+Added Pin To Net: NetName=GND Pin=D3-A
+Added Pin To Net: NetName=NetD4_1 Pin=D4-1
+Added Pin To Net: NetName=GND Pin=D4-2
+Added Pin To Net: NetName=VCC3V3 Pin=D5-1
+Added Pin To Net: NetName=NetBT1_1 Pin=D6-1
+Added Pin To Net: NetName=VCC5V Pin=D8-1
+Added Pin To Net: NetName=VCC3V3 Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=JK1-3
+Added Pin To Net: NetName=GND Pin=JK1-6
+Added Pin To Net: NetName=GND Pin=JK1-10
+Added Pin To Net: NetName=GND Pin=JK1-11
+Added Pin To Net: NetName=GND Pin=JK1-13
+Added Pin To Net: NetName=GND Pin=JK1-14
+Added Pin To Net: NetName=VCC5V Pin=L1-2
+Added Pin To Net: NetName=VCC3V3 Pin=L2-2
+Added Pin To Net: NetName=VCC3V3 Pin=LD1-1
+Added Pin To Net: NetName=B Pin=P1-2
+Added Pin To Net: NetName=A Pin=P1-3
+Added Pin To Net: NetName=GND Pin=P1-4
+Added Pin To Net: NetName=5V Pin=P2-1
+Added Pin To Net: NetName=NetP2_2 Pin=P2-2
+Added Pin To Net: NetName=NetP2_3 Pin=P2-3
+Added Pin To Net: NetName=GND Pin=P2-5
+Added Pin To Net: NetName=GND Pin=PK1-1
+Added Pin To Net: NetName=B Pin=PK1-2
+Added Pin To Net: NetName=A Pin=PK2-1
+Added Pin To Net: NetName=GND Pin=PK2-2
+Added Pin To Net: NetName=VCC3V3 Pin=Q1-2
+Added Pin To Net: NetName=BELL Pin=Q2-1
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=VCC5V Pin=R1-1
+Added Pin To Net: NetName=NetD4_1 Pin=R1-2
+Added Pin To Net: NetName=VCC3V3 Pin=R2-1
+Added Pin To Net: NetName=USB0_DN Pin=R3-1
+Added Pin To Net: NetName=NetP2_2 Pin=R3-2
+Added Pin To Net: NetName=VCC3V3 Pin=R4-1
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=VCC3V3 Pin=R5-1
+Added Pin To Net: NetName=USB0_DP Pin=R6-1
+Added Pin To Net: NetName=NetP2_3 Pin=R6-2
+Added Pin To Net: NetName=VCC3V3 Pin=R7-1
+Added Pin To Net: NetName=NetR4_2 Pin=R8-1
+Added Pin To Net: NetName=BOOT1 Pin=R8-2
+Added Pin To Net: NetName=BOOT0 Pin=R9-2
+Added Pin To Net: NetName=NetP2_2 Pin=R10-2
+Added Pin To Net: NetName=NetP2_3 Pin=R12-2
+Added Pin To Net: NetName=NetR4_2 Pin=R13-1
+Added Pin To Net: NetName=GND Pin=R13-2
+Added Pin To Net: NetName=GND Pin=R14-2
+Added Pin To Net: NetName=NetC14_1 Pin=R15-2
+Added Pin To Net: NetName=NetC20_1 Pin=R16-1
+Added Pin To Net: NetName=NetC18_1 Pin=R16-2
+Added Pin To Net: NetName=VCC3V3 Pin=R17-1
+Added Pin To Net: NetName=VCC3V3 Pin=R18-1
+Added Pin To Net: NetName=B Pin=R19-1
+Added Pin To Net: NetName=GND Pin=R19-2
+Added Pin To Net: NetName=GND Pin=R20-1
+Added Pin To Net: NetName=485EN Pin=R20-2
+Added Pin To Net: NetName=B Pin=R21-1
+Added Pin To Net: NetName=A Pin=R21-2
+Added Pin To Net: NetName=VCC3V3 Pin=R22-2
+Added Pin To Net: NetName=VCC3V3 Pin=R23-1
+Added Pin To Net: NetName=VCC3V3 Pin=R24-1
+Added Pin To Net: NetName=VCC3V3 Pin=R25-1
+Added Pin To Net: NetName=VCC3V3 Pin=R26-1
+Added Pin To Net: NetName=A Pin=R26-2
+Added Pin To Net: NetName=B Pin=R27-1
+Added Pin To Net: NetName=VCC3V3 Pin=R28-1
+Added Pin To Net: NetName=A Pin=R30-2
+Added Pin To Net: NetName=VCC3V3 Pin=R32-1
+Added Pin To Net: NetName=VCC3V3 Pin=R37-2
+Added Pin To Net: NetName=NetB1_2 Pin=R38-2
+Added Pin To Net: NetName=RESET Pin=R39-1
+Added Pin To Net: NetName=VCC3V3 Pin=R41-2
+Added Pin To Net: NetName=VCC3V3 Pin=R42-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=VCC5V Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-5
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=VCC3V3 Pin=U2-2
+Added Pin To Net: NetName=VCC3V3 Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U3-4
+Added Pin To Net: NetName=GND Pin=U3-4
+Added Pin To Net: NetName=VCC3V3 Pin=U3-7
+Added Pin To Net: NetName=VCC3V3 Pin=U3-8
+Added Pin To Net: NetName=UART2_RX Pin=U4-1
+Added Pin To Net: NetName=VCC3V3 Pin=U4-4
+Added Pin To Net: NetName=UART2_TX Pin=U4-5
+Added Pin To Net: NetName=GND Pin=U4-7
+Added Pin To Net: NetName=USB0_DP Pin=U4-15
+Added Pin To Net: NetName=USB0_DN Pin=U4-16
+Added Pin To Net: NetName=GND Pin=U4-18
+Added Pin To Net: NetName=VCC3V3 Pin=U4-19
+Added Pin To Net: NetName=VCC3V3 Pin=U4-20
+Added Pin To Net: NetName=GND Pin=U4-21
+Added Pin To Net: NetName=GND Pin=U4-25
+Added Pin To Net: NetName=GND Pin=U4-26
+Added Pin To Net: NetName=NetC14_1 Pin=U5-1
+Added Pin To Net: NetName=NetC16_1 Pin=U5-4
+Added Pin To Net: NetName=NetC18_1 Pin=U5-5
+Added Pin To Net: NetName=NetC20_1 Pin=U5-6
+Added Pin To Net: NetName=RESET Pin=U5-7
+Added Pin To Net: NetName=GND Pin=U5-8
+Added Pin To Net: NetName=BELL Pin=U5-11
+Added Pin To Net: NetName=UART2_TX Pin=U5-12
+Added Pin To Net: NetName=UART2_RX Pin=U5-13
+Added Pin To Net: NetName=BOOT1 Pin=U5-20
+Added Pin To Net: NetName=GND Pin=U5-23
+Added Pin To Net: NetName=VCC3V3 Pin=U5-24
+Added Pin To Net: NetName=GND Pin=U5-35
+Added Pin To Net: NetName=VCC3V3 Pin=U5-36
+Added Pin To Net: NetName=UART1_TX Pin=U5-42
+Added Pin To Net: NetName=UART1_RX Pin=U5-43
+Added Pin To Net: NetName=BOOT0 Pin=U5-44
+Added Pin To Net: NetName=485EN Pin=U5-45
+Added Pin To Net: NetName=GND Pin=U5-47
+Added Pin To Net: NetName=VCC3V3 Pin=U5-48
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=VCC3V3 Pin=U6-7
+Added Pin To Net: NetName=VCC3V3 Pin=U6-8
+Added Pin To Net: NetName=UART1_RX Pin=U7-1
+Added Pin To Net: NetName=485EN Pin=U7-2
+Added Pin To Net: NetName=485EN Pin=U7-3
+Added Pin To Net: NetName=UART1_TX Pin=U7-4
+Added Pin To Net: NetName=GND Pin=U7-5
+Added Pin To Net: NetName=A Pin=U7-6
+Added Pin To Net: NetName=B Pin=U7-7
+Added Pin To Net: NetName=VCC3V3 Pin=U7-8
+Added Pin To Net: NetName=GND Pin=U8-8
+Added Pin To Net: NetName=VCC3V3 Pin=U8-10
+Added Pin To Net: NetName=VCC3V3 Pin=U8-16
+Added Pin To Net: NetName=GND Pin=U9-8
+Added Pin To Net: NetName=VCC3V3 Pin=U9-10
+Added Pin To Net: NetName=VCC3V3 Pin=U9-16
+Added Pin To Net: NetName=GND Pin=U10-11
+Added Pin To Net: NetName=GND Pin=UB1-1
+Added Pin To Net: NetName=RESET Pin=UB1-2
+Added Pin To Net: NetName=VCC3V3 Pin=UB1-4
+Added Pin To Net: NetName=NetC20_1 Pin=Y2-1
+Added Pin To Net: NetName=NetC18_1 Pin=Y2-2
+Added Pin To Net: NetName=BATTY Pin=D5-2
+Added Pin To Net: NetName=BATTY Pin=D6-2
+Added Pin To Net: NetName=BATTY Pin=D7-2
+Added Pin To Net: NetName=BATTY Pin=R15-1
+Added Pin To Net: NetName=BATTY Pin=R44-1
+Added Net: Name=BATTY
+Added Pin To Net: NetName=C Pin=R29-1
+Added Net: Name=C
+Added Pin To Net: NetName=CTRL_SD Pin=Q1-1
+Added Pin To Net: NetName=CTRL_SD Pin=R24-2
+Added Pin To Net: NetName=CTRL_SD Pin=U5-22
+Added Net: Name=CTRL_SD
+Added Pin To Net: NetName=D Pin=R31-1
+Added Net: Name=D
+Added Pin To Net: NetName=E Pin=R33-1
+Added Net: Name=E
+Added Pin To Net: NetName=F Pin=R34-1
+Added Net: Name=F
+Added Pin To Net: NetName=G Pin=R35-1
+Added Net: Name=G
+Added Pin To Net: NetName=H Pin=R36-1
+Added Net: Name=H
+Added Pin To Net: NetName=I2C1_SCL Pin=R41-1
+Added Pin To Net: NetName=I2C1_SCL Pin=U5-30
+Added Pin To Net: NetName=I2C1_SCL Pin=U10-2
+Added Net: Name=I2C1_SCL
+Added Pin To Net: NetName=I2C1_SDA Pin=R42-1
+Added Pin To Net: NetName=I2C1_SDA Pin=U5-31
+Added Pin To Net: NetName=I2C1_SDA Pin=U10-13
+Added Net: Name=I2C1_SDA
+Added Pin To Net: NetName=JTCK_SWCLK Pin=R40-1
+Added Pin To Net: NetName=JTCK_SWCLK Pin=U5-37
+Added Net: Name=JTCK_SWCLK
+Added Pin To Net: NetName=JTMS_SWDIO Pin=R43-1
+Added Pin To Net: NetName=JTMS_SWDIO Pin=U5-34
+Added Net: Name=JTMS_SWDIO
+Added Pin To Net: NetName=L1 Pin=U9-15
+Added Net: Name=L1
+Added Pin To Net: NetName=L2 Pin=U9-1
+Added Net: Name=L2
+Added Pin To Net: NetName=L3 Pin=U9-2
+Added Net: Name=L3
+Added Pin To Net: NetName=L4 Pin=U9-3
+Added Net: Name=L4
+Added Pin To Net: NetName=L5 Pin=U9-4
+Added Net: Name=L5
+Added Pin To Net: NetName=L6 Pin=U9-5
+Added Net: Name=L6
+Added Pin To Net: NetName=L7 Pin=U9-6
+Added Net: Name=L7
+Added Pin To Net: NetName=L8 Pin=U9-7
+Added Net: Name=L8
+Added Pin To Net: NetName=LED1 Pin=R11-1
+Added Pin To Net: NetName=LED1 Pin=U5-14
+Added Net: Name=LED1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=C2-1
+Added Pin To Net: NetName=NetC1_2 Pin=D1-2
+Added Pin To Net: NetName=NetC1_2 Pin=D2-2
+Added Pin To Net: NetName=NetC1_2 Pin=U2-3
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetC15_2 Pin=C15-2
+Added Pin To Net: NetName=NetC15_2 Pin=U5-3
+Added Net: Name=NetC15_2
+Added Pin To Net: NetName=NetC21_1 Pin=C21-1
+Added Pin To Net: NetName=NetC21_1 Pin=C22-1
+Added Pin To Net: NetName=NetC21_1 Pin=L2-1
+Added Pin To Net: NetName=NetC21_1 Pin=U5-9
+Added Net: Name=NetC21_1
+Added Pin To Net: NetName=NetC23_2 Pin=C23-2
+Added Pin To Net: NetName=NetC23_2 Pin=U4-17
+Added Net: Name=NetC23_2
+Added Pin To Net: NetName=NetC31_1 Pin=C31-1
+Added Pin To Net: NetName=NetC31_1 Pin=JK1-4
+Added Pin To Net: NetName=NetC31_1 Pin=Q1-3
+Added Net: Name=NetC31_1
+Added Pin To Net: NetName=NetC34_1 Pin=C34-1
+Added Pin To Net: NetName=NetC34_1 Pin=R37-1
+Added Pin To Net: NetName=NetC34_1 Pin=UB1-3
+Added Net: Name=NetC34_1
+Added Pin To Net: NetName=NetC36_1 Pin=C36-1
+Added Pin To Net: NetName=NetC36_1 Pin=C37-2
+Added Pin To Net: NetName=NetC36_1 Pin=R44-2
+Added Pin To Net: NetName=NetC36_1 Pin=U10-5
+Added Pin To Net: NetName=NetC36_1 Pin=U10-6
+Added Net: Name=NetC36_1
+Added Pin To Net: NetName=NetD3_K Pin=D3-K
+Added Pin To Net: NetName=NetD3_K Pin=L1-1
+Added Pin To Net: NetName=NetD3_K Pin=U1-2
+Added Net: Name=NetD3_K
+Added Pin To Net: NetName=NetD7_1 Pin=D7-1
+Added Pin To Net: NetName=NetD7_1 Pin=D8-2
+Added Net: Name=NetD7_1
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-2
+Added Pin To Net: NetName=NetJ1_2 Pin=R39-2
+Added Net: Name=NetJ1_2
+Added Pin To Net: NetName=NetJ1_3 Pin=J1-3
+Added Pin To Net: NetName=NetJ1_3 Pin=R40-2
+Added Net: Name=NetJ1_3
+Added Pin To Net: NetName=NetJ1_4 Pin=J1-4
+Added Pin To Net: NetName=NetJ1_4 Pin=R43-2
+Added Net: Name=NetJ1_4
+Added Pin To Net: NetName=NetLD1_2 Pin=LD1-2
+Added Pin To Net: NetName=NetLD1_2 Pin=R11-2
+Added Net: Name=NetLD1_2
+Added Pin To Net: NetName=NetQ2_3 Pin=Q2-3
+Added Pin To Net: NetName=NetQ2_3 Pin=R38-1
+Added Net: Name=NetQ2_3
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=R9-1
+Added Pin To Net: NetName=NetR5_2 Pin=R14-1
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR7_2 Pin=R7-2
+Added Pin To Net: NetName=NetR7_2 Pin=U3-3
+Added Net: Name=NetR7_2
+Added Pin To Net: NetName=NetR18_2 Pin=R18-2
+Added Pin To Net: NetName=NetR18_2 Pin=U6-3
+Added Net: Name=NetR18_2
+Added Pin To Net: NetName=NetR27_2 Pin=R27-2
+Added Pin To Net: NetName=NetR27_2 Pin=U8-1
+Added Net: Name=NetR27_2
+Added Pin To Net: NetName=NetR29_2 Pin=R29-2
+Added Pin To Net: NetName=NetR29_2 Pin=U8-2
+Added Net: Name=NetR29_2
+Added Pin To Net: NetName=NetR30_1 Pin=R30-1
+Added Pin To Net: NetName=NetR30_1 Pin=U8-15
+Added Net: Name=NetR30_1
+Added Pin To Net: NetName=NetR31_2 Pin=R31-2
+Added Pin To Net: NetName=NetR31_2 Pin=U8-3
+Added Net: Name=NetR31_2
+Added Pin To Net: NetName=NetR33_2 Pin=R33-2
+Added Pin To Net: NetName=NetR33_2 Pin=U8-4
+Added Net: Name=NetR33_2
+Added Pin To Net: NetName=NetR34_2 Pin=R34-2
+Added Pin To Net: NetName=NetR34_2 Pin=U8-5
+Added Net: Name=NetR34_2
+Added Pin To Net: NetName=NetR35_2 Pin=R35-2
+Added Pin To Net: NetName=NetR35_2 Pin=U8-6
+Added Net: Name=NetR35_2
+Added Pin To Net: NetName=NetR36_2 Pin=R36-2
+Added Pin To Net: NetName=NetR36_2 Pin=U8-7
+Added Net: Name=NetR36_2
+Added Pin To Net: NetName=NetU8_9 Pin=U8-9
+Added Pin To Net: NetName=NetU8_9 Pin=U9-14
+Added Net: Name=NetU8_9
+Added Pin To Net: NetName=PA9 Pin=U5-38
+Added Pin To Net: NetName=PA9 Pin=U8-14
+Added Net: Name=PA9
+Added Pin To Net: NetName=PA10 Pin=U5-39
+Added Pin To Net: NetName=PA10 Pin=U8-13
+Added Pin To Net: NetName=PA10 Pin=U9-13
+Added Net: Name=PA10
+Added Pin To Net: NetName=PA11 Pin=U5-40
+Added Pin To Net: NetName=PA11 Pin=U8-12
+Added Pin To Net: NetName=PA11 Pin=U9-12
+Added Net: Name=PA11
+Added Pin To Net: NetName=PA12 Pin=U5-41
+Added Pin To Net: NetName=PA12 Pin=U8-11
+Added Pin To Net: NetName=PA12 Pin=U9-11
+Added Net: Name=PA12
+Added Pin To Net: NetName=SCD_CD Pin=JK1-12
+Added Pin To Net: NetName=SCD_CD Pin=R22-1
+Added Pin To Net: NetName=SCD_CD Pin=U5-29
+Added Net: Name=SCD_CD
+Added Pin To Net: NetName=SCD_CS Pin=JK1-1
+Added Pin To Net: NetName=SCD_CS Pin=R23-2
+Added Pin To Net: NetName=SCD_CS Pin=U5-25
+Added Net: Name=SCD_CS
+Added Pin To Net: NetName=SPI1_CS1 Pin=R2-2
+Added Pin To Net: NetName=SPI1_CS1 Pin=U3-1
+Added Pin To Net: NetName=SPI1_CS1 Pin=U5-18
+Added Net: Name=SPI1_CS1
+Added Pin To Net: NetName=SPI1_CS2 Pin=R17-2
+Added Pin To Net: NetName=SPI1_CS2 Pin=U5-19
+Added Pin To Net: NetName=SPI1_CS2 Pin=U6-1
+Added Net: Name=SPI1_CS2
+Added Pin To Net: NetName=SPI1_MISO Pin=U3-2
+Added Pin To Net: NetName=SPI1_MISO Pin=U5-16
+Added Pin To Net: NetName=SPI1_MISO Pin=U6-2
+Added Net: Name=SPI1_MISO
+Added Pin To Net: NetName=SPI1_MOSI Pin=U3-5
+Added Pin To Net: NetName=SPI1_MOSI Pin=U5-17
+Added Pin To Net: NetName=SPI1_MOSI Pin=U6-5
+Added Net: Name=SPI1_MOSI
+Added Pin To Net: NetName=SPI1_SCK Pin=U3-6
+Added Pin To Net: NetName=SPI1_SCK Pin=U5-15
+Added Pin To Net: NetName=SPI1_SCK Pin=U6-6
+Added Net: Name=SPI1_SCK
+Added Pin To Net: NetName=SPI2_MISO Pin=JK1-7
+Added Pin To Net: NetName=SPI2_MISO Pin=R32-2
+Added Pin To Net: NetName=SPI2_MISO Pin=U5-27
+Added Net: Name=SPI2_MISO
+Added Pin To Net: NetName=SPI2_MOSI Pin=JK1-2
+Added Pin To Net: NetName=SPI2_MOSI Pin=R25-2
+Added Pin To Net: NetName=SPI2_MOSI Pin=U5-28
+Added Net: Name=SPI2_MOSI
+Added Pin To Net: NetName=SPI2_SCK Pin=JK1-5
+Added Pin To Net: NetName=SPI2_SCK Pin=R28-2
+Added Pin To Net: NetName=SPI2_SCK Pin=U5-26
+Added Net: Name=SPI2_SCK
+Added Pin To Net: NetName=USB_DM Pin=U5-32
+Added Net: Name=USB_DM
+Added Pin To Net: NetName=USB_DN Pin=R10-1
+Added Net: Name=USB_DN
+Added Pin To Net: NetName=USB_DP Pin=R12-1
+Added Pin To Net: NetName=USB_DP Pin=U5-33
+Added Net: Name=USB_DP
+Added Pin To Net: NetName=VCC12V Pin=C5-1
+Added Pin To Net: NetName=VCC12V Pin=C6-1
+Added Pin To Net: NetName=VCC12V Pin=C7-1
+Added Pin To Net: NetName=VCC12V Pin=P1-1
+Added Pin To Net: NetName=VCC12V Pin=U1-1
+Added Net: Name=VCC12V
+Added Member To Class: ClassName=DISPLAY Member=Component B1 BELL
+Added Member To Class: ClassName=DISPLAY Member=Component BT1 LIR2032-3.6V
+Added Member To Class: ClassName=DISPLAY Member=Component C1 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C2 22uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C3 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C4 22uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C5 220uf/35v
+Added Member To Class: ClassName=DISPLAY Member=Component C6 220uf/35v
+Added Member To Class: ClassName=DISPLAY Member=Component C7 100uf/35v
+Added Member To Class: ClassName=DISPLAY Member=Component C8 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C9 100uf/25V
+Added Member To Class: ClassName=DISPLAY Member=Component C10 22uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C11 22uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C12 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C13 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C14 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C15 20pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C16 20pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C17 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C18 20pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C19 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C20 20pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C21 10uf/16v
+Added Member To Class: ClassName=DISPLAY Member=Component C22 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C23 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C24 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C25 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C26 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C27 47pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C28 47pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C29 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C30 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C31 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C32 10uf/16V
+Added Member To Class: ClassName=DISPLAY Member=Component C33 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C34 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C35 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C36 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C37 47pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component D1 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component D2 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component D3 IN5819
+Added Member To Class: ClassName=DISPLAY Member=Component D4 LED
+Added Member To Class: ClassName=DISPLAY Member=Component D5 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component D6 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component D7 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component D8 1N4148
+Added Member To Class: ClassName=DISPLAY Member=Component J1 Header 5
+Added Member To Class: ClassName=DISPLAY Member=Component JK1 SDCARD
+Added Member To Class: ClassName=DISPLAY Member=Component L1 330uH/1A
+Added Member To Class: ClassName=DISPLAY Member=Component L2 100uh
+Added Member To Class: ClassName=DISPLAY Member=Component LD1 LED0
+Added Member To Class: ClassName=DISPLAY Member=Component P1 Header 4
+Added Member To Class: ClassName=DISPLAY Member=Component P2 MINIUSB
+Added Member To Class: ClassName=DISPLAY Member=Component PK1 P6KE18
+Added Member To Class: ClassName=DISPLAY Member=Component PK2 P6KE18
+Added Member To Class: ClassName=DISPLAY Member=Component Q1 FDN358P
+Added Member To Class: ClassName=DISPLAY Member=Component Q2 RN1401[XA]
+Added Member To Class: ClassName=DISPLAY Member=Component R1 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R2 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R3 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R4 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R5 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R6 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R7 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R8 100K
+Added Member To Class: ClassName=DISPLAY Member=Component R9 100K
+Added Member To Class: ClassName=DISPLAY Member=Component R10 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R11 1K
+Added Member To Class: ClassName=DISPLAY Member=Component R12 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R13 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R14 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R15 0R
+Added Member To Class: ClassName=DISPLAY Member=Component R16 1M
+Added Member To Class: ClassName=DISPLAY Member=Component R17 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R18 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R19 10k
+Added Member To Class: ClassName=DISPLAY Member=Component R20 1K
+Added Member To Class: ClassName=DISPLAY Member=Component R21 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R22 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R23 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R24 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R25 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R26 10k
+Added Member To Class: ClassName=DISPLAY Member=Component R27 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R28 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R29 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R30 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R31 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R32 47K
+Added Member To Class: ClassName=DISPLAY Member=Component R33 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R34 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R35 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R36 120R
+Added Member To Class: ClassName=DISPLAY Member=Component R37 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R38 47R
+Added Member To Class: ClassName=DISPLAY Member=Component R39 100R
+Added Member To Class: ClassName=DISPLAY Member=Component R40 100R
+Added Member To Class: ClassName=DISPLAY Member=Component R41 4.7K
+Added Member To Class: ClassName=DISPLAY Member=Component R42 4.7K
+Added Member To Class: ClassName=DISPLAY Member=Component R43 100R
+Added Member To Class: ClassName=DISPLAY Member=Component R44 0R
+Added Member To Class: ClassName=DISPLAY Member=Component U1 LM2575
+Added Member To Class: ClassName=DISPLAY Member=Component U2 ASM1117-3.3
+Added Member To Class: ClassName=DISPLAY Member=Component U3 MX25L6405D
+Added Member To Class: ClassName=DISPLAY Member=Component U4 FT232RL
+Added Member To Class: ClassName=DISPLAY Member=Component U5 stm32f0c8t6
+Added Member To Class: ClassName=DISPLAY Member=Component U6 MX25L6405D
+Added Member To Class: ClassName=DISPLAY Member=Component U7 MAX3485
+Added Member To Class: ClassName=DISPLAY Member=Component U8 74HC595
+Added Member To Class: ClassName=DISPLAY Member=Component U9 74HC595
+Added Member To Class: ClassName=DISPLAY Member=Component U10 SA8025A
+Added Member To Class: ClassName=DISPLAY Member=Component UB1 MAX811
+Added Member To Class: ClassName=DISPLAY Member=Component Y2 8MHz
+Added Room: Name=DISPLAY

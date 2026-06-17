@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=VCC3V3 Pin=R22-3
+Removed Pin From Net: NetName=VCC3V3 Pin=R24-3
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Added Pin To Net: NetName=VCC3V3 Pin=R9-2
+Added Pin To Net: NetName=GND Pin=R22-3
+Added Pin To Net: NetName=GND Pin=R24-3
+Add Class Member: Failed to add class member : Component J1 CON4
+Added Member To Class: ClassName=DISPLAY Member=Component R9 10K 1%

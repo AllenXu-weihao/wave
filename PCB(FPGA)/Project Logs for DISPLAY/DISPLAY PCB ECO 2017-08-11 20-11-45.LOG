@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=UART2_RX Pin=U4-2
+Removed Pin From Net: NetName=UART2_TX Pin=U4-3
+Removed Pin From Net: NetName=C_PERKEY Pin=U5-41
+Added Pin To Net: NetName=UART1_RX Pin=U4-2
+Added Pin To Net: NetName=UART1_TX Pin=U4-3
+Added Pin To Net: NetName=C_PERKEY Pin=U5-21

@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=B Pin=D9-7
+Removed Pin From Net: NetName=A Pin=D9-11
+Removed Pin From Net: NetName=B Pin=D10-7
+Removed Pin From Net: NetName=A Pin=D10-11
+Removed Pin From Net: NetName=A Pin=R27-1
+Removed Pin From Net: NetName=B Pin=R29-1
+Removed Pin From Net: NetName=GND Pin=U1-6
+Change Net Name : Old Net Name=A New Net Name=485_A
+Change Net Name : Old Net Name=B New Net Name=485_B
+Added Pin To Net: NetName=A Pin=D9-11
+Added Pin To Net: NetName=A Pin=D10-11
+Added Pin To Net: NetName=A Pin=R27-1
+Added Net: Name=A
+Added Pin To Net: NetName=B Pin=D9-7
+Added Pin To Net: NetName=B Pin=D10-7
+Added Pin To Net: NetName=B Pin=R29-1
+Added Net: Name=B

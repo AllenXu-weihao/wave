@@ -1,0 +1,13 @@
+Added Component: Designator=D8(2-led)
+Added Pin To Net: NetName=G Pin=D8-1
+Added Pin To Net: NetName=GND Pin=D8-2
+Added Pin To Net: NetName=A Pin=D8-3
+Added Pin To Net: NetName=F Pin=D8-4
+Added Pin To Net: NetName=L2 Pin=D8-5
+Added Pin To Net: NetName=D Pin=D8-6
+Added Pin To Net: NetName=E Pin=D8-7
+Added Pin To Net: NetName=C Pin=D8-8
+Added Pin To Net: NetName=B Pin=D8-9
+Added Pin To Net: NetName=L1 Pin=D8-10
+Added Member To Class: ClassName=DISPLAY Member=Component D8 2-LED
+Added Room: Name=DISPLAY

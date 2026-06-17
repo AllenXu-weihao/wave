@@ -1,0 +1,4 @@
+Change Component DesignItemId : Designator=R24 Old DesignItemId=RES1 New DesignItemId=RES
+Change Component Description : Designator=C18 Old Description= New Description=Capacitor
+Change Component Library : Designator=C18 Old Library=* New Library=Ö÷°å.SCHLIB
+Change Component Library : Designator=C26 Old Library=Miscellaneous Devices.SchLib New Library=*

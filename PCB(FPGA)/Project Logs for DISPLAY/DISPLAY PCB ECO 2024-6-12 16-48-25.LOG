@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=OLED_POWER Pin=U2-12
+Added Pin To Net: NetName=OLED_POWER Pin=U2-2

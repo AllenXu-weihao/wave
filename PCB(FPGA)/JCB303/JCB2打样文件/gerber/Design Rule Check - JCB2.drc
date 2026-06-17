@@ -1,0 +1,481 @@
+Protel Design System Design Rule Check
+PCB File : D:\木林电子\孔工\锯齿波\PCB(303) -2\JCB303\JCB2.PcbDoc
+Date     : 2026/5/12
+Time     : 20:11:07
+
+Processing Rule : Clearance Constraint (Gap=12mil) (All),(All)
+   Violation between Clearance Constraint: (9.368mil < 12mil) Between Arc (-940.508mil,220.969mil) on Top Layer And Arc (-948mil,206.038mil) on Top Layer 
+   Violation between Clearance Constraint: (6.577mil < 12mil) Between Arc (-940.508mil,220.969mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (11.146mil < 12mil) Between Arc (-948mil,206.038mil) on Top Layer And Track (-876.385mil,202.885mil)(-856mil,182.5mil) on Top Layer 
+   Violation between Clearance Constraint: (11.077mil < 12mil) Between Arc (-948mil,206.038mil) on Top Layer And Track (-876.385mil,202.885mil)(-876.385mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.616mil < 12mil) Between Arc (-948mil,206.038mil) on Top Layer And Track (-927.539mil,220.969mil)(-927.539mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (0.094mil < 12mil) Between Area Fill (-1156.35mil,883.272mil) (553.295mil,942.327mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 12mil) Between Area Fill (-2488.81mil,3.98mil) (-272.469mil,63.035mil) on Top Layer And Track (-2867.094mil,0.751mil)(-81.552mil,0.751mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (0.125mil < 12mil) Between Area Fill (-2506.912mil,1708.536mil) (-295.928mil,1767.591mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 12mil) Between Area Fill (-3395.132mil,856.347mil) (-1631.521mil,915.402mil) on Top Layer And Track (-2867.094mil,0.751mil)(-81.552mil,0.751mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (0.036mil < 12mil) Between Area Fill (-3395.132mil,856.347mil) (-1631.521mil,915.402mil) on Top Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad ANT1-1(-2856mil,1201.054mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C10-1(-1679mil,117.9mil) on Top Layer And Pad C10-2(-1679mil,152mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C1-1(-1243mil,155.1mil) on Top Layer And Pad C1-2(-1243mil,121mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C11-1(-1835.25mil,119.9mil) on Top Layer And Pad C11-2(-1835.25mil,154mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C12-1(-1987.25mil,120.9mil) on Top Layer And Pad C12-2(-1987.25mil,155mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C13-1(-2148mil,123.9mil) on Top Layer And Pad C13-2(-2148mil,158mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C14-1(-2276.9mil,372mil) on Top Layer And Pad C14-2(-2311mil,372mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C15-1(-1241mil,244.551mil) on Top Layer And Pad C15-2(-1241mil,210.451mil) on Top Layer 
+   Violation between Clearance Constraint: (10.95mil < 12mil) Between Pad C15-1(-1241mil,244.551mil) on Top Layer And Track (-1247.569mil,212.403mil)(-1247.569mil,212.951mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C16-1(-2865mil,844mil) on Top Layer And Pad C16-2(-2865mil,878.1mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad C16-1(-2865mil,844mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad C16-2(-2865mil,878.1mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C17-1(-1577.162mil,244.488mil) on Top Layer And Pad C17-2(-1577.162mil,278.588mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C18-1(-2275.9mil,323mil) on Top Layer And Pad C18-2(-2310mil,323mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C19-1(-1625mil,244.488mil) on Top Layer And Pad C19-2(-1625mil,278.588mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C20-1(-1263.5mil,1491.5mil) on Top Layer And Pad C20-2(-1263.5mil,1457.4mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C2-1(-423mil,1349mil) on Top Layer And Pad C2-2(-457.1mil,1349mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C21-1(-1323mil,1557.711mil) on Top Layer And Pad C21-2(-1323mil,1591.811mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C22-1(-586mil,1512mil) on Top Layer And Pad C22-2(-586mil,1477.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C23-1(-2654mil,351mil) on Top Layer And Pad C23-2(-2619.9mil,351mil) on Top Layer 
+   Violation between Clearance Constraint: (9.887mil < 12mil) Between Pad C23-1(-2654mil,351mil) on Top Layer And Track (-2618mil,292.349mil)(-2618mil,339mil) on Top Layer 
+   Violation between Clearance Constraint: (9.85mil < 12mil) Between Pad C23-1(-2654mil,351mil) on Top Layer And Track (-2618mil,339mil)(-2618mil,465mil) on Top Layer 
+   Violation between Clearance Constraint: (10.401mil < 12mil) Between Pad C23-2(-2619.9mil,351mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C24-1(-2207.1mil,947mil) on Top Layer And Pad C24-2(-2173mil,947mil) on Top Layer 
+   Violation between Clearance Constraint: (11.95mil < 12mil) Between Pad C24-1(-2207.1mil,947mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (10.046mil < 12mil) Between Pad C24-2(-2173mil,947mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C25-1(-2331mil,1141mil) on Top Layer And Pad C25-2(-2331mil,1106.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C26-1(-1955mil,668mil) on Top Layer And Pad C26-2(-1955mil,702.1mil) on Top Layer 
+   Violation between Clearance Constraint: (11.85mil < 12mil) Between Pad C26-1(-1955mil,668mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.95mil < 12mil) Between Pad C26-2(-1955mil,702.1mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C27-1(-1725.1mil,809mil) on Top Layer And Pad C27-2(-1691mil,809mil) on Top Layer 
+   Violation between Clearance Constraint: (11.95mil < 12mil) Between Pad C27-1(-1725.1mil,809mil) on Top Layer And Track (-1687mil,714mil)(-1687mil,809mil) on Top Layer 
+   Violation between Clearance Constraint: (11.95mil < 12mil) Between Pad C27-1(-1725.1mil,809mil) on Top Layer And Track (-1687mil,809mil)(-1687mil,839mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C28-1(-806mil,146.9mil) on Top Layer And Pad C28-2(-806mil,181mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C29-1(-707mil,145.9mil) on Top Layer And Pad C29-2(-707mil,180mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C30-1(-658mil,179mil) on Top Layer And Pad C30-2(-658mil,144.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C3-1(-673mil,1562mil) on Top Layer And Pad C3-2(-673mil,1527.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C31-1(-755mil,180mil) on Top Layer And Pad C31-2(-755mil,145.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C32-1(-856mil,145.9mil) on Top Layer And Pad C32-2(-856mil,180mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C33-1(-1180mil,411.6mil) on Top Layer And Pad C33-2(-1180mil,377.5mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C34-1(-1288mil,410mil) on Top Layer And Pad C34-2(-1288mil,375.9mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C38-1(-1692mil,699.1mil) on Top Layer And Pad C38-2(-1692mil,665mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C39-1(-2191.5mil,473mil) on Top Layer And Pad C39-2(-2157.4mil,473mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C40-1(-2333mil,695.1mil) on Top Layer And Pad C40-2(-2333mil,661mil) on Top Layer 
+   Violation between Clearance Constraint: (9.85mil < 12mil) Between Pad C40-2(-2333mil,661mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C4-1(-1498mil,840.9mil) on Top Layer And Pad C4-2(-1498mil,875mil) on Top Layer 
+   Violation between Clearance Constraint: (9.95mil < 12mil) Between Pad C4-1(-1498mil,840.9mil) on Top Layer And Track (-1496mil,877mil)(-1496mil,1060mil) on Top Layer 
+   Violation between Clearance Constraint: (10.745mil < 12mil) Between Pad C4-1(-1498mil,840.9mil) on Top Layer And Track (-1550mil,877mil)(-1515mil,877mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C43-1(-1805.228mil,1537.372mil) on Top Layer And Pad C43-2(-1771.128mil,1537.372mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C44-1(-1925.1mil,1032mil) on Top Layer And Pad C44-2(-1891mil,1032mil) on Top Layer 
+   Violation between Clearance Constraint: (8.85mil < 12mil) Between Pad C44-2(-1891mil,1032mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C49-1(-2617mil,916mil) on Top Layer And Pad C49-2(-2651.1mil,916mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad C49-1(-2617mil,916mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C50-1(-2612.9mil,868mil) on Top Layer And Pad C50-2(-2647mil,868mil) on Top Layer 
+   Violation between Clearance Constraint: (9.933mil < 12mil) Between Pad C50-1(-2612.9mil,868mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (10.317mil < 12mil) Between Pad C50-2(-2647mil,868mil) on Top Layer And Track (-2610.533mil,708.667mil)(-2610.533mil,966.939mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C5-1(-616mil,681mil) on Top Layer And Pad C5-2(-616mil,715.1mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C51-1(-2613.9mil,816mil) on Top Layer And Pad C51-2(-2648mil,816mil) on Top Layer 
+   Violation between Clearance Constraint: (8.933mil < 12mil) Between Pad C51-1(-2613.9mil,816mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.317mil < 12mil) Between Pad C51-2(-2648mil,816mil) on Top Layer And Track (-2610.533mil,708.667mil)(-2610.533mil,966.939mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C52（NC）-1(-1131mil,211.1mil) on Top Layer And Pad C52（NC）-2(-1131mil,177mil) on Top Layer 
+   Violation between Clearance Constraint: (10.35mil < 12mil) Between Pad C52（NC）-2(-1131mil,177mil) on Top Layer And Track (-1131mil,208mil)(-940.508mil,208mil) on Top Layer 
+   Violation between Clearance Constraint: (10.35mil < 12mil) Between Pad C52（NC）-2(-1131mil,177mil) on Top Layer And Track (-1185.5mil,208mil)(-1131mil,208mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C52-1(-2864mil,1086mil) on Top Layer And Pad C52-2(-2829.9mil,1086mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad C52-1(-2864mil,1086mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C53(NC)-1(-1420.9mil,352mil) on Top Layer And Pad C53(NC)-2(-1455mil,352mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C53-1(-2864mil,931mil) on Top Layer And Pad C53-2(-2829.9mil,931mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad C53-1(-2864mil,931mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C6-1(-1369mil,1312mil) on Top Layer And Pad C6-2(-1334.9mil,1312mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C7-1(-1158mil,1559.711mil) on Top Layer And Pad C7-2(-1158mil,1593.811mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C8-1(-815mil,1659mil) on Top Layer And Pad C8-2(-780.9mil,1659mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad C9-1(-983mil,1660mil) on Top Layer And Pad C9-2(-1017.1mil,1660mil) on Top Layer 
+   Violation between Clearance Constraint: (9.968mil < 12mil) Between Pad Free-4(-1408.622mil,1738.063mil) on Multi-Layer And Track (-2871.721mil,1771.653mil)(-81.668mil,1771.653mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (9.133mil < 12mil) Between Pad Free-4(-1408.642mil,33.507mil) on Multi-Layer And Track (-2867.094mil,0.751mil)(-81.552mil,0.751mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad J1-1(-131mil,971mil) on Multi-Layer And Track (-200.339mil,989mil)(-154.339mil,1035mil) on Bottom Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad L6-1(-2864mil,1033mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad L6-2(-2864mil,985mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R10-1(-1404mil,549.2mil) on Top Layer And Pad R10-2(-1404mil,515.1mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R1-1(-1312.9mil,110mil) on Top Layer And Pad R1-2(-1347mil,110mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R11-1(-1555.9mil,151mil) on Top Layer And Pad R11-2(-1590mil,151mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R12-1(-2336.9mil,158mil) on Top Layer And Pad R12-2(-2371mil,158mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R13-1(-1352mil,548.2mil) on Top Layer And Pad R13-2(-1352mil,514.1mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R14-1(-1455.1mil,304mil) on Top Layer And Pad R14-2(-1421mil,304mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R15-1(-1312.479mil,210.451mil) on Top Layer And Pad R15-2(-1346.579mil,210.451mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R17-1(-426mil,974.9mil) on Top Layer And Pad R17-2(-426mil,940.8mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R18-1(-1646.9mil,1619mil) on Top Layer And Pad R18-2(-1681mil,1619mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R19-1(-1535mil,1619mil) on Top Layer And Pad R19-2(-1569.1mil,1619mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R20-1(-1232mil,376.9mil) on Top Layer And Pad R20-2(-1232mil,411mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R2-1(-1185mil,121.9mil) on Top Layer And Pad R2-2(-1185mil,156mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R23-1(-1737mil,981.1mil) on Top Layer And Pad R23-2(-1737mil,947mil) on Top Layer 
+   Violation between Clearance Constraint: (10.63mil < 12mil) Between Pad R24-3(-1541.315mil,981mil) on Top Layer And Track (-1496mil,877mil)(-1496mil,1060mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R25-1(-2150.9mil,343mil) on Top Layer And Pad R25-2(-2116.8mil,343mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R26-1(-2407mil,452.1mil) on Top Layer And Pad R26-2(-2407mil,486.2mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R27-1(-2327.756mil,453.171mil) on Top Layer And Pad R27-2(-2327.756mil,487.271mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R3-1(-1312.9mil,159mil) on Top Layer And Pad R3-2(-1347mil,159mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R4-1(-1214mil,1556mil) on Top Layer And Pad R4-2(-1214mil,1590.1mil) on Top Layer 
+   Violation between Clearance Constraint: (11.661mil < 12mil) Between Pad R4-1(-1214mil,1556mil) on Top Layer And Track (-1270mil,1593.811mil)(-1214.2mil,1593.811mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R5-1(-430.9mil,1230mil) on Top Layer And Pad R5-2(-465mil,1230mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R6-1(-1321mil,1142mil) on Top Layer And Pad R6-2(-1355.1mil,1142mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R7-1(-910.9mil,1660mil) on Top Layer And Pad R7-2(-876.8mil,1660mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R8-1(-1186mil,208.5mil) on Top Layer And Pad R8-2(-1186mil,242.6mil) on Top Layer 
+   Violation between Clearance Constraint: (11.8mil < 12mil) Between Pad R9-1(-1590mil,539mil) on Top Layer And Pad R9-2(-1555.9mil,539mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad U1-1(-2875.9mil,703.1mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad U1-5(-2616.1mil,466.9mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Pad U1-7(-2616.1mil,703.1mil) on Top Layer And Polygon Region (3 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Pad U2-11(-863.63mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Pad U2-9(-824.26mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Track (-863.63mil,1412.213mil)(-863.63mil,1450.37mil) on Top Layer 
+   Violation between Clearance Constraint: (10.454mil < 12mil) Between Pad U2-10(-843.945mil,1412.213mil) on Top Layer And Track (-863.63mil,1450.37mil)(-852mil,1462mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-100(-603.787mil,1349.22mil) on Top Layer And Pad U2-99(-603.787mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-100(-603.787mil,1349.22mil) on Top Layer And Track (-603.787mil,1329.535mil)(-544.535mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-11(-863.63mil,1412.213mil) on Top Layer And Pad U2-12(-883.315mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-11(-863.63mil,1412.213mil) on Top Layer And Track (-843.945mil,1338.055mil)(-843.945mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-11(-863.63mil,1412.213mil) on Top Layer And Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-12(-883.315mil,1412.213mil) on Top Layer And Pad U2-13(-903mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-12(-883.315mil,1412.213mil) on Top Layer And Track (-863.63mil,1412.213mil)(-863.63mil,1450.37mil) on Top Layer 
+   Violation between Clearance Constraint: (11.305mil < 12mil) Between Pad U2-12(-883.315mil,1412.213mil) on Top Layer And Track (-863.63mil,1450.37mil)(-852mil,1462mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-12(-883.315mil,1412.213mil) on Top Layer And Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-13(-903mil,1412.213mil) on Top Layer And Pad U2-14(-922.685mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-13(-903mil,1412.213mil) on Top Layer And Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-13(-903mil,1412.213mil) on Top Layer And Track (-922.685mil,1412.213mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (9.814mil < 12mil) Between Pad U2-13(-903mil,1412.213mil) on Top Layer And Track (-936mil,1458mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-14(-922.685mil,1412.213mil) on Top Layer And Pad U2-15(-942.37mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-14(-922.685mil,1412.213mil) on Top Layer And Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-15(-942.37mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-15(-942.37mil,1412.213mil) on Top Layer And Track (-922.685mil,1412.213mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (6.434mil < 12mil) Between Pad U2-15(-942.37mil,1412.213mil) on Top Layer And Track (-936mil,1458mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-16(-962.055mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-17(-981.74mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-18(-1001.425mil,1412.213mil) on Top Layer And Pad U2-19(-1021.11mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-18(-1001.425mil,1412.213mil) on Top Layer And Track (-1021.11mil,1339.11mil)(-1021.11mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-18(-1001.425mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-19(-1021.11mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-20(-1040.795mil,1412.213mil) on Top Layer And Pad U2-21(-1060.48mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-20(-1040.795mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-20(-1040.795mil,1412.213mil) on Top Layer And Track (-1060.693mil,1412mil)(-1060.48mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.992mil < 12mil) Between Pad U2-20(-1040.795mil,1412.213mil) on Top Layer And Track (-1080.165mil,1412mil)(-1060.693mil,1412mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-21(-1060.48mil,1412.213mil) on Top Layer And Track (-1040.795mil,1358.795mil)(-1040.795mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-21(-1060.48mil,1412.213mil) on Top Layer And Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (10.291mil < 12mil) Between Pad U2-21(-1060.48mil,1412.213mil) on Top Layer And Track (-1140mil,1542mil)(-1056mil,1458mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-22(-1080.165mil,1412.213mil) on Top Layer And Pad U2-23(-1099.85mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U2-23(-1099.85mil,1412.213mil) on Top Layer And Track (-1079.945mil,1432mil)(-1079.945mil,1449.508mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-23(-1099.85mil,1412.213mil) on Top Layer And Track (-1080.165mil,1412mil)(-1060.693mil,1412mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U2-23(-1099.85mil,1412.213mil) on Top Layer And Track (-1118.437mil,1488mil)(-1079.945mil,1449.508mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-24(-1119.535mil,1412.213mil) on Top Layer And Pad U2-25(-1139.22mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-26(-1202.213mil,1349.22mil) on Top Layer And Pad U2-27(-1202.213mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-26(-1202.213mil,1349.22mil) on Top Layer And Track (-1265.314mil,1329.535mil)(-1202.213mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-27(-1202.213mil,1329.535mil) on Top Layer And Pad U2-28(-1202.213mil,1309.85mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-27(-1202.213mil,1329.535mil) on Top Layer And Track (-1321.85mil,1309.85mil)(-1202.213mil,1309.85mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-28(-1202.213mil,1309.85mil) on Top Layer And Pad U2-29(-1202.213mil,1290.165mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-28(-1202.213mil,1309.85mil) on Top Layer And Track (-1265.314mil,1329.535mil)(-1202.213mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-29(-1202.213mil,1290.165mil) on Top Layer And Track (-1321.85mil,1309.85mil)(-1202.213mil,1309.85mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-30(-1202.213mil,1270.48mil) on Top Layer And Pad U2-31(-1202.213mil,1250.795mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-30(-1202.213mil,1270.48mil) on Top Layer And Track (-1275.205mil,1250.795mil)(-1202.213mil,1250.795mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-31(-1202.213mil,1250.795mil) on Top Layer And Pad U2-32(-1202.213mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-31(-1202.213mil,1250.795mil) on Top Layer And Track (-1254.89mil,1231.11mil)(-1202.213mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-32(-1202.213mil,1231.11mil) on Top Layer And Pad U2-33(-1202.213mil,1211.425mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-32(-1202.213mil,1231.11mil) on Top Layer And Track (-1275.205mil,1250.795mil)(-1202.213mil,1250.795mil) on Top Layer 
+   Violation between Clearance Constraint: (9.28mil < 12mil) Between Pad U2-33(-1202.213mil,1211.425mil) on Top Layer And Track (-1254.89mil,1231.11mil)(-1202.213mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-36(-1202.213mil,1152.37mil) on Top Layer And Pad U2-37(-1202.213mil,1132.685mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-36(-1202.213mil,1152.37mil) on Top Layer And Track (-1304.685mil,1132.685mil)(-1202.213mil,1132.685mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-37(-1202.213mil,1132.685mil) on Top Layer And Pad U2-38(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-37(-1202.213mil,1132.685mil) on Top Layer And Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-38(-1202.213mil,1113mil) on Top Layer And Pad U2-39(-1202.213mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-38(-1202.213mil,1113mil) on Top Layer And Track (-1304.685mil,1132.685mil)(-1202.213mil,1132.685mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-38(-1202.213mil,1113mil) on Top Layer And Track (-1380.685mil,1093.315mil)(-1202.213mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-39(-1202.213mil,1093.315mil) on Top Layer And Pad U2-40(-1202.213mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-39(-1202.213mil,1093.315mil) on Top Layer And Track (-1363.37mil,1073.63mil)(-1202.213mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-39(-1202.213mil,1093.315mil) on Top Layer And Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-40(-1202.213mil,1073.63mil) on Top Layer And Pad U2-41(-1202.213mil,1053.945mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-40(-1202.213mil,1073.63mil) on Top Layer And Track (-1343.055mil,1053.945mil)(-1202.213mil,1053.945mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-40(-1202.213mil,1073.63mil) on Top Layer And Track (-1380.685mil,1093.315mil)(-1202.213mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-41(-1202.213mil,1053.945mil) on Top Layer And Pad U2-42(-1202.213mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-41(-1202.213mil,1053.945mil) on Top Layer And Track (-1327.74mil,1034.26mil)(-1202.213mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-41(-1202.213mil,1053.945mil) on Top Layer And Track (-1363.37mil,1073.63mil)(-1202.213mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-42(-1202.213mil,1034.26mil) on Top Layer And Pad U2-43(-1202.213mil,1014.575mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-42(-1202.213mil,1034.26mil) on Top Layer And Track (-1293.425mil,1014.575mil)(-1202.213mil,1014.575mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-42(-1202.213mil,1034.26mil) on Top Layer And Track (-1343.055mil,1053.945mil)(-1202.213mil,1053.945mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-43(-1202.213mil,1014.575mil) on Top Layer And Pad U2-44(-1202.213mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-43(-1202.213mil,1014.575mil) on Top Layer And Track (-1284.11mil,994.89mil)(-1202.213mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-43(-1202.213mil,1014.575mil) on Top Layer And Track (-1327.74mil,1034.26mil)(-1202.213mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-44(-1202.213mil,994.89mil) on Top Layer And Pad U2-45(-1202.213mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-44(-1202.213mil,994.89mil) on Top Layer And Track (-1257.795mil,975.205mil)(-1202.213mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-44(-1202.213mil,994.89mil) on Top Layer And Track (-1293.425mil,1014.575mil)(-1202.213mil,1014.575mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-45(-1202.213mil,975.205mil) on Top Layer And Pad U2-46(-1202.213mil,955.52mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-45(-1202.213mil,975.205mil) on Top Layer And Track (-1240mil,955.52mil)(-1202.213mil,955.52mil) on Top Layer 
+   Violation between Clearance Constraint: (11.148mil < 12mil) Between Pad U2-45(-1202.213mil,975.205mil) on Top Layer And Track (-1253mil,942.52mil)(-1240mil,955.52mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-45(-1202.213mil,975.205mil) on Top Layer And Track (-1284.11mil,994.89mil)(-1202.213mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-46(-1202.213mil,955.52mil) on Top Layer And Pad U2-47(-1202.213mil,935.835mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-46(-1202.213mil,955.52mil) on Top Layer And Track (-1257.795mil,975.205mil)(-1202.213mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-47(-1202.213mil,935.835mil) on Top Layer And Track (-1240mil,955.52mil)(-1202.213mil,955.52mil) on Top Layer 
+   Violation between Clearance Constraint: (10.192mil < 12mil) Between Pad U2-47(-1202.213mil,935.835mil) on Top Layer And Track (-1253mil,942.52mil)(-1240mil,955.52mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-48(-1202.213mil,916.15mil) on Top Layer And Pad U2-49(-1202.213mil,896.465mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-48(-1202.213mil,916.15mil) on Top Layer And Track (-1202.213mil,896.465mil)(-1135.465mil,896.465mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-49(-1202.213mil,896.465mil) on Top Layer And Pad U2-50(-1202.213mil,876.779mil) on Top Layer 
+   Violation between Clearance Constraint: (8.78mil < 12mil) Between Pad U2-49(-1202.213mil,896.465mil) on Top Layer And Track (-1202.213mil,829.212mil)(-1202.213mil,876.779mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-5(-745.52mil,1412.213mil) on Top Layer And Pad U2-6(-765.205mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-5(-745.52mil,1412.213mil) on Top Layer And Track (-765.205mil,1412.213mil)(-765.205mil,1463.795mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-50(-1202.213mil,876.779mil) on Top Layer And Track (-1202.213mil,896.465mil)(-1135.465mil,896.465mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-54(-1080.165mil,813.787mil) on Top Layer And Pad U2-55(-1060.48mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-54(-1080.165mil,813.787mil) on Top Layer And Track (-1060.48mil,813.787mil)(-1060.48mil,869.52mil) on Top Layer 
+   Violation between Clearance Constraint: (11.951mil < 12mil) Between Pad U2-54(-1080.165mil,813.787mil) on Top Layer And Via (-1065mil,761.291mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-55(-1060.48mil,813.787mil) on Top Layer And Pad U2-56(-1040.795mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-55(-1060.48mil,813.787mil) on Top Layer And Track (-1040.795mil,773.205mil)(-1040.795mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U2-55(-1060.48mil,813.787mil) on Top Layer And Via (-1065mil,761.291mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-56(-1040.795mil,813.787mil) on Top Layer And Pad U2-57(-1021.11mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-56(-1040.795mil,813.787mil) on Top Layer And Track (-1021.11mil,762.11mil)(-1021.11mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-56(-1040.795mil,813.787mil) on Top Layer And Track (-1060.48mil,813.787mil)(-1060.48mil,869.52mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-57(-1021.11mil,813.787mil) on Top Layer And Pad U2-58(-1001.425mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-57(-1021.11mil,813.787mil) on Top Layer And Track (-1040.795mil,773.205mil)(-1040.795mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-58(-1001.425mil,813.787mil) on Top Layer And Track (-1021.11mil,762.11mil)(-1021.11mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-6(-765.205mil,1412.213mil) on Top Layer And Pad U2-7(-784.89mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-60(-962.055mil,813.787mil) on Top Layer And Pad U2-61(-942.37mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (8.149mil < 12mil) Between Pad U2-60(-962.055mil,813.787mil) on Top Layer And Track (-944mil,766mil)(-944mil,812.157mil) on Top Layer 
+   Violation between Clearance Constraint: (8.149mil < 12mil) Between Pad U2-60(-962.055mil,813.787mil) on Top Layer And Track (-944mil,812.157mil)(-942.37mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-61(-942.37mil,813.787mil) on Top Layer And Pad U2-62(-922.685mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-61(-942.37mil,813.787mil) on Top Layer And Track (-922.685mil,762.685mil)(-922.685mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-62(-922.685mil,813.787mil) on Top Layer And Pad U2-63(-903mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (11.41mil < 12mil) Between Pad U2-62(-922.685mil,813.787mil) on Top Layer And Track (-944mil,766mil)(-944mil,812.157mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-62(-922.685mil,813.787mil) on Top Layer And Track (-944mil,812.157mil)(-942.37mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-63(-903mil,813.787mil) on Top Layer And Track (-922.685mil,762.685mil)(-922.685mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-67(-824.26mil,813.787mil) on Top Layer And Pad U2-68(-804.575mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-67(-824.26mil,813.787mil) on Top Layer And Track (-804.575mil,759.575mil)(-804.575mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-68(-804.575mil,813.787mil) on Top Layer And Pad U2-69(-784.89mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (11.477mil < 12mil) Between Pad U2-68(-804.575mil,813.787mil) on Top Layer And Track (-784.89mil,775.245mil)(-768.645mil,759mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-68(-804.575mil,813.787mil) on Top Layer And Track (-784.89mil,775.245mil)(-784.89mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-69(-784.89mil,813.787mil) on Top Layer And Pad U2-70(-765.205mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-69(-784.89mil,813.787mil) on Top Layer And Track (-804.575mil,759.575mil)(-804.575mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-7(-784.89mil,1412.213mil) on Top Layer And Track (-765.205mil,1412.213mil)(-765.205mil,1463.795mil) on Top Layer 
+   Violation between Clearance Constraint: (10.726mil < 12mil) Between Pad U2-70(-765.205mil,813.787mil) on Top Layer And Track (-784.89mil,775.245mil)(-768.645mil,759mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-70(-765.205mil,813.787mil) on Top Layer And Track (-784.89mil,775.245mil)(-784.89mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-71(-745.52mil,813.787mil) on Top Layer And Pad U2-72(-725.835mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-71(-745.52mil,813.787mil) on Top Layer And Track (-725.835mil,813.787mil)(-725.835mil,868.835mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-72(-725.835mil,813.787mil) on Top Layer And Pad U2-73(-706.149mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-73(-706.149mil,813.787mil) on Top Layer And Pad U2-74(-686.464mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-73(-706.149mil,813.787mil) on Top Layer And Track (-686.464mil,772.464mil)(-686.464mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-73(-706.149mil,813.787mil) on Top Layer And Track (-725.835mil,813.787mil)(-725.835mil,868.835mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-74(-686.464mil,813.787mil) on Top Layer And Pad U2-75(-666.779mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Pad U2-74(-686.464mil,813.787mil) on Top Layer And Track (-664.874mil,786.291mil)(-637.291mil,786.291mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-74(-686.464mil,813.787mil) on Top Layer And Track (-666.779mil,788.197mil)(-664.874mil,786.291mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-74(-686.464mil,813.787mil) on Top Layer And Track (-666.779mil,788.197mil)(-666.779mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-75(-666.779mil,813.787mil) on Top Layer And Track (-686.464mil,772.464mil)(-686.464mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-76(-603.787mil,876.779mil) on Top Layer And Pad U2-77(-603.787mil,896.465mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Pad U2-77(-603.787mil,896.465mil) on Top Layer And Track (-576.291mil,848.08mil)(-576.291mil,874.874mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Pad U2-77(-603.787mil,896.465mil) on Top Layer And Track (-601.882mil,874.874mil)(-576.291mil,874.874mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-77(-603.787mil,896.465mil) on Top Layer And Track (-603.787mil,876.779mil)(-601.882mil,874.874mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-80(-603.787mil,955.52mil) on Top Layer And Pad U2-81(-603.787mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-80(-603.787mil,955.52mil) on Top Layer And Track (-603.787mil,975.205mil)(-552.205mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-81(-603.787mil,975.205mil) on Top Layer And Pad U2-82(-603.787mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-81(-603.787mil,975.205mil) on Top Layer And Track (-644.11mil,994.89mil)(-603.787mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (11.985mil < 12mil) Between Pad U2-81(-603.787mil,975.205mil) on Top Layer And Track (-665mil,974mil)(-644.11mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-82(-603.787mil,994.89mil) on Top Layer And Pad U2-83(-603.787mil,1014.575mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-82(-603.787mil,994.89mil) on Top Layer And Track (-603.787mil,975.205mil)(-552.205mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-83(-603.787mil,1014.575mil) on Top Layer And Track (-644.11mil,994.89mil)(-603.787mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-85(-603.787mil,1053.945mil) on Top Layer And Pad U2-86(-603.787mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-85(-603.787mil,1053.945mil) on Top Layer And Track (-603.787mil,1073.63mil)(-531.63mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-86(-603.787mil,1073.63mil) on Top Layer And Pad U2-87(-603.787mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-87(-603.787mil,1093.315mil) on Top Layer And Track (-603.787mil,1073.63mil)(-531.63mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-9(-824.26mil,1412.213mil) on Top Layer And Track (-843.945mil,1338.055mil)(-843.945mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-91(-603.787mil,1172.055mil) on Top Layer And Pad U2-92(-603.787mil,1191.74mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-91(-603.787mil,1172.055mil) on Top Layer And Track (-603.787mil,1191.74mil)(-404.74mil,1191.74mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-92(-603.787mil,1191.74mil) on Top Layer And Pad U2-93(-603.787mil,1211.425mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-93(-603.787mil,1211.425mil) on Top Layer And Pad U2-94(-603.787mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-93(-603.787mil,1211.425mil) on Top Layer And Track (-603.787mil,1191.74mil)(-404.74mil,1191.74mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-93(-603.787mil,1211.425mil) on Top Layer And Track (-603.787mil,1231.11mil)(-475.11mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-94(-603.787mil,1231.11mil) on Top Layer And Pad U2-95(-603.787mil,1250.795mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-95(-603.787mil,1250.795mil) on Top Layer And Track (-603.787mil,1231.11mil)(-475.11mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (7.874mil < 12mil) Between Pad U2-98(-603.787mil,1309.85mil) on Top Layer And Pad U2-99(-603.787mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-98(-603.787mil,1309.85mil) on Top Layer And Track (-603.787mil,1329.535mil)(-544.535mil,1329.535mil) on Top Layer 
+   Violation between Clearance Constraint: (10.669mil < 12mil) Between Pad U2-99(-603.787mil,1329.535mil) on Top Layer And Track (-602.898mil,1350.11mil)(-526mil,1350.11mil) on Top Layer 
+   Violation between Clearance Constraint: (9.78mil < 12mil) Between Pad U2-99(-603.787mil,1329.535mil) on Top Layer And Track (-603.787mil,1349.22mil)(-602.898mil,1350.11mil) on Top Layer 
+   Violation between Clearance Constraint: (11.461mil < 12mil) Between Pad U3-5(-1487.803mil,244.488mil) on Top Layer And Track (-1457mil,205mil)(-1457mil,252mil) on Top Layer 
+   Violation between Clearance Constraint: (11.461mil < 12mil) Between Pad U3-5(-1487.803mil,244.488mil) on Top Layer And Track (-1457mil,252mil)(-1457mil,350mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-1(-748.502mil,503.953mil) on Top Layer And Pad U5-2(-774.078mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-10(-978.693mil,503.953mil) on Top Layer And Pad U5-11(-1004.27mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-10(-978.693mil,503.953mil) on Top Layer And Pad U5-9(-953.116mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-11(-1004.27mil,503.953mil) on Top Layer And Pad U5-12(-1029.846mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-12(-1029.846mil,503.953mil) on Top Layer And Pad U5-13(-1055.423mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U5-12(-1029.846mil,503.953mil) on Top Layer And Via (-1055.408mil,542.773mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-13(-1055.423mil,503.953mil) on Top Layer And Pad U5-14(-1081mil,504mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U5-14(-1081mil,504mil) on Top Layer And Via (-1055.408mil,542.773mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-15(-1081mil,263.047mil) on Top Layer And Pad U5-16(-1055.423mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (11.453mil < 12mil) Between Pad U5-15(-1081mil,263.047mil) on Top Layer And Track (-1100.521mil,306mil)(-1061mil,306mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-16(-1055.423mil,263.047mil) on Top Layer And Pad U5-17(-1029.846mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-17(-1029.846mil,263.047mil) on Top Layer And Pad U5-18(-1004.269mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-18(-1004.269mil,263.047mil) on Top Layer And Pad U5-19(-978.692mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-19(-978.692mil,263.047mil) on Top Layer And Pad U5-20(-953.115mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-2(-774.078mil,503.953mil) on Top Layer And Pad U5-3(-799.655mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-20(-953.115mil,263.047mil) on Top Layer And Pad U5-21(-927.539mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (8.203mil < 12mil) Between Pad U5-20(-953.115mil,263.047mil) on Top Layer And Track (-927.539mil,220.969mil)(-927.539mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-21(-927.539mil,263.047mil) on Top Layer And Pad U5-22(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (8.203mil < 12mil) Between Pad U5-21(-927.539mil,263.047mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-22(-901.962mil,263.047mil) on Top Layer And Pad U5-23(-876.385mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (8.203mil < 12mil) Between Pad U5-22(-901.962mil,263.047mil) on Top Layer And Track (-927.539mil,220.969mil)(-927.539mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-23(-876.385mil,263.047mil) on Top Layer And Pad U5-24(-850.808mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.203mil < 12mil) Between Pad U5-23(-876.385mil,263.047mil) on Top Layer And Track (-850.808mil,263.047mil)(-850.808mil,346.808mil) on Top Layer 
+   Violation between Clearance Constraint: (8.203mil < 12mil) Between Pad U5-23(-876.385mil,263.047mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-25(-825.231mil,263.047mil) on Top Layer And Pad U5-26(-799.654mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-26(-799.654mil,263.047mil) on Top Layer And Pad U5-27(-774.077mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.203mil < 12mil) Between Pad U5-26(-799.654mil,263.047mil) on Top Layer And Track (-774.077mil,201.577mil)(-774.077mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.203mil < 12mil) Between Pad U5-26(-799.654mil,263.047mil) on Top Layer And Track (-774.077mil,263.047mil)(-774.077mil,367.077mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-27(-774.077mil,263.047mil) on Top Layer And Pad U5-28(-748.5mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.203mil < 12mil) Between Pad U5-28(-748.5mil,263.047mil) on Top Layer And Track (-774.077mil,201.577mil)(-774.077mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.203mil < 12mil) Between Pad U5-28(-748.5mil,263.047mil) on Top Layer And Track (-774.077mil,263.047mil)(-774.077mil,367.077mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-3(-799.655mil,503.953mil) on Top Layer And Pad U5-4(-825.232mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-4(-825.232mil,503.953mil) on Top Layer And Pad U5-5(-850.809mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-5(-850.809mil,503.953mil) on Top Layer And Pad U5-6(-876.386mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-6(-876.386mil,503.953mil) on Top Layer And Pad U5-7(-901.962mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-7(-901.962mil,503.953mil) on Top Layer And Pad U5-8(-927.539mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (9.829mil < 12mil) Between Pad U5-8(-927.539mil,503.953mil) on Top Layer And Pad U5-9(-953.116mil,503.953mil) on Top Layer 
+   Violation between Clearance Constraint: (11.667mil < 12mil) Between Pad U6-1(-2277mil,1101mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.811mil < 12mil) Between Pad U9-1(-1706.402mil,1447.756mil) on Top Layer And Pad U9-2(-1669mil,1447.756mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U9-1(-1706.402mil,1447.756mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.811mil < 12mil) Between Pad U9-2(-1669mil,1447.756mil) on Top Layer And Pad U9-3(-1631.599mil,1447.756mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad U9-2(-1669mil,1447.756mil) on Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (11.811mil < 12mil) Between Pad U9-4(-1631.599mil,1542.244mil) on Top Layer And Pad U9-5(-1669mil,1542.244mil) on Top Layer 
+   Violation between Clearance Constraint: (11.811mil < 12mil) Between Pad U9-5(-1669mil,1542.244mil) on Top Layer And Pad U9-6(-1706.402mil,1542.244mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Pad Y1-1(-989.614mil,1560.606mil) on Top Layer And Track (-1064.67mil,1522.33mil)(-1025.339mil,1483mil) on Top Layer 
+   Violation between Clearance Constraint: (10.196mil < 12mil) Between Polygon Region (0 hole(s)) Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (10.673mil < 12mil) Between Polygon Region (0 hole(s)) Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Polygon Region (0 hole(s)) Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Polygon Region (0 hole(s)) Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (9.696mil < 12mil) Between Polygon Region (0 hole(s)) Top Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (8.111mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2610.533mil,708.667mil)(-2610.533mil,966.939mil) on Top Layer 
+   Violation between Clearance Constraint: (8.052mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2618.142mil,292.349mil)(-2618mil,292.349mil) on Top Layer 
+   Violation between Clearance Constraint: (8.052mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2618mil,292.349mil)(-2618mil,339mil) on Top Layer 
+   Violation between Clearance Constraint: (8.451mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2618mil,339mil)(-2618mil,465mil) on Top Layer 
+   Violation between Clearance Constraint: (8.255mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2863.5mil,1086mil)(-2863.5mil,1201.054mil) on Top Layer 
+   Violation between Clearance Constraint: (8.111mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2863.5mil,1201.054mil)(-2861mil,1201.054mil) on Top Layer 
+   Violation between Clearance Constraint: (8.255mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2864mil,1033mil)(-2864mil,1086mil) on Top Layer 
+   Violation between Clearance Constraint: (8.255mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2864mil,713.7mil)(-2864mil,831mil) on Top Layer 
+   Violation between Clearance Constraint: (8.255mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2864mil,877mil)(-2864mil,985mil) on Top Layer 
+   Violation between Clearance Constraint: (11.546mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2874.6mil,703.1mil)(-2864mil,713.7mil) on Top Layer 
+   Violation between Clearance Constraint: (8.234mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Track (-2952.553mil,86.21mil)(-2952.553mil,1690.822mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (8.111mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Via (-2610.533mil,966.939mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (8.111mil < 12mil) Between Polygon Region (3 hole(s)) Top Layer And Via (-2618.142mil,292.349mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1021.11mil,762.11mil)(-1021.11mil,813.787mil) on Top Layer And Track (-1040.795mil,773.205mil)(-1040.795mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1021.11mil,762.11mil)(-1021.11mil,813.787mil) on Top Layer And Track (-1050.03mil,763.97mil)(-1040.795mil,773.205mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1035mil,322mil)(-1029.846mil,316.846mil) on Top Layer And Track (-1222mil,340mil)(-1020mil,340mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1040.795mil,1358.795mil)(-1040.795mil,1412.213mil) on Top Layer And Track (-1060.693mil,1412mil)(-1060.48mil,1412.213mil) on Top Layer 
+   Violation between Clearance Constraint: (11.898mil < 12mil) Between Track (-1040.795mil,1358.795mil)(-1040.795mil,1412.213mil) on Top Layer And Track (-1080.165mil,1412mil)(-1060.693mil,1412mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1040.795mil,773.205mil)(-1040.795mil,813.787mil) on Top Layer And Track (-1060.48mil,813.787mil)(-1060.48mil,869.52mil) on Top Layer 
+   Violation between Clearance Constraint: (10.483mil < 12mil) Between Track (-1040.795mil,773.205mil)(-1040.795mil,813.787mil) on Top Layer And Via (-1019mil,760mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10.483mil < 12mil) Between Track (-1050.03mil,763.97mil)(-1040.795mil,773.205mil) on Top Layer And Via (-1019mil,760mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1055.408mil,620.162mil)(-919.531mil,756.039mil) on Bottom Layer And Via (-951.98mil,758.945mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1056mil,1458mil)(-936mil,1458mil) on Top Layer And Via (-975mil,1483mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1061mil,306mil)(-1055.423mil,300.423mil) on Top Layer And Track (-1274mil,322mil)(-1035mil,322mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1100.521mil,306mil)(-1061mil,306mil) on Top Layer And Track (-1274mil,322mil)(-1035mil,322mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1113mil,293.521mil)(-1100.521mil,306mil) on Top Layer And Track (-1274mil,322mil)(-1035mil,322mil) on Top Layer 
+   Violation between Clearance Constraint: (11.055mil < 12mil) Between Track (-1178mil,733.945mil)(-809.945mil,733.945mil) on Top Layer And Via (-1019mil,760mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.186mil < 12mil) Between Track (-1178mil,733.945mil)(-809.945mil,733.945mil) on Top Layer And Via (-804.575mil,759.575mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1178mil,733.945mil)(-809.945mil,733.945mil) on Top Layer And Via (-919.531mil,758.945mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1178mil,733.945mil)(-809.945mil,733.945mil) on Top Layer And Via (-951.98mil,758.945mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10.685mil < 12mil) Between Track (-1202.213mil,829.212mil)(-1202.213mil,876.779mil) on Top Layer And Track (-1202.213mil,896.465mil)(-1135.465mil,896.465mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1222mil,340mil)(-1020mil,340mil) on Top Layer And Track (-1274mil,322mil)(-1035mil,322mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-1234mil,352mil)(-1222mil,340mil) on Top Layer And Track (-1274mil,322mil)(-1035mil,322mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1240mil,955.52mil)(-1202.213mil,955.52mil) on Top Layer And Track (-1257.795mil,975.205mil)(-1202.213mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1253mil,942.52mil)(-1240mil,955.52mil) on Top Layer And Track (-1257.795mil,975.205mil)(-1202.213mil,975.205mil) on Top Layer 
+   Violation between Clearance Constraint: (10.685mil < 12mil) Between Track (-1254.89mil,1231.11mil)(-1202.213mil,1231.11mil) on Top Layer And Track (-1275.205mil,1250.795mil)(-1202.213mil,1250.795mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1257.795mil,975.205mil)(-1202.213mil,975.205mil) on Top Layer And Track (-1284.11mil,994.89mil)(-1202.213mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1265.314mil,1329.535mil)(-1202.213mil,1329.535mil) on Top Layer And Track (-1321.85mil,1309.85mil)(-1202.213mil,1309.85mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1270mil,1334.222mil)(-1265.314mil,1329.535mil) on Top Layer And Track (-1321.85mil,1309.85mil)(-1202.213mil,1309.85mil) on Top Layer 
+   Violation between Clearance Constraint: (10.685mil < 12mil) Between Track (-1275.205mil,1250.795mil)(-1202.213mil,1250.795mil) on Top Layer And Track (-1312mil,1174mil)(-1254.89mil,1231.11mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1277mil,956mil)(-1257.795mil,975.205mil) on Top Layer And Track (-1284.11mil,994.89mil)(-1202.213mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (10.227mil < 12mil) Between Track (-1278.905mil,568mil)(-988.693mil,568mil) on Top Layer And Via (-1055.408mil,542.773mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1284.11mil,994.89mil)(-1202.213mil,994.89mil) on Top Layer And Track (-1293.425mil,1014.575mil)(-1202.213mil,1014.575mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1293.425mil,1014.575mil)(-1202.213mil,1014.575mil) on Top Layer And Track (-1300mil,979mil)(-1284.11mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1293.425mil,1014.575mil)(-1202.213mil,1014.575mil) on Top Layer And Track (-1327.74mil,1034.26mil)(-1202.213mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1304.685mil,1132.685mil)(-1202.213mil,1132.685mil) on Top Layer And Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1313mil,1141mil)(-1304.685mil,1132.685mil) on Top Layer And Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1320mil,988mil)(-1293.425mil,1014.575mil) on Top Layer And Track (-1327.74mil,1034.26mil)(-1202.213mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1327.74mil,1034.26mil)(-1202.213mil,1034.26mil) on Top Layer And Track (-1343.055mil,1053.945mil)(-1202.213mil,1053.945mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1335mil,1191mil)(-1275.205mil,1250.795mil) on Top Layer And Track (-1413mil,1174mil)(-1312mil,1174mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1343.055mil,1053.945mil)(-1202.213mil,1053.945mil) on Top Layer And Track (-1343mil,1019mil)(-1327.74mil,1034.26mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1343.055mil,1053.945mil)(-1202.213mil,1053.945mil) on Top Layer And Track (-1363.37mil,1073.63mil)(-1202.213mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (9.5mil < 12mil) Between Track (-1354mil,1220mil)(-1322mil,1252mil) on Top Layer And Track (-1435mil,1191mil)(-1335mil,1191mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1363.37mil,1073.63mil)(-1202.213mil,1073.63mil) on Top Layer And Track (-1363mil,1034mil)(-1343.055mil,1053.945mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1363.37mil,1073.63mil)(-1202.213mil,1073.63mil) on Top Layer And Track (-1380.685mil,1093.315mil)(-1202.213mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1380.685mil,1093.315mil)(-1202.213mil,1093.315mil) on Top Layer And Track (-1385mil,1052mil)(-1363.37mil,1073.63mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1380.685mil,1093.315mil)(-1202.213mil,1093.315mil) on Top Layer And Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-1403mil,1113mil)(-1202.213mil,1113mil) on Top Layer And Track (-1406mil,1068mil)(-1380.685mil,1093.315mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1413mil,1174mil)(-1312mil,1174mil) on Top Layer And Track (-1435mil,1191mil)(-1335mil,1191mil) on Top Layer 
+   Violation between Clearance Constraint: (8.5mil < 12mil) Between Track (-1426mil,1090mil)(-1403mil,1113mil) on Top Layer And Track (-1443mil,801mil)(-1443mil,1144mil) on Top Layer 
+   Violation between Clearance Constraint: (8.5mil < 12mil) Between Track (-1426mil,715.095mil)(-1426mil,1090mil) on Top Layer And Track (-1443mil,801mil)(-1443mil,1144mil) on Top Layer 
+   Violation between Clearance Constraint: (8.5mil < 12mil) Between Track (-1426mil,715.095mil)(-1426mil,1090mil) on Top Layer And Track (-1493mil,751mil)(-1443mil,801mil) on Top Layer 
+   Violation between Clearance Constraint: (8mil < 12mil) Between Track (-1435mil,1191mil)(-1335mil,1191mil) on Top Layer And Track (-1443mil,1144mil)(-1413mil,1174mil) on Top Layer 
+   Violation between Clearance Constraint: (9.5mil < 12mil) Between Track (-1435mil,1191mil)(-1335mil,1191mil) on Top Layer And Track (-1478mil,1220mil)(-1354mil,1220mil) on Top Layer 
+   Violation between Clearance Constraint: (11.303mil < 12mil) Between Track (-1457mil,205mil)(-1457mil,252mil) on Top Layer And Track (-1625mil,244.488mil)(-1487.803mil,244.488mil) on Top Layer 
+   Violation between Clearance Constraint: (9.5mil < 12mil) Between Track (-1463mil,1163mil)(-1435mil,1191mil) on Top Layer And Track (-1478mil,1220mil)(-1354mil,1220mil) on Top Layer 
+   Violation between Clearance Constraint: (11mil < 12mil) Between Track (-426mil,989mil)(-426mil,1050.693mil) on Top Layer And Via (-458mil,1004mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11mil < 12mil) Between Track (-484mil,403mil)(-484mil,1026mil) on Top Layer And Via (-458mil,1004mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-484mil,403mil)(-484mil,1026mil) on Top Layer And Via (-509mil,969mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-542mil,466mil)(-542mil,965mil) on Top Layer And Via (-517mil,508mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-542mil,466mil)(-542mil,965mil) on Top Layer And Via (-567mil,835mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-603.787mil,1329.535mil)(-544.535mil,1329.535mil) on Top Layer And Track (-603.787mil,1349.22mil)(-602.898mil,1350.11mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-603.787mil,975.205mil)(-552.205mil,975.205mil) on Top Layer And Track (-644.11mil,994.89mil)(-603.787mil,994.89mil) on Top Layer 
+   Violation between Clearance Constraint: (11.163mil < 12mil) Between Track (-665mil,876mil)(-573mil,784mil) on Top Layer And Via (-612mil,786mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-666.779mil,788.197mil)(-664.874mil,786.291mil) on Top Layer And Track (-686.464mil,772.464mil)(-686.464mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-666.779mil,788.197mil)(-666.779mil,813.787mil) on Top Layer And Track (-686.464mil,772.464mil)(-686.464mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (10.75mil < 12mil) Between Track (-699.25mil,1489.75mil)(-679.65mil,1509.35mil) on Top Layer And Track (-758mil,1471mil)(-652mil,1471mil) on Top Layer 
+   Violation between Clearance Constraint: (10.75mil < 12mil) Between Track (-758mil,1471mil)(-652mil,1471mil) on Top Layer And Track (-764.706mil,1489.75mil)(-699.25mil,1489.75mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-758mil,1471mil)(-652mil,1471mil) on Top Layer And Track (-792.456mil,1462mil)(-764.706mil,1489.75mil) on Top Layer 
+   Violation between Clearance Constraint: (10.75mil < 12mil) Between Track (-764.706mil,1489.75mil)(-699.25mil,1489.75mil) on Top Layer And Track (-765.205mil,1463.795mil)(-758mil,1471mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-765.205mil,1412.213mil)(-765.205mil,1463.795mil) on Top Layer And Track (-792.456mil,1462mil)(-764.706mil,1489.75mil) on Top Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Track (-765.205mil,1463.795mil)(-758mil,1471mil) on Top Layer And Track (-792.456mil,1462mil)(-764.706mil,1489.75mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-784.89mil,775.245mil)(-768.645mil,759mil) on Top Layer And Track (-804.575mil,759.575mil)(-804.575mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (10.161mil < 12mil) Between Track (-784.89mil,775.245mil)(-768.645mil,759mil) on Top Layer And Via (-804.575mil,759.575mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-784.89mil,775.245mil)(-784.89mil,813.787mil) on Top Layer And Track (-804.575mil,759.575mil)(-804.575mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (10.161mil < 12mil) Between Track (-784.89mil,775.245mil)(-784.89mil,813.787mil) on Top Layer And Via (-804.575mil,759.575mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.186mil < 12mil) Between Track (-809.945mil,733.945mil)(-775.078mil,699.078mil) on Top Layer And Via (-804.575mil,759.575mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-843.945mil,1338.055mil)(-843.945mil,1412.213mil) on Top Layer And Track (-863.63mil,1412.213mil)(-863.63mil,1450.37mil) on Top Layer 
+   Violation between Clearance Constraint: (11.185mil < 12mil) Between Track (-863.63mil,1412.213mil)(-863.63mil,1450.37mil) on Top Layer And Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer 
+   Violation between Clearance Constraint: (11.185mil < 12mil) Between Track (-863.63mil,1450.37mil)(-852mil,1462mil) on Top Layer And Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer 
+   Violation between Clearance Constraint: (11.271mil < 12mil) Between Track (-876.385mil,202.885mil)(-856mil,182.5mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (11.077mil < 12mil) Between Track (-876.385mil,202.885mil)(-876.385mil,263.047mil) on Top Layer And Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (10.685mil < 12mil) Between Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer And Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (10.685mil < 12mil) Between Track (-883.315mil,1412.213mil)(-883.315mil,1465.843mil) on Top Layer And Track (-985.165mil,1546.158mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (10.772mil < 12mil) Between Track (-883.315mil,1465.843mil)(-810mil,1539.158mil) on Top Layer And Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (10.772mil < 12mil) Between Track (-883.315mil,1465.843mil)(-810mil,1539.158mil) on Top Layer And Track (-985.165mil,1546.158mil)(-903mil,1463.992mil) on Top Layer 
+   Violation between Clearance Constraint: (6.577mil < 12mil) Between Track (-901.962mil,206.038mil)(-901.962mil,263.047mil) on Top Layer And Track (-927.539mil,220.969mil)(-927.539mil,263.047mil) on Top Layer 
+   Violation between Clearance Constraint: (11.185mil < 12mil) Between Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer And Track (-922.685mil,1412.213mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (11.185mil < 12mil) Between Track (-903mil,1412.213mil)(-903mil,1463.992mil) on Top Layer And Track (-936mil,1458mil)(-922.685mil,1444.685mil) on Top Layer 
+   Violation between Clearance Constraint: (11.685mil < 12mil) Between Track (-922.685mil,762.685mil)(-922.685mil,813.787mil) on Top Layer And Track (-944mil,812.157mil)(-942.37mil,813.787mil) on Top Layer 
+   Violation between Clearance Constraint: (10.466mil < 12mil) Between Track (-944mil,766mil)(-944mil,812.157mil) on Top Layer And Via (-919.531mil,758.945mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10mil < 12mil) Between Via (-1055.408mil,542.773mil) from Top Layer to Bottom Layer And Via (-1087.203mil,539.156mil) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (10.449mil < 12mil) Between Via (-919.531mil,758.945mil) from Top Layer to Bottom Layer And Via (-951.98mil,758.945mil) from Top Layer to Bottom Layer 
+Rule Violations :436
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5mil) (Max=100mil) (Preferred=8mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=200mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 436
+Waived Violations : 0
+Time Elapsed        : 00:00:02

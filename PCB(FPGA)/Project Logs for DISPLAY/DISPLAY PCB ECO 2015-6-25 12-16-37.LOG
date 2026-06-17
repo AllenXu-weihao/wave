@@ -1,0 +1,33 @@
+Change Component Footprint: Designator=C32 Old Footprint=C1206 New Footprint=1210
+Added Component: Designator=D9(5361AH)
+Added Component: Designator=D10(5361AH)
+Added Component: Designator=Y1(mc306)
+Added Pin To Net: NetName=E Pin=D9-1
+Added Pin To Net: NetName=D Pin=D9-2
+Added Pin To Net: NetName=H Pin=D9-3
+Added Pin To Net: NetName=C Pin=D9-4
+Added Pin To Net: NetName=G Pin=D9-5
+Added Pin To Net: NetName=L1 Pin=D9-6
+Added Pin To Net: NetName=B Pin=D9-7
+Added Pin To Net: NetName=L2 Pin=D9-8
+Added Pin To Net: NetName=L3 Pin=D9-9
+Added Pin To Net: NetName=F Pin=D9-10
+Added Pin To Net: NetName=A Pin=D9-11
+Added Pin To Net: NetName=L4 Pin=D9-12
+Added Pin To Net: NetName=E Pin=D10-1
+Added Pin To Net: NetName=D Pin=D10-2
+Added Pin To Net: NetName=H Pin=D10-3
+Added Pin To Net: NetName=C Pin=D10-4
+Added Pin To Net: NetName=G Pin=D10-5
+Added Pin To Net: NetName=L5 Pin=D10-6
+Added Pin To Net: NetName=B Pin=D10-7
+Added Pin To Net: NetName=L6 Pin=D10-8
+Added Pin To Net: NetName=L7 Pin=D10-9
+Added Pin To Net: NetName=F Pin=D10-10
+Added Pin To Net: NetName=A Pin=D10-11
+Added Pin To Net: NetName=L8 Pin=D10-12
+Added Pin To Net: NetName=NetC16_1 Pin=Y1-1
+Added Pin To Net: NetName=NetC15_2 Pin=Y1-4
+Added Member To Class: ClassName=DISPLAY Member=Component D9 4-LED
+Added Member To Class: ClassName=DISPLAY Member=Component D10 4-LED
+Added Member To Class: ClassName=DISPLAY Member=Component Y1 MC306

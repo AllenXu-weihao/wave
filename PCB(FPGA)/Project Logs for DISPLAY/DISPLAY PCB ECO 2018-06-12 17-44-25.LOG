@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=R29 Old Footprint=0603 New Footprint=0805
+Change Component Footprint: Designator=R31 Old Footprint=0603 New Footprint=0805
+Added Pin To Net: NetName=P Pin=R29-1
+Added Pin To Net: NetName=P Pin=R31-2

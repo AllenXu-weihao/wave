@@ -1,0 +1,16 @@
+Added Component: Designator=C32(0603)
+Added Component: Designator=C33(0603)
+Added Component: Designator=Y3(mc306)
+Added Pin To Net: NetName=GND Pin=C32-1
+Added Pin To Net: NetName=GND Pin=C33-1
+Added Pin To Net: NetName=NetC32_2 Pin=C32-2
+Added Pin To Net: NetName=NetC32_2 Pin=U4-4
+Added Pin To Net: NetName=NetC32_2 Pin=Y3-1
+Added Net: Name=NetC32_2
+Added Pin To Net: NetName=NetC33_2 Pin=C33-2
+Added Pin To Net: NetName=NetC33_2 Pin=U4-3
+Added Pin To Net: NetName=NetC33_2 Pin=Y3-4
+Added Net: Name=NetC33_2
+Added Member To Class: ClassName=DISPLAY Member=Component C32 6pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C33 6pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component Y3 MC306

@@ -1,0 +1,767 @@
+Added Component: Designator=ANT1(IPEX)
+Added Component: Designator=C1(C0603)
+Added Component: Designator=C2(C0603)
+Added Component: Designator=C3(C0603)
+Added Component: Designator=C4(C0603)
+Added Component: Designator=C5(C0603)
+Added Component: Designator=C6(C0603)
+Added Component: Designator=C7(C0603)
+Added Component: Designator=C8(C0603)
+Added Component: Designator=C9(C0603)
+Added Component: Designator=C10(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0603_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C11(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0603_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C12(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0603_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C13(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0603_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C14(C0603)
+Added Component: Designator=C15(C0603)
+Added Component: Designator=C16(C0603)
+Added Component: Designator=C17(C0603)
+Added Component: Designator=C18(C0603)
+Added Component: Designator=C19(C0603)
+Added Component: Designator=C20(C0603)
+Added Component: Designator=C21(C0603)
+Added Component: Designator=C22(C0603)
+Added Component: Designator=C23(C0603)
+Added Component: Designator=C24(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C25(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C26(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C27(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C28(C0603)
+Added Component: Designator=C29(C0603)
+Added Component: Designator=C30(C0603)
+Added Component: Designator=C31(C0603)
+Added Component: Designator=C32(C0603)
+Added Component: Designator=C33(C0603)
+Added Component: Designator=C34(C0603)
+Added Component: Designator=C35(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C36(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C37(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C38(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C39(C0805)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C40(C0805)
+Add component (AddParameter): Name = "Contributor"; Value = "LCEDA_Lib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "C_0805_US"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C41(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C42(C0603)
+Add component (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "T491C107K016AT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C122286"; VariantName = "[No Variations]"
+Added Component: Designator=C43(C0603)
+Added Component: Designator=C44(C0603)
+Added Component: Designator=C45(C0603)
+Added Component: Designator=C46(C1210)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "RB7.6-15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vol"; Value = "16V"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found C0805
+Add Component: Footprint Not Found C0805
+Added Component: Designator=D1(SOD123)
+Added Component: Designator=D2(0603LED G)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_73152.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C72043"; VariantName = "[No Variations]"
+Added Component: Designator=D3(SOD123)
+Added Component: Designator=F1(L0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "PIN-W2/E2.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=J1(HDR1X3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=L1(0402)
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Basic Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sunlord"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SDCL1608C47NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Inductance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "SDCL1608C47NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C29683"; VariantName = "[No Variations]"
+Added Component: Designator=L2(L0603)
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sunlord"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SDCL1608C82NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Inductance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "SDCL1608C82NJTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C23473"; VariantName = "[No Variations]"
+Added Component: Designator=L3(L0603)
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Basic Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Sunlord"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SDCL1608C68NJTF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "nameAlias"; Value = "Inductance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spiceSymbolName"; Value = "SDCL1608C68NJTF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C13415"; VariantName = "[No Variations]"
+Added Component: Designator=L4(L0603)
+Added Component: Designator=L5(CDRH74)
+Added Component: Designator=Q1(SOT23-3L)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.semiconductors.philips.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.semiconductors.philips.com/acrobat/datasheets/BCP68_4.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "8-Apr-1999"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "12-Dec-2006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "4-Pin SOT-223 Package 2.3 mm Pitch, 7 mm Lead Span"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SOT223"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Aug-2001"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "17-Sep-2003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R2(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R3(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(R0603)
+Added Component: Designator=R5(R0603)
+Added Component: Designator=R6(R0603)
+Added Component: Designator=R7(R0603)
+Added Component: Designator=R8(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R9(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R10(R0603)
+Added Component: Designator=R11(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R12(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R13(R0603)
+Added Component: Designator=R14(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R15(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R16(3224W)
+Add component (AddParameter): Name = "Symbol"; Value = "3224W-1-103"; VariantName = "[No Variations]"
+Added Component: Designator=R17(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2K"; VariantName = "[No Variations]"
+Added Component: Designator=R18(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R19(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R20(R0603)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=U1(VCO)
+Add component (AddParameter): Name = "Symbol"; Value = "YSGMTC5800"; VariantName = "[No Variations]"
+Added Component: Designator=U2(TQFP100)
+Added Component: Designator=U3(SOT23-5)
+Add component (AddParameter): Name = "Symbol"; Value = "RS8551XF"; VariantName = "[No Variations]"
+Added Component: Designator=U4(SOT23-5)
+Add component (AddParameter): Name = "Symbol"; Value = "RS8551XF"; VariantName = "[No Variations]"
+Added Component: Designator=U5(SSOP28)
+Add component (AddParameter): Name = "Symbol"; Value = "MS9708"; VariantName = "[No Variations]"
+Added Component: Designator=U6(SOT-89)
+Add component (AddParameter): Name = "Symbol"; Value = "UMW78L05"; VariantName = "[No Variations]"
+Added Component: Designator=U7(SOT-89)
+Add component (AddParameter): Name = "Symbol"; Value = "UMW78L05"; VariantName = "[No Variations]"
+Added Component: Designator=U8(SOT-89)
+Add component (AddParameter): Name = "Symbol"; Value = "UMW78L05"; VariantName = "[No Variations]"
+Added Component: Designator=U9(SOT23-6_N)
+Added Component: Designator=Y1(CY3X7)
+Added Pin To Net: NetName=GND Pin=ANT1-2
+Added Pin To Net: NetName=GND Pin=ANT1-3
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=VCC3V3 Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=VCC3V3 Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=VCC3V3 Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=VCC3V3 Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=VCC3V3 Pin=C6-2
+Added Pin To Net: NetName=RESET Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=NetC9_1 Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=GND Pin=C25-1
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=VCC3V3 Pin=C27-2
+Added Pin To Net: NetName=GND Pin=C35-2
+Added Pin To Net: NetName=GND Pin=C36-2
+Added Pin To Net: NetName=GND Pin=C37-2
+Added Pin To Net: NetName=VCC3V3 Pin=C38-1
+Added Pin To Net: NetName=GND Pin=C38-2
+Added Pin To Net: NetName=GND Pin=C39-1
+Added Pin To Net: NetName=GND Pin=C40-1
+Added Pin To Net: NetName=GND Pin=C41-2
+Added Pin To Net: NetName=GND Pin=C42-2
+Added Pin To Net: NetName=GND Pin=C44-2
+Added Pin To Net: NetName=GND Pin=C45-2
+Added Pin To Net: NetName=GND Pin=C46-2
+Add Pin To Net: Unknown Pin: Pin C47-2
+Add Pin To Net: Unknown Pin: Pin C48-2
+Added Pin To Net: NetName=VCC3V3 Pin=D1-1
+Added Pin To Net: NetName=VCC3V3 Pin=D2-1
+Added Pin To Net: NetName=GND Pin=D3-1
+Added Pin To Net: NetName=GND Pin=J1-1
+Added Pin To Net: NetName=JTCK_SWCLK Pin=J1-2
+Added Pin To Net: NetName=JTMS_SWDIO Pin=J1-3
+Add Pin To Net: Unknown Pin: Pin J2-1
+Added Pin To Net: NetName=VCC3V3 Pin=L4-1
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Added Pin To Net: NetName=NetC1_1 Pin=R2-2
+Added Pin To Net: NetName=NetC1_1 Pin=R3-1
+Added Pin To Net: NetName=NetR1_2 Pin=R3-2
+Added Pin To Net: NetName=RESET Pin=R4-1
+Added Pin To Net: NetName=VCC3V3 Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=BOOT0 Pin=R5-2
+Added Pin To Net: NetName=BOOT1 Pin=R6-1
+Added Pin To Net: NetName=GND Pin=R6-2
+Added Pin To Net: NetName=NetC9_1 Pin=R7-1
+Added Pin To Net: NetName=GND Pin=R10-2
+Added Pin To Net: NetName=GND Pin=R13-2
+Added Pin To Net: NetName=GND Pin=R19-1
+Added Pin To Net: NetName=GND Pin=R20-2
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=GND Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-6
+Add Pin To Net: Unknown Pin: Pin U1-8
+Added Pin To Net: NetName=GND Pin=U2-10
+Added Pin To Net: NetName=VCC3V3 Pin=U2-11
+Added Pin To Net: NetName=NetC9_1 Pin=U2-13
+Added Pin To Net: NetName=RESET Pin=U2-14
+Added Pin To Net: NetName=GND Pin=U2-19
+Added Pin To Net: NetName=GND Pin=U2-20
+Added Pin To Net: NetName=GND Pin=U2-27
+Added Pin To Net: NetName=VCC3V3 Pin=U2-28
+Added Pin To Net: NetName=BOOT1 Pin=U2-37
+Added Pin To Net: NetName=GND Pin=U2-49
+Added Pin To Net: NetName=VCC3V3 Pin=U2-50
+Added Pin To Net: NetName=JTMS_SWDIO Pin=U2-72
+Added Pin To Net: NetName=GND Pin=U2-74
+Added Pin To Net: NetName=VCC3V3 Pin=U2-75
+Added Pin To Net: NetName=JTCK_SWCLK Pin=U2-76
+Added Pin To Net: NetName=BOOT0 Pin=U2-94
+Added Pin To Net: NetName=GND Pin=U2-99
+Added Pin To Net: NetName=VCC3V3 Pin=U2-100
+Added Pin To Net: NetName=NetR1_2 Pin=U3-3
+Added Pin To Net: NetName=NetC1_1 Pin=U5-22
+Added Pin To Net: NetName=GND Pin=U6-2
+Added Pin To Net: NetName=GND Pin=U6-2
+Added Pin To Net: NetName=VCC3V3 Pin=U7-1
+Added Pin To Net: NetName=GND Pin=U7-2
+Added Pin To Net: NetName=GND Pin=U7-2
+Added Pin To Net: NetName=GND Pin=U8-2
+Added Pin To Net: NetName=GND Pin=U8-2
+Added Pin To Net: NetName=GND Pin=U9-1
+Added Pin To Net: NetName=NetC9_1 Pin=Y1-1
+Added Pin To Net: NetName=AGND Pin=C1-2
+Added Pin To Net: NetName=AGND Pin=C10-1
+Added Pin To Net: NetName=AGND Pin=C11-1
+Added Pin To Net: NetName=AGND Pin=C12-1
+Added Pin To Net: NetName=AGND Pin=C13-1
+Added Pin To Net: NetName=AGND Pin=C14-2
+Added Pin To Net: NetName=AGND Pin=C15-1
+Added Pin To Net: NetName=AGND Pin=C17-2
+Added Pin To Net: NetName=AGND Pin=C18-2
+Added Pin To Net: NetName=AGND Pin=C19-2
+Added Pin To Net: NetName=AGND Pin=C28-1
+Added Pin To Net: NetName=AGND Pin=C29-1
+Added Pin To Net: NetName=AGND Pin=C30-2
+Added Pin To Net: NetName=AGND Pin=C31-2
+Added Pin To Net: NetName=AGND Pin=C32-1
+Added Pin To Net: NetName=AGND Pin=C33-1
+Added Pin To Net: NetName=AGND Pin=C34-1
+Added Pin To Net: NetName=AGND Pin=R1-1
+Added Pin To Net: NetName=AGND Pin=R2-1
+Added Pin To Net: NetName=AGND Pin=R8-2
+Added Pin To Net: NetName=AGND Pin=R16-1
+Added Pin To Net: NetName=AGND Pin=U3-2
+Added Pin To Net: NetName=AGND Pin=U4-2
+Added Pin To Net: NetName=AGND Pin=U5-16
+Added Pin To Net: NetName=AGND Pin=U5-20
+Added Pin To Net: NetName=AGND Pin=U5-26
+Added Net: Name=AGND
+Added Pin To Net: NetName=AVCC3V3 Pin=C14-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C17-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C18-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C19-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C28-2
+Added Pin To Net: NetName=AVCC3V3 Pin=C29-2
+Added Pin To Net: NetName=AVCC3V3 Pin=C30-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C31-1
+Added Pin To Net: NetName=AVCC3V3 Pin=C40-2
+Added Pin To Net: NetName=AVCC3V3 Pin=C42-1
+Added Pin To Net: NetName=AVCC3V3 Pin=U3-5
+Added Pin To Net: NetName=AVCC3V3 Pin=U4-5
+Added Pin To Net: NetName=AVCC3V3 Pin=U5-24
+Added Pin To Net: NetName=AVCC3V3 Pin=U5-25
+Added Pin To Net: NetName=AVCC3V3 Pin=U5-27
+Added Pin To Net: NetName=AVCC3V3 Pin=U8-1
+Added Net: Name=AVCC3V3
+Added Pin To Net: NetName=CLOCK Pin=U2-86
+Added Pin To Net: NetName=CLOCK Pin=U5-28
+Added Net: Name=CLOCK
+Added Pin To Net: NetName=D0 Pin=U2-61
+Added Pin To Net: NetName=D0 Pin=U5-14
+Added Net: Name=D0
+Added Pin To Net: NetName=D1 Pin=U2-62
+Added Pin To Net: NetName=D1 Pin=U5-13
+Added Net: Name=D1
+Added Pin To Net: NetName=D2 Pin=U2-81
+Added Pin To Net: NetName=D2 Pin=U5-12
+Added Net: Name=D2
+Added Pin To Net: NetName=D3 Pin=U2-82
+Added Pin To Net: NetName=D3 Pin=U5-11
+Added Net: Name=D3
+Added Pin To Net: NetName=D4 Pin=U2-38
+Added Pin To Net: NetName=D4 Pin=U5-10
+Added Net: Name=D4
+Added Pin To Net: NetName=D5 Pin=U2-39
+Added Pin To Net: NetName=D5 Pin=U5-9
+Added Net: Name=D5
+Added Pin To Net: NetName=D6 Pin=U2-40
+Added Pin To Net: NetName=D6 Pin=U5-8
+Added Net: Name=D6
+Added Pin To Net: NetName=D7 Pin=U2-41
+Added Pin To Net: NetName=D7 Pin=U5-7
+Added Net: Name=D7
+Added Pin To Net: NetName=D8 Pin=U2-42
+Added Pin To Net: NetName=D8 Pin=U5-6
+Added Net: Name=D8
+Added Pin To Net: NetName=D9 Pin=U2-43
+Added Pin To Net: NetName=D9 Pin=U5-5
+Added Net: Name=D9
+Added Pin To Net: NetName=D10 Pin=U2-44
+Added Pin To Net: NetName=D10 Pin=U5-4
+Added Net: Name=D10
+Added Pin To Net: NetName=D11 Pin=U2-45
+Added Pin To Net: NetName=D11 Pin=U5-3
+Added Net: Name=D11
+Added Pin To Net: NetName=D12 Pin=U2-46
+Added Pin To Net: NetName=D12 Pin=U5-2
+Added Net: Name=D12
+Added Pin To Net: NetName=D13 Pin=U2-55
+Added Pin To Net: NetName=D13 Pin=U5-1
+Added Net: Name=D13
+Added Pin To Net: NetName=DA Pin=C23-2
+Added Pin To Net: NetName=DA Pin=R12-2
+Added Pin To Net: NetName=DA Pin=U1-5
+Added Net: Name=DA
+Added Pin To Net: NetName=FM_SCL Pin=U2-92
+Added Net: Name=FM_SCL
+Added Pin To Net: NetName=NET_STATUS Pin=Q1-1
+Added Pin To Net: NetName=NET_STATUS Pin=U2-54
+Added Net: Name=NET_STATUS
+Added Pin To Net: NetName=NetANT1_1 Pin=ANT1-1
+Added Pin To Net: NetName=NetANT1_1 Pin=C16-2
+Added Net: Name=NetANT1_1
+Added Pin To Net: NetName=NetC8_1 Pin=C8-1
+Added Pin To Net: NetName=NetC8_1 Pin=R7-2
+Added Pin To Net: NetName=NetC8_1 Pin=U2-12
+Added Pin To Net: NetName=NetC8_1 Pin=Y1-2
+Added Net: Name=NetC8_1
+Added Pin To Net: NetName=NetC10_2 Pin=C10-2
+Added Pin To Net: NetName=NetC10_2 Pin=L1-1
+Added Pin To Net: NetName=NetC10_2 Pin=R11-2
+Added Net: Name=NetC10_2
+Added Pin To Net: NetName=NetC11_2 Pin=C11-2
+Added Pin To Net: NetName=NetC11_2 Pin=L1-2
+Added Pin To Net: NetName=NetC11_2 Pin=L2-1
+Added Net: Name=NetC11_2
+Added Pin To Net: NetName=NetC12_2 Pin=C12-2
+Added Pin To Net: NetName=NetC12_2 Pin=L2-2
+Added Pin To Net: NetName=NetC12_2 Pin=L3-1
+Added Net: Name=NetC12_2
+Added Pin To Net: NetName=NetC13_2 Pin=C13-2
+Added Pin To Net: NetName=NetC13_2 Pin=L3-2
+Added Pin To Net: NetName=NetC13_2 Pin=U4-3
+Added Net: Name=NetC13_2
+Added Pin To Net: NetName=NetC15_2 Pin=C15-2
+Added Pin To Net: NetName=NetC15_2 Pin=R8-1
+Added Pin To Net: NetName=NetC15_2 Pin=R15-1
+Added Pin To Net: NetName=NetC15_2 Pin=U5-21
+Added Net: Name=NetC15_2
+Added Pin To Net: NetName=NetC16_1 Pin=C16-1
+Added Pin To Net: NetName=NetC16_1 Pin=U1-1
+Added Net: Name=NetC16_1
+Added Pin To Net: NetName=NetC20_1 Pin=C20-1
+Added Pin To Net: NetName=NetC20_1 Pin=C21-1
+Added Pin To Net: NetName=NetC20_1 Pin=L4-2
+Added Pin To Net: NetName=NetC20_1 Pin=U2-21
+Added Pin To Net: NetName=NetC20_1 Pin=U2-22
+Added Net: Name=NetC20_1
+Added Pin To Net: NetName=NetC22_1 Pin=C22-1
+Added Pin To Net: NetName=NetC22_1 Pin=D1-2
+Added Pin To Net: NetName=NetC22_1 Pin=U2-6
+Added Net: Name=NetC22_1
+Added Pin To Net: NetName=NetC32_2 Pin=C32-2
+Added Pin To Net: NetName=NetC32_2 Pin=U5-23
+Added Net: Name=NetC32_2
+Added Pin To Net: NetName=NetC33_2 Pin=C33-2
+Added Pin To Net: NetName=NetC33_2 Pin=U5-19
+Added Net: Name=NetC33_2
+Added Pin To Net: NetName=NetC34_2 Pin=C34-2
+Added Pin To Net: NetName=NetC34_2 Pin=U5-17
+Added Net: Name=NetC34_2
+Added Pin To Net: NetName=NetC43_1 Pin=C43-1
+Added Pin To Net: NetName=NetC43_1 Pin=L5-1
+Added Pin To Net: NetName=NetC43_1 Pin=U9-2
+Added Net: Name=NetC43_1
+Added Pin To Net: NetName=NetC43_2 Pin=C43-2
+Added Pin To Net: NetName=NetC43_2 Pin=U9-6
+Added Net: Name=NetC43_2
+Added Pin To Net: NetName=NetC47_1 Pin=D3-2
+Added Pin To Net: NetName=NetC47_1 Pin=F1-2
+Added Pin To Net: NetName=NetC47_1 Pin=U9-3
+Added Net: Name=NetC47_1
+Added Pin To Net: NetName=NetD2_2 Pin=D2-2
+Added Pin To Net: NetName=NetD2_2 Pin=R17-2
+Added Net: Name=NetD2_2
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=R17-1
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetR9_1 Pin=R9-1
+Added Pin To Net: NetName=NetR9_1 Pin=R16-2
+Added Net: Name=NetR9_1
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=U4-4
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR10_1 Pin=R10-1
+Added Pin To Net: NetName=NetR10_1 Pin=U2-56
+Added Net: Name=NetR10_1
+Added Pin To Net: NetName=NetR11_1 Pin=R11-1
+Added Pin To Net: NetName=NetR11_1 Pin=R14-1
+Added Pin To Net: NetName=NetR11_1 Pin=U3-1
+Added Net: Name=NetR11_1
+Added Pin To Net: NetName=NetR12_1 Pin=R12-1
+Added Pin To Net: NetName=NetR12_1 Pin=R16-3
+Added Pin To Net: NetName=NetR12_1 Pin=U4-1
+Added Net: Name=NetR12_1
+Added Pin To Net: NetName=NetR13_1 Pin=R13-1
+Added Pin To Net: NetName=NetR13_1 Pin=U2-57
+Added Net: Name=NetR13_1
+Added Pin To Net: NetName=NetR14_2 Pin=R14-2
+Added Pin To Net: NetName=NetR14_2 Pin=R15-2
+Added Pin To Net: NetName=NetR14_2 Pin=U3-4
+Added Net: Name=NetR14_2
+Added Pin To Net: NetName=NetR18_1 Pin=R18-1
+Added Pin To Net: NetName=NetR18_1 Pin=R19-2
+Added Pin To Net: NetName=NetR18_1 Pin=U9-4
+Added Net: Name=NetR18_1
+Added Pin To Net: NetName=NetR20_1 Pin=R20-1
+Added Pin To Net: NetName=NetR20_1 Pin=U5-18
+Added Net: Name=NetR20_1
+Added Pin To Net: NetName=UART2_RX Pin=U2-26
+Added Net: Name=UART2_RX
+Added Pin To Net: NetName=UART2_TX Pin=U2-25
+Added Net: Name=UART2_TX
+Added Pin To Net: NetName=VCC5V Pin=C25-2
+Added Pin To Net: NetName=VCC5V Pin=C36-1
+Added Pin To Net: NetName=VCC5V Pin=U6-1
+Added Net: Name=VCC5V
+Added Pin To Net: NetName=VCC9V Pin=C24-2
+Added Pin To Net: NetName=VCC9V Pin=C26-2
+Added Pin To Net: NetName=VCC9V Pin=C35-1
+Added Pin To Net: NetName=VCC9V Pin=C37-1
+Added Pin To Net: NetName=VCC9V Pin=C39-2
+Added Pin To Net: NetName=VCC9V Pin=C41-1
+Added Pin To Net: NetName=VCC9V Pin=C44-1
+Added Pin To Net: NetName=VCC9V Pin=C45-1
+Added Pin To Net: NetName=VCC9V Pin=C46-1
+Added Pin To Net: NetName=VCC9V Pin=L5-2
+Added Pin To Net: NetName=VCC9V Pin=R18-2
+Added Pin To Net: NetName=VCC9V Pin=U6-3
+Added Pin To Net: NetName=VCC9V Pin=U7-3
+Added Pin To Net: NetName=VCC9V Pin=U8-3
+Added Net: Name=VCC9V
+Added Member To Class: ClassName=DISPLAY Member=Component ANT1 Antenna
+Added Member To Class: ClassName=DISPLAY Member=Component C1 22pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C2 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C3 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C4 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C5 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C6 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C7 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C8 22pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C9 22pf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C10 100PF/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C11 1nf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C12 1nf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C13 1nf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C14 47pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C15 22pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C16 47pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C17 47pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C18 100nF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C19 100nF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C20 10uf/16v
+Added Member To Class: ClassName=DISPLAY Member=Component C21 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C22 0.1uf/50v
+Added Member To Class: ClassName=DISPLAY Member=Component C23 47pF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C24 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C25 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C26 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C27 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C28 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C29 1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C30 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C31 1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C32 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C33 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C34 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C35 10uF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C36 10uF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C37 10uF/35v
+Added Member To Class: ClassName=DISPLAY Member=Component C38 10uF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C39 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C40 0.1uF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C41 10uF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C42 10uF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C43 100NF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C44 100NF/50V
+Added Member To Class: ClassName=DISPLAY Member=Component C45 10UF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component C46 100UF/25V
+Add Class Member: Failed to add class member : Component C47 22UF/35V
+Add Class Member: Failed to add class member : Component C48 22UF/35V
+Added Member To Class: ClassName=DISPLAY Member=Component D1 1N45819
+Added Member To Class: ClassName=DISPLAY Member=Component D2 绿灯
+Added Member To Class: ClassName=DISPLAY Member=Component D3 1N5819W
+Added Member To Class: ClassName=DISPLAY Member=Component F1 SMD0805-020-30
+Added Member To Class: ClassName=DISPLAY Member=Component J1 LOAD
+Add Class Member: Failed to add class member : Component J2 CON2
+Added Member To Class: ClassName=DISPLAY Member=Component L1 47nH
+Added Member To Class: ClassName=DISPLAY Member=Component L2 82nH
+Added Member To Class: ClassName=DISPLAY Member=Component L3 68nH
+Added Member To Class: ClassName=DISPLAY Member=Component L4 100nh
+Added Member To Class: ClassName=DISPLAY Member=Component L5 47UH
+Added Member To Class: ClassName=DISPLAY Member=Component Q1 MMBT3904
+Added Member To Class: ClassName=DISPLAY Member=Component R1 499R
+Added Member To Class: ClassName=DISPLAY Member=Component R2 50R
+Added Member To Class: ClassName=DISPLAY Member=Component R3 499R
+Added Member To Class: ClassName=DISPLAY Member=Component R4 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R5 51K
+Added Member To Class: ClassName=DISPLAY Member=Component R6 51K
+Added Member To Class: ClassName=DISPLAY Member=Component R7 2M
+Added Member To Class: ClassName=DISPLAY Member=Component R8 50R
+Added Member To Class: ClassName=DISPLAY Member=Component R9 10k
+Added Member To Class: ClassName=DISPLAY Member=Component R10 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R11 121R
+Added Member To Class: ClassName=DISPLAY Member=Component R12 51R
+Added Member To Class: ClassName=DISPLAY Member=Component R13 10K
+Added Member To Class: ClassName=DISPLAY Member=Component R14 499R
+Added Member To Class: ClassName=DISPLAY Member=Component R15 499R
+Added Member To Class: ClassName=DISPLAY Member=Component R16 3224W-1-103
+Added Member To Class: ClassName=DISPLAY Member=Component R17 2.2K
+Added Member To Class: ClassName=DISPLAY Member=Component R18 140K 1%
+Added Member To Class: ClassName=DISPLAY Member=Component R19 10K 1%
+Added Member To Class: ClassName=DISPLAY Member=Component R20 2K
+Added Member To Class: ClassName=DISPLAY Member=Component U1 YSGMTC5800
+Added Member To Class: ClassName=DISPLAY Member=Component U2 GD32F303VCT6
+Added Member To Class: ClassName=DISPLAY Member=Component U3 MS8091/RS8551XF/D8051
+Added Member To Class: ClassName=DISPLAY Member=Component U4 MS8091/RS8551XF/D8051
+Added Member To Class: ClassName=DISPLAY Member=Component U5 MS9714
+Added Member To Class: ClassName=DISPLAY Member=Component U6 UMW78L05
+Added Member To Class: ClassName=DISPLAY Member=Component U7 UMW78L33
+Added Member To Class: ClassName=DISPLAY Member=Component U8 UMW78L33
+Added Member To Class: ClassName=DISPLAY Member=Component U9 TPS54302DDCR
+Added Member To Class: ClassName=DISPLAY Member=Component Y1 8MHz
+Added Room: Name=DISPLAY

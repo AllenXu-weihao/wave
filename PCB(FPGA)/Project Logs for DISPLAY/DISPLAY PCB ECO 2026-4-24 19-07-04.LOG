@@ -1,0 +1,10 @@
+Added Component: Designator=U1(OSC-SMD_8P-L9.0-W7.0-BL)
+Add component (AddParameter): Name = "Symbol"; Value = "YSGMTC5800"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC16_1 Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=GND Pin=U1-4
+Added Pin To Net: NetName=DA Pin=U1-5
+Added Pin To Net: NetName=GND Pin=U1-6
+Added Pin To Net: NetName=VCC5V Pin=U1-7
+Added Pin To Net: NetName=GND Pin=U1-8

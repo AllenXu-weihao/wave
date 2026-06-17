@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=B Pin=R21-1
+Removed Pin From Net: NetName=A Pin=R21-2
+Removed Member From Class: ClassName=DISPLAY Member=R21
+Removed Member From Class: ClassName=DISPLAY Member=R21

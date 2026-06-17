@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LoRa 啁啾扩频 — 交互式图解</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI','Microsoft YaHei',sans-serif;background:#080c12;color:#cdd6e0;overflow-x:hidden}
+.header{text-align:center;padding:30px 20px 10px}
+.header h1{color:#39bae6;font-size:1.8em;margin-bottom:6px}
+.header p{color:#8a919f;font-size:0.9em}
+.container{max-width:960px;margin:0 auto;padding:0 20px 40px}
+canvas{display:block;margin:20px auto;border-radius:10px;background:#0d1117;border:1px solid #1a2332}
+.controls{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;margin:20px 0}
+.control-group{background:#111720;border-radius:8px;padding:14px 18px;border:1px solid #1a2332;text-align:center}
+.control-group label{display:block;color:#8a919f;font-size:0.8em;margin-bottom:6px}
+.control-group .val{color:#ffb454;font-size:1.2em;font-weight:700;font-family:Consolas,monospace}
+input[type=range]{width:180px;accent-color:#39bae6}
+button{background:#1a2a3a;color:#39bae6;border:1px solid #39bae6;padding:10px 22px;border-radius:8px;cursor:pointer;font-size:0.95em;font-weight:600;transition:all 0.2s}
+button:hover{background:#39bae6;color:#0a0e14}
+button.active{background:#39bae6;color:#0a0e14}
+.info-panel{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:16px 0}
+.info-card{background:#111720;border-radius:8px;padding:14px;border:1px solid #1a2332;text-align:center}
+.info-card .title{color:#8a919f;font-size:0.78em;margin-bottom:4px}
+.info-card .num{font-size:1.4em;font-weight:700;font-family:Consolas,monospace}
+.info-card .num.f{color:#39bae6}
+.info-card .num.t{color:#ffb454}
+.info-card .num.r{color:#7fd962}
+.formula{background:#0d1117;border-left:3px solid #39bae6;padding:12px 16px;border-radius:6px;margin:16px 0;font-family:Consolas,monospace;font-size:0.9em}
+.formula .k{color:#ffb454}
+.formula .v{color:#7fd962}
+.steps{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap;justify-content:center}
+.step{background:#111720;border-radius:8px;padding:12px 16px;border:1px solid #1a2332;text-align:center;flex:1;min-width:120px}
+.step .n{color:#39bae6;font-weight:700;font-size:1.1em}
+.step .d{color:#8a919f;font-size:0.8em;margin-top:4px}
+.foot{text-align:center;color:#444;margin:30px 0;font-size:0.8em}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>📡 LoRa 啁啾扩频 (CSS) 调制原理</h1>
+<p>拖动滑块观察不同扩频因子下的啁啾信号 | 与你桌面波形文件夹的示波器截图对照</p>
+</div>
+<div class="container">
+
+<div class="steps">
+<div class="step"><div class="n">① 比特 → 符号</div><div class="d">每 SF 个比特映射为一个 LoRa 符号</div></div>
+<div class="step"><div class="n">② 频率啁啾</div><div class="d">符号频率从 f₀ 线性扫到 f₀+BW</div></div>
+<div class="step"><div class="n">③ 循环移位</div><div class="d">不同符号对应不同起始频率</div></div>
+<div class="step"><div class="n">④ 解扩增益</div><div class="d">接收端匹配滤波获得 G=2^SF 增益</div></div>
+</div>
+
+<div class="controls">
+<div class="control-group">
+<label>扩频因子 SF</label>
+<div style="display:flex;gap:6px">
+<button onclick="setSF(6)" id="sf6">SF6</button>
+<button onclick="setSF(7)" id="sf7" class="active">SF7</button>
+<button onclick="setSF(8)" id="sf8">SF8</button>
+<button onclick="setSF(9)" id="sf9">SF9</button>
+<button onclick="setSF(10)" id="sf10">SF10</button>
+</div>
+</div>
+<div class="control-group">
+<label>带宽 BW (kHz)</label>
+<div style="display:flex;gap:6px">
+<button onclick="setBW(500)" id="bw500">500</button>
+<button onclick="setBW(812)" id="bw812" class="active">812</button>
+</div>
+</div>
+<div class="control-group">
+<label>符号值 (0~2^SF-1)</label>
+<input type="range" id="symbolVal" min="0" max="127" value="42" oninput="updateSymbol()">
+<div class="val" id="symLabel">42 / 127</div>
+</div>
+</div>
+
+<div class="info-panel">
+<div class="info-card">
+<div class="title">啁啾频率范围</div>
+<div class="num f" id="freqRange">0 → 812 kHz</div>
+</div>
+<div class="info-card">
+<div class="title">符号时长 T_sym</div>
+<div class="num t" id="symTime">157.6 us</div>
+</div>
+<div class="info-card">
+<div class="title">比特率 (理想)</div>
+<div class="num r" id="bitRate">44.4 kbps</div>
+</div>
+</div>
+
+<canvas id="mainCanvas" width="920" height="500"></canvas>
+
+<div class="formula">
+<span class="k">核心公式：</span>
+T<sub>sym</sub> = 2<sup class="k">SF</sup> / <span class="v">BW</span> &nbsp;|&nbsp;
+Chip 数 = <span class="v">2<sup>SF</sup></span> &nbsp;|&nbsp;
+Chip 时长 = 1 / <span class="v">BW</span> &nbsp;|&nbsp;
+处理增益 G = 10·log₁₀(<span class="v">2<sup>SF</sup></span>) dB
+</div>
+
+<div style="background:#111720;border-radius:8px;padding:16px;margin:16px 0;border:1px solid #1a2332">
+<h3 style="color:#ffb454;margin-bottom:8px">🔍 与你的示波器波形对照</h3>
+<p style="font-size:0.9em;margin-bottom:6px">你桌面波形文件夹中的图片，正是 LoRa 符号的 <span style="color:#ffb454">chip 级展开波形</span>：</p>
+<ul style="margin-left:16px;font-size:0.85em;line-height:1.8">
+<li><strong>波形1&2（31个脉冲）</strong>：连续多个 SF7/SF8 符号的 chip 序列，每个 chip 宽度 = 1/BW ≈ 1.23us (BW812k)，示波器将其展开显示</li>
+<li><strong>波形3&4（8个脉冲）</strong>：单个符号的 chip 展开（可能是预设1的6-chip结构），宽窄脉冲对应不同 chip 段</li>
+<li><strong>波形5（7个脉冲）</strong>：独立的 LoRa 符号 chip 帧</li>
+</ul>
+<p style="font-size:0.85em;color:#8a919f;margin-top:8px">Jamme timing.xlsx 中的 "Time,us" 列 = 符号总时长 T_sym，后续列 = chip 段的上升/下降沿时序</p>
+</div>
+
+</div>
+<div class="foot">拖动滑块交互 · 蓝色=啁啾频率曲线 · 橙色=符号起始相位 · 对比你的桌面波形图片</div>
+
+<script>
+let SF = 7, BW = 812000, symVal = 42;
+const W = 920, H = 500, pad = {t:30, r:40, b:50, l:80};
+const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+function updateParams() {
+  const N = 1 << SF;
+  const Tsym = N / BW;
+  const Rb = SF / Tsym;
+  const symMax = N - 1;
+  
+  document.getElementById('freqRange').textContent = `0 → ${BW/1000} kHz`;
+  document.getElementById('symTime').textContent = (Tsym*1e6).toFixed(1) + ' us';
+  document.getElementById('bitRate').textContent = (Rb/1000).toFixed(1) + ' kbps';
+  
+  const slider = document.getElementById('symbolVal');
+  slider.max = symMax;
+  slider.value = Math.min(symVal, symMax);
+  document.getElementById('symLabel').textContent = slider.value + ' / ' + symMax;
+  
+  // Update button states
+  for(let s=6;s<=10;s++) {
+    const btn = document.getElementById('sf'+s);
+    btn.className = s===SF ? 'active' : '';
+  }
+  document.getElementById('bw500').className = BW===500000 ? 'active' : '';
+  document.getElementById('bw812').className = BW===812000 ? 'active' : '';
+}
+
+function updateSymbol() {
+  symVal = parseInt(document.getElementById('symbolVal').value);
+  document.getElementById('symLabel').textContent = symVal + ' / ' + ((1<<SF)-1);
+  draw();
+}
+
+function setSF(s) { SF = s; updateParams(); draw(); }
+function setBW(b) { BW = b*1000; updateParams(); draw(); }
+
+function draw() {
+  const canvas = document.getElementById('mainCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, W, H);
+  
+  const N = 1 << SF;
+  const Tsym = N / BW;
+  const symMax = N - 1;
+  const sv = Math.min(symVal, symMax);
+  
+  // Grid
+  ctx.strokeStyle = '#1a2332';
+  ctx.lineWidth = 1;
+  // Vertical grid: 10 divisions
+  for(let i=0;i<=10;i++) {
+    const x = pad.l + pw*i/10;
+    ctx.beginPath(); ctx.moveTo(x, pad.t); ctx.lineTo(x, H-pad.b); ctx.stroke();
+    if(i<10) {
+      ctx.fillStyle = '#333';
+      ctx.font = '11px Consolas';
+      ctx.textAlign = 'center';
+      ctx.fillText((Tsym*1e6*i/10).toFixed(0)+'us', x, H-10);
+    }
+  }
+  // Horizontal grid
+  for(let i=0;i<=6;i++) {
+    const y = pad.t + ph*i/6;
+    ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W-pad.r, y); ctx.stroke();
+    ctx.fillStyle = '#333';
+    ctx.font = '11px Consolas';
+    ctx.textAlign = 'right';
+    const f = Math.round(BW/1000*(6-i)/6);
+    ctx.fillText(f+'k', pad.l-8, y+4);
+  }
+  
+  // Y-axis label
+  ctx.save();
+  ctx.translate(12, pad.t+ph/2);
+  ctx.rotate(-Math.PI/2);
+  ctx.fillStyle = '#555';
+  ctx.font = '12px Microsoft YaHei';
+  ctx.textAlign = 'center';
+  ctx.fillText('频率 (kHz)', 0, 0);
+  ctx.restore();
+  
+  // X-axis label
+  ctx.fillStyle = '#555';
+  ctx.font = '12px Microsoft YaHei';
+  ctx.textAlign = 'center';
+  ctx.fillText('时间 →', W/2, H-2);
+
+  // Draw chirp waveform
+  // The chirp is N chips, each chip duration = 1/BW
+  // For symbol value 'sv', the start frequency is sv * BW/N
+  const fStart = sv * BW / N;
+  const fEnd = BW;
+  
+  // Draw the main chirp: frequency increases linearly from fStart
+  // If sv>0, first sweep fStart->BW, then wrap 0->fStart
+  ctx.lineWidth = 2.5;
+  
+  // Draw chirp segments
+  function freqToY(f) { return pad.t + ph * (1 - f/BW); }
+  function timeToX(t) { return pad.l + pw * (t / Tsym); }
+  
+  const segments = [];
+  if (sv === 0) {
+    segments.push({tStart:0, tEnd:Tsym, fStart:0, fEnd:BW, color:'#39bae6'});
+  } else {
+    // First segment: fStart -> BW
+    const t1 = Tsym * (1 - sv/N);
+    segments.push({tStart:0, tEnd:t1, fStart:fStart, fEnd:BW, color:'#39bae6'});
+    // Second segment: 0 -> fStart
+    segments.push({tStart:t1, tEnd:Tsym, fStart:0, fEnd:fStart, color:'#295d8a'});
+  }
+  
+  for(const seg of segments) {
+    ctx.strokeStyle = seg.color;
+    ctx.beginPath();
+    const steps = 500;
+    for(let i=0;i<=steps;i++) {
+      const t = seg.tStart + (seg.tEnd - seg.tStart) * i / steps;
+      const f = seg.fStart + (seg.fEnd - seg.fStart) * i / steps;
+      const x = timeToX(t);
+      const y = freqToY(f);
+      if(i===0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  }
+  
+  // Mark chips as dots along the chirp
+  const chipDuration = 1 / BW;
+  ctx.fillStyle = 'rgba(255,180,84,0.5)';
+  for(let c=0; c<N; c++) {
+    const t = c * chipDuration;
+    const f = (sv * BW / N + c * BW / N) % BW;
+    const x = timeToX(t);
+    const y = freqToY(f);
+    if(c % Math.max(1, Math.floor(N/20)) === 0) {
+      ctx.beginPath();
+      ctx.arc(x, y, 2.5, 0, Math.PI*2);
+      ctx.fill();
+    }
+  }
+  
+  // Highlight - mark the symbol's start frequency with a horizontal dashed line
+  ctx.setLineDash([4, 6]);
+  ctx.strokeStyle = '#ffb454';
+  ctx.lineWidth = 1;
+  const yStart = freqToY(fStart);
+  ctx.beginPath();
+  ctx.moveTo(pad.l, yStart);
+  ctx.lineTo(W-pad.r, yStart);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  
+  // Annotate start frequency
+  ctx.fillStyle = '#ffb454';
+  ctx.font = 'bold 12px Consolas';
+  ctx.textAlign = 'left';
+  ctx.fillText('起始频率=' + Math.round(fStart/1000) + 'kHz', pad.l+5, yStart-5);
+  
+  // Legend
+  const lx = W - pad.r - 180, ly = pad.t + 20;
+  ctx.fillStyle = '#111720cc';
+  ctx.fillRect(lx-10, ly-5, 180, 75);
+  ctx.strokeStyle = '#1a2332';
+  ctx.strokeRect(lx-10, ly-5, 180, 75);
+  
+  ctx.fillStyle = '#39bae6';
+  ctx.fillRect(lx, ly, 20, 3);
+  ctx.fillStyle = '#cdd6e0';
+  ctx.font = '11px Microsoft YaHei';
+  ctx.textAlign = 'left';
+  ctx.fillText('啁啾频率扫描', lx+26, ly+7);
+  
+  ctx.fillStyle = '#ffb454';
+  ctx.setLineDash([3,3]);
+  ctx.beginPath(); ctx.moveTo(lx, ly+20); ctx.lineTo(lx+20, ly+20); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#cdd6e0';
+  ctx.fillText('起始频率线', lx+26, ly+25);
+  
+  ctx.fillStyle = 'rgba(255,180,84,0.5)';
+  ctx.beginPath(); ctx.arc(lx+10, ly+42, 3, 0, Math.PI*2); ctx.fill();
+  ctx.fillText('Chip 采样点', lx+26, ly+47);
+
+  // Title
+  ctx.fillStyle = '#cdd6e0';
+  ctx.font = 'bold 13px Microsoft YaHei';
+  ctx.textAlign = 'center';
+  ctx.fillText(`LoRa 符号 · SF${SF} · BW${BW/1000}kHz · 符号值=${sv} · ${N} chips`, W/2, pad.t-6);
+}
+
+updateParams();
+draw();
+</script>
+</body>
+</html>

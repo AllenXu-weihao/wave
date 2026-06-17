@@ -1,0 +1,4 @@
+Added Component: Designator=Y2(CRYSTAL)
+Added Pin To Net: NetName=NetC19_1 Pin=Y2-1
+Added Pin To Net: NetName=NetC16_1 Pin=Y2-2
+Added Member To Class: ClassName=DISPLAY Member=Component Y2 8MHz

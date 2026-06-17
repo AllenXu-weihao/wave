@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: JCB2.PcbDoc   2026/5/12  20:15:07
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : JCB2-RoundHoles.TXT
+ASCII SlotHoles File : JCB2-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.305mm)                                           Round             61        PTH        8.00inch (203.13mm)
+T2      14mil (0.356mm)                                           Round             254       PTH        28.37inch (720.54mm)
+T3      16mil (0.406mm)                                           Round             4         PTH        1.28inch (32.53mm)
+T4      20mil (0.5mm)                                             Slot              4         PTH        10.91inch (277.12mm)
+T5      35mil (0.9mm)                                             Round             7         PTH        0.62inch (15.65mm)
+T6      59mil (1.5mm)                                             Round             2         PTH        0.20inch (5.00mm)
+T7      110mil (2.8mm)                                            Round             4         PTH        6.85inch (174.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              336
+
+Total Processing Time (hh:mm:ss) : 00:00:01

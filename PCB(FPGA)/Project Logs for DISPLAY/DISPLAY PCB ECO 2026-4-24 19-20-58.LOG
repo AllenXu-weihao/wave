@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=L5 Old Footprint=L7X7 New Footprint=CDRH74
+Added Pin To Net: NetName=NetF1_1 Pin=F1-1
+Added Pin To Net: NetName=NetF1_1 Pin=J2-2
+Added Net: Name=NetF1_1
+Added Member To Class: ClassName=DISPLAY Member=Component U1 YSGMTC5800

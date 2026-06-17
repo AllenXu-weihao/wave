@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>宽窄三角波 DAC 波形 (2048点)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0e17; color: #e0e0e0; font-family: 'Consolas', 'Courier New', monospace; }
+  #top-bar { background: #111827; border-bottom: 1px solid #1e293b; padding: 10px 20px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  #top-bar h1 { font-size: 16px; color: #38bdf8; }
+  .tag { background: #1e293b; border: 1px solid #334155; border-radius: 4px; padding: 3px 10px; font-size: 12px; color: #94a3b8; }
+  .tag.green { border-color: #22c55e; color: #22c55e; }
+  .tag.yellow { border-color: #eab308; color: #eab308; }
+  .tag.purple { border-color: #a78bfa; color: #a78bfa; }
+  #main { display: flex; height: calc(100vh - 52px); }
+  #canvas-wrap { flex: 1; position: relative; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #sidebar { width: 320px; background: #111827; border-left: 1px solid #1e293b; padding: 16px; overflow-y: auto; }
+  #sidebar h2 { font-size: 13px; color: #38bdf8; margin-bottom: 12px; border-bottom: 1px solid #1e293b; padding-bottom: 6px; }
+  .info-row { display: flex; justify-content: space-between; padding: 5px 0; font-size: 12px; border-bottom: 1px solid #0f172a; }
+  .info-row .lbl { color: #64748b; }
+  .info-row .val { color: #e2e8f0; font-weight: bold; }
+  .section { margin-bottom: 20px; }
+  #cursor-info { background: #0f172a; border: 1px solid #1e293b; border-radius: 6px; padding: 10px; margin-bottom: 16px; }
+  #cursor-info .ci-row { font-size: 12px; padding: 3px 0; }
+  #cursor-info .ci-label { color: #64748b; display: inline-block; width: 80px; }
+  #cursor-info .ci-val { color: #f1f5f9; }
+  .btn { background: #1e293b; border: 1px solid #334155; color: #e2e8f0; padding: 7px 14px; border-radius: 4px; cursor: pointer; font-size: 12px; font-family: inherit; width: 100%; margin-bottom: 8px; transition: all 0.15s; }
+  .btn:hover { background: #334155; border-color: #38bdf8; color: #38bdf8; }
+  .btn.green { border-color: #22c55e; color: #22c55e; }
+  .btn.green:hover { background: rgba(34,197,94,0.1); }
+  .btn.yellow { border-color: #eab308; color: #eab308; }
+  .btn.yellow:hover { background: rgba(234,179,8,0.1); }
+  .btn.red { border-color: #ef4444; color: #ef4444; }
+  .btn.red:hover { background: rgba(239,68,68,0.1); }
+  .param-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+  .param-box { background: #0f172a; border: 1px solid #1e293b; border-radius: 4px; padding: 8px; text-align: center; }
+  .param-box .pl { font-size: 10px; color: #64748b; }
+  .param-box .pv { font-size: 14px; color: #38bdf8; font-weight: bold; }
+  .note { font-size: 11px; color: #475569; line-height: 1.5; margin-top: 10px; }
+  .part-legend { display: flex; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+  .part-legend span { font-size: 11px; padding: 2px 8px; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<div id="top-bar">
+  <h1>🌊 宽窄三角波 DAC 波形 (2048点)</h1>
+  <span class="tag green">✓ 单周期</span>
+  <span class="tag">2048 采样点</span>
+  <span class="tag yellow">14位 DAC (0x0000~0x3FFF)</span>
+  <span class="tag purple">宽:窄 = 2:1</span>
+</div>
+
+<div id="main">
+  <div id="canvas-wrap">
+    <canvas id="cv"></canvas>
+  </div>
+
+  <div id="sidebar">
+    <div class="section">
+      <h2>📌 光标读数</h2>
+      <div id="cursor-info">
+        <div class="ci-row"><span class="ci-label">X (点)</span><span class="ci-val" id="ci-x">—</span></div>
+        <div class="ci-row"><span class="ci-label">Y (DAC)</span><span class="ci-val" id="ci-y">—</span></div>
+        <div class="ci-row"><span class="ci-label">Y (HEX)</span><span class="ci-val" id="ci-hex">—</span></div>
+        <div class="ci-row"><span class="ci-label">Y (%)</span><span class="ci-val" id="ci-pct">—</span></div>
+        <div class="ci-row"><span class="ci-label">段落</span><span class="ci-val" id="ci-seg">—</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📊 波形参数</h2>
+      <div class="param-grid">
+        <div class="param-box"><div class="pl">总点数</div><div class="pv">2048</div></div>
+        <div class="param-box"><div class="pl">DAC 位宽</div><div class="pv">14 bit</div></div>
+        <div class="param-box"><div class="pl">满量程</div><div class="pv">0x3FFF</div></div>
+        <div class="param-box" style="border-color:#22c55e"><div class="pl">Part1 宽上升</div><div class="pv">1024pt</div></div>
+        <div class="param-box" style="border-color:#ef4444"><div class="pl">Part2 窄下降</div><div class="pv">512pt</div></div>
+        <div class="param-box" style="border-color:#eab308"><div class="pl">Part3 窄上升</div><div class="pv">512pt</div></div>
+      </div>
+      <div class="part-legend">
+        <span style="background:rgba(34,197,94,0.15);color:#22c55e">■ Part1 宽三角上升</span>
+        <span style="background:rgba(239,68,68,0.15);color:#ef4444">■ Part2 窄三角下降</span>
+        <span style="background:rgba(234,179,8,0.15);color:#eab308">■ Part3 窄三角上升</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📐 关键点校验</h2>
+      <div id="key-points">
+        <div class="info-row"><span class="lbl">点 0 (Part1起)</span><span class="val" id="kp0">0 / 0x0000</span></div>
+        <div class="info-row"><span class="lbl">点 1023 (Part1终)</span><span class="val" id="kp1">16383 / 0x3FFF</span></div>
+        <div class="info-row"><span class="lbl">点 1024 (Part2起)</span><span class="val" id="kp2">16383 / 0x3FFF</span></div>
+        <div class="info-row"><span class="lbl">点 1535 (Part2终)</span><span class="val" id="kp3">0 / 0x0000</span></div>
+        <div class="info-row"><span class="lbl">点 1536 (Part3起)</span><span class="val" id="kp4">0 / 0x0000</span></div>
+        <div class="info-row"><span class="lbl">点 2047 (Part3终)</span><span class="val" id="kp5">16383 / 0x3FFF</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>💾 数据导出</h2>
+      <button class="btn green" onclick="downloadCOE()">下载 .coe 文件 (Xilinx)</button>
+      <button class="btn green" onclick="downloadMIF()">下载 .mif 文件 (Quartus)</button>
+      <button class="btn yellow" onclick="downloadTXT()">下载 .txt 文件 (纯HEX)</button>
+      <button class="btn" onclick="downloadCSV()">下载 .csv 文件 (Excel)</button>
+      <button class="btn red" onclick="copyToClipboard()">复制到剪贴板 (HEX)</button>
+      <div class="note">
+        Part1: 宽三角上升半波，1024点，0→16383<br>
+        Part2: 窄三角下降半波，512点，16383→0<br>
+        Part3: 窄三角上升半波，512点，0→16383<br>
+        宽三角底边=2048，窄三角底边=1024，比值2:1
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ========== 波形参数 ==========
+const DAC_MAX = 16383;
+const TOTAL_PTS = 2048;
+
+// 段落划分：
+// Part1: 宽三角上升半波 (0→16383)，1024点，底边=2048
+// Part2: 窄三角下降半波 (16383→0)，512点，底边=1024
+// Part3: 窄三角上升半波 (0→16383)，512点，底边=1024
+const P1_END = 1023;   // Part1 结束索引
+const P2_END = 1535;   // Part2 结束索引
+// Part3: 1536~2047
+
+// ========== 生成波形 ==========
+function generateWave() {
+  const d = new Array(TOTAL_PTS);
+
+  // Part1: 宽三角上升半波，0~1023，共1024点
+  // 从0线性上升到16383，步长 = 16383/1023
+  for (let i = 0; i <= P1_END; i++) {
+    d[i] = Math.round(DAC_MAX * i / P1_END);
+  }
+
+  // Part2: 窄三角下降半波，1024~1535，共512点
+  // 从16383线性下降到0
+  const p2Start = P1_END + 1; // 1024
+  const p2Len = P2_END - p2Start + 1; // 512
+  for (let i = 0; i < p2Len; i++) {
+    d[p2Start + i] = Math.round(DAC_MAX * (p2Len - 1 - i) / (p2Len - 1));
+  }
+
+  // Part3: 窄三角上升半波，1536~2047，共512点
+  // 从0线性上升到16383
+  const p3Start = P2_END + 1; // 1536
+  const p3Len = TOTAL_PTS - p3Start; // 512
+  for (let i = 0; i < p3Len; i++) {
+    d[p3Start + i] = Math.round(DAC_MAX * i / (p3Len - 1));
+  }
+
+  return d;
+}
+
+const waveData = generateWave();
+
+// ========== 验证关键点 ==========
+function verifyKeyPoints() {
+  const checks = [
+    { idx: 0,      desc: 'Part1起点',  expect: 0,      hex: '0x0000' },
+    { idx: P1_END,  desc: 'Part1终点',  expect: DAC_MAX, hex: '0x3FFF' },
+    { idx: P1_END+1, desc: 'Part2起点', expect: DAC_MAX, hex: '0x3FFF' },
+    { idx: P2_END,  desc: 'Part2终点',  expect: 0,      hex: '0x0000' },
+    { idx: P2_END+1, desc: 'Part3起点',  expect: 0,      hex: '0x0000' },
+    { idx: TOTAL_PTS-1, desc: 'Part3终点', expect: DAC_MAX, hex: '0x3FFF' },
+  ];
+  let ok = true;
+  checks.forEach(c => {
+    const actual = waveData[c.idx];
+    if (actual !== c.expect) {
+      console.error(`✗ 点${c.idx}(${c.desc}): 期望${c.expect}, 实际${actual}`);
+      ok = false;
+    }
+  });
+  if (ok) console.log('✓ 所有关键点验证通过');
+  return checks;
+}
+
+const keyPoints = verifyKeyPoints();
+
+// 页面加载后更新关键点显示
+window.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('kp0').textContent = `${waveData[0]}, 0x${toHex4(waveData[0])}`;
+  document.getElementById('kp1').textContent = `${waveData[P1_END]}, 0x${toHex4(waveData[P1_END])}`;
+  document.getElementById('kp2').textContent = `${waveData[P1_END+1]}, 0x${toHex4(waveData[P1_END+1])}`;
+  document.getElementById('kp3').textContent = `${waveData[P2_END]}, 0x${toHex4(waveData[P2_END])}`;
+  document.getElementById('kp4').textContent = `${waveData[P2_END+1]}, 0x${toHex4(waveData[P2_END+1])}`;
+  document.getElementById('kp5').textContent = `${waveData[TOTAL_PTS-1]}, 0x${toHex4(waveData[TOTAL_PTS-1])}`;
+});
+
+// ========== 绘图 ==========
+const canvas = document.getElementById('cv');
+const ctx = canvas.getContext('2d');
+let hoverX = -1;
+
+function resize() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  canvas.width = rect.width * devicePixelRatio;
+  canvas.height = rect.height * devicePixelRatio;
+  canvas.style.width = rect.width + 'px';
+  canvas.style.height = rect.height + 'px';
+  draw();
+}
+
+function toHex4(v) { return v.toString(16).toUpperCase().padStart(4, '0'); }
+
+function getSegment(idx) {
+  if (idx <= P1_END) return 'Part1 宽上升';
+  if (idx <= P2_END) return 'Part2 窄下降';
+  return 'Part3 窄上升';
+}
+
+function draw() {
+  const W = canvas.width, H = canvas.height;
+  const dpr = devicePixelRatio;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  const plotW = W / dpr;
+  const plotH = H / dpr;
+  const padL = 72, padR = 20, padT = 40, padB = 48;
+  const gw = plotW - padL - padR;
+  const gh = plotH - padT - padB;
+
+  const xOf = (i) => padL + (i / (TOTAL_PTS - 1)) * gw;
+  const yOf = (v) => padT + gh - (v / DAC_MAX) * gh;
+
+  // 背景
+  ctx.fillStyle = '#0a0e17';
+  ctx.fillRect(0, 0, plotW, plotH);
+
+  // 网格
+  ctx.strokeStyle = '#1a2236';
+  ctx.lineWidth = 1;
+  for (let i = 0; i <= 8; i++) {
+    const y = padT + (i / 8) * gh;
+    ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + gw, y); ctx.stroke();
+    const v = Math.round(DAC_MAX * (1 - i / 8));
+    ctx.fillStyle = '#64748b'; ctx.font = '11px Consolas';
+    ctx.textAlign = 'right'; ctx.fillText(v, padL - 8, y + 4);
+  }
+  for (let i = 0; i <= 8; i++) {
+    const x = padL + (i / 8) * gw;
+    ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + gh); ctx.stroke();
+    const p = Math.round((i / 8) * (TOTAL_PTS - 1));
+    ctx.fillStyle = '#64748b'; ctx.font = '11px Consolas';
+    ctx.textAlign = 'center'; ctx.fillText(p, x, padT + gh + 18);
+  }
+
+  // 接地参考线
+  ctx.strokeStyle = 'rgba(34,197,94,0.4)';
+  ctx.lineWidth = 1; ctx.setLineDash([6,4]);
+  ctx.beginPath(); ctx.moveTo(padL, yOf(0)); ctx.lineTo(padL+gw, yOf(0)); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#22c55e'; ctx.font = 'bold 11px Consolas';
+  ctx.textAlign = 'left'; ctx.fillText('GND (0)', padL+4, yOf(0)-6);
+
+  // 满量程参考线
+  ctx.strokeStyle = 'rgba(239,68,68,0.3)'; ctx.setLineDash([6,4]);
+  ctx.beginPath(); ctx.moveTo(padL, yOf(DAC_MAX)); ctx.lineTo(padL+gw, yOf(DAC_MAX)); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#ef4444'; ctx.font = 'bold 11px Consolas';
+  ctx.textAlign = 'right'; ctx.fillText('FS (0x3FFF)', padL+gw-4, yOf(DAC_MAX)-6);
+
+  // 段落分隔线
+  const segs = [
+    { idx: P1_END, color: '#22c55e', label: 'Part1/2' },
+    { idx: P2_END, color: '#eab308', label: 'Part2/3' },
+  ];
+  segs.forEach(s => {
+    ctx.strokeStyle = s.color + '60';
+    ctx.lineWidth = 1; ctx.setLineDash([4,4]);
+    ctx.beginPath(); ctx.moveTo(xOf(s.idx), padT); ctx.lineTo(xOf(s.idx), padT+gh); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = s.color; ctx.font = '10px Consolas';
+    ctx.textAlign = 'center'; ctx.fillText(s.label, xOf(s.idx), padT-8);
+  });
+
+  // 段落底色
+  // Part1: 绿底色
+  ctx.fillStyle = 'rgba(34,197,94,0.04)';
+  ctx.fillRect(xOf(0), padT, xOf(P1_END)-xOf(0), gh);
+  // Part2: 红底色
+  ctx.fillStyle = 'rgba(239,68,68,0.04)';
+  ctx.fillRect(xOf(P1_END), padT, xOf(P2_END)-xOf(P1_END), gh);
+  // Part3: 黄底色
+  ctx.fillStyle = 'rgba(234,179,8,0.04)';
+  ctx.fillRect(xOf(P2_END), padT, xOf(TOTAL_PTS-1)-xOf(P2_END), gh);
+
+  // 波形 - 分三段不同颜色绘制
+  const colors = ['#22c55e', '#ef4444', '#eab308'];
+  const ranges = [
+    [0, P1_END],
+    [P1_END, P2_END],
+    [P2_END, TOTAL_PTS-1],
+  ];
+  ranges.forEach(([start, end], si) => {
+    ctx.strokeStyle = colors[si];
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    for (let i = start; i <= end; i++) {
+      const x = xOf(i), y = yOf(waveData[i]);
+      if (i === start) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  });
+
+  // 关键点标记
+  const markers = [
+    { idx: 0,         type: 'valley', color: '#22c55e', label: 'P1起' },
+    { idx: P1_END,    type: 'peak',   color: '#22c55e', label: 'P1终/P2起' },
+    { idx: P2_END,    type: 'valley', color: '#ef4444', label: 'P2终/P3起' },
+    { idx: TOTAL_PTS-1, type: 'peak', color: '#eab308', label: 'P3终' },
+  ];
+  markers.forEach(m => {
+    const x = xOf(m.idx), y = yOf(waveData[m.idx]);
+    ctx.fillStyle = m.color;
+    ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = m.color + 'cc';
+    ctx.font = '10px Consolas'; ctx.textAlign = 'center';
+    ctx.fillText(m.label, x, y - 12);
+  });
+
+  // 坐标轴标签
+  ctx.fillStyle = '#94a3b8'; ctx.font = '12px Consolas';
+  ctx.textAlign = 'center'; ctx.fillText('采样点 (0 ~ 2047)', padL+gw/2, plotH-8);
+  ctx.save();
+  ctx.translate(16, padT+gh/2); ctx.rotate(-Math.PI/2);
+  ctx.fillText('DAC 值 (0 ~ 16383)', 0, 0);
+  ctx.restore();
+
+  // 标题
+  ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 13px Consolas';
+  ctx.textAlign = 'left'; ctx.fillText('宽窄三角波 (2048点, 14位DAC)', padL, 24);
+
+  // 图例
+  ctx.font = '11px Consolas';
+  ctx.fillStyle = '#22c55e'; ctx.fillText('■ Part1 宽上升', padL+180, 24);
+  ctx.fillStyle = '#ef4444'; ctx.fillText('■ Part2 窄下降', padL+310, 24);
+  ctx.fillStyle = '#eab308'; ctx.fillText('■ Part3 窄上升', padL+450, 24);
+
+  // 悬停光标
+  if (hoverX >= 0 && hoverX <= TOTAL_PTS - 1) {
+    const hIdx = Math.round(hoverX);
+    const hx = xOf(hIdx), hy = yOf(waveData[hIdx]);
+    ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.lineWidth = 1; ctx.setLineDash([3,3]);
+    ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT+gh); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(padL, hy); ctx.lineTo(padL+gw, hy); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#fff'; ctx.font = 'bold 11px Consolas'; ctx.textAlign = 'left';
+    ctx.fillText(`@${hIdx}: ${waveData[hIdx]} (0x${toHex4(waveData[hIdx])})`, hx+10, hy-10);
+    // 更新侧边栏
+    document.getElementById('ci-x').textContent = hIdx;
+    document.getElementById('ci-y').textContent = waveData[hIdx];
+    document.getElementById('ci-hex').textContent = '0x' + toHex4(waveData[hIdx]);
+    document.getElementById('ci-pct').textContent = (waveData[hIdx]/DAC_MAX*100).toFixed(1) + '%';
+    document.getElementById('ci-seg').textContent = getSegment(hIdx);
+  }
+}
+
+// ========== 交互 ==========
+canvas.addEventListener('mousemove', (e) => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left;
+  const my = e.clientY - rect.top;
+  const padL = 72, padR = 20, padT = 40, padB = 48;
+  const gw = rect.width - padL - padR;
+  const gh = rect.height - padT - padB;
+  if (mx >= padL && mx <= padL + gw && my >= padT && my <= padT + gh) {
+    hoverX = (mx - padL) / gw * (TOTAL_PTS - 1);
+  } else {
+    hoverX = -1;
+  }
+  draw();
+});
+
+canvas.addEventListener('mouseleave', () => { hoverX = -1; draw(); });
+
+// ========== 导出功能 ==========
+function genCOE() {
+  let s = '; COE file for wide-narrow triangle wave (2048 points, 14-bit DAC)\n';
+  s += '; Part1: wide rise (0~1023), Part2: narrow fall (1024~1535), Part3: narrow rise (1536~2047)\n';
+  s += '; Generated: ' + new Date().toISOString() + '\n';
+  s += 'Radix = 10;\n';
+  s += 'Depth = 2048;\n';
+  s += 'Width = 14;\n';
+  s += 'Data = \n';
+  for (let i = 0; i < TOTAL_PTS; i++) {
+    s += waveData[i];
+    s += (i < TOTAL_PTS - 1) ? ',\n' : ';\n';
+  }
+  return s;
+}
+
+function genMIF() {
+  let s = '-- MIF file for wide-narrow triangle wave (2048 points, 14-bit DAC)\n';
+  s += '-- Generated: ' + new Date().toISOString() + '\n\n';
+  s += 'DEPTH = 2048;\nWIDTH = 14;\nADDRESS_RADIX = DEC;\nDATA_RADIX = DEC;\n\n';
+  s += 'CONTENT BEGIN\n';
+  for (let i = 0; i < TOTAL_PTS; i++) {
+    s += `  ${i} : ${waveData[i]};\n`;
+  }
+  s += 'END;\n';
+  return s;
+}
+
+function genTXT() {
+  let s = '';
+  for (let i = 0; i < TOTAL_PTS; i++) s += '0x' + toHex4(waveData[i]) + '\n';
+  return s;
+}
+
+function genCSV() {
+  let s = 'Index,DAC_Value,HEX,Pct,Segment\n';
+  for (let i = 0; i < TOTAL_PTS; i++) {
+    s += `${i},${waveData[i]},0x${toHex4(waveData[i])},${(waveData[i]/DAC_MAX*100).toFixed(2)}%,${getSegment(i)}\n`;
+  }
+  return s;
+}
+
+function downloadFile(content, filename, mime) {
+  const blob = new Blob([content], { type: mime });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename; a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function downloadCOE() { downloadFile(genCOE(), 'wide_narrow_triangle_2048.coe', 'text/plain'); }
+function downloadMIF() { downloadFile(genMIF(), 'wide_narrow_triangle_2048.mif', 'text/plain'); }
+function downloadTXT() { downloadFile(genTXT(), 'wide_narrow_triangle_2048.txt', 'text/plain'); }
+function downloadCSV() { downloadFile(genCSV(), 'wide_narrow_triangle_2048.csv', 'text/csv'); }
+
+function copyToClipboard() {
+  const hexArr = [];
+  for (let i = 0; i < TOTAL_PTS; i++) hexArr.push('0x' + toHex4(waveData[i]));
+  navigator.clipboard.writeText(hexArr.join(', ')).then(() => {
+    alert('已复制 2048 个 HEX 数据到剪贴板！');
+  });
+}
+
+// ========== 初始化 ==========
+window.addEventListener('resize', resize);
+resize();
+console.log('宽窄三角波 2048点 数据已生成');
+console.log('Part1(宽上升) 0~1023:', waveData.slice(0,5), '...', waveData.slice(1020,1024));
+console.log('Part2(窄下降) 1024~1535:', waveData.slice(1024,1028), '...', waveData.slice(1532,1536));
+console.log('Part3(窄上升) 1536~2047:', waveData.slice(1536,1540), '...', waveData.slice(2044,2048));
+</script>
+</body>
+</html>

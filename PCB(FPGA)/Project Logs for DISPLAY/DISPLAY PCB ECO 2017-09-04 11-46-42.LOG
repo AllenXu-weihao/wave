@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=VCC5V Pin=U8-16
+Removed Pin From Net: NetName=EN Pin=U8-17
+Removed Pin From Net: NetName=CLK Pin=U8-18
+Removed Pin From Net: NetName=DATA Pin=U8-19
+Change Component Library : Designator=U8 Old Library=Ö÷°å.SCHLIB New Library=DISPLAY.SCHLIB
+Added Pin To Net: NetName=EN Pin=U8-16
+Added Pin To Net: NetName=CLK Pin=U8-17
+Added Pin To Net: NetName=DATA Pin=U8-18
+Added Pin To Net: NetName=VCC5V Pin=U8-19

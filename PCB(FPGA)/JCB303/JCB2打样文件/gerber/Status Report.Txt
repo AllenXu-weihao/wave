@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Free Documents]
+   Generated File[JCB2-RoundHoles.TXT]
+   Generated File[JCB2-SlotHoles.TXT]
+   Generated File[JCB2.LDP]
+   Generated File[JCB2.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 20:15:08 On 2026/5/12
